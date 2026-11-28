@@ -141,3 +141,20 @@
   if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; tick(); }).observe(box);
   else { visible = true; tick(); }
 })();
+// The video poster: pressing play puts the YouTube player (privacy-enhanced domain) in its place. A click that asks for a
+// new tab or window keeps working as a normal link.
+(function () {
+  var link = document.querySelector(".video-play"); if (!link) return;
+  link.addEventListener("click", function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + link.getAttribute("data-video") + "?autoplay=1&rel=0";
+    f.title = link.getAttribute("data-title");
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    link.parentNode.replaceChild(f, link);
+    f.focus();
+  });
+})();

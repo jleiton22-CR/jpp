@@ -583,3 +583,17 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 
 /* EU availability notice next to the store buttons */
 .eu-note { max-width: 640px; margin-left: auto; margin-right: auto; text-align: center; }
+
+/* YouTube video: local poster until the visitor presses play */
+.video { text-align: center; }
+.video .lead { margin-left: auto; margin-right: auto; }
+.video-box { max-width: 960px; margin: 36px auto 0; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.5); }
+.video-box iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-play { display: block; position: relative; width: 100%; height: 100%; }
+.video-play picture, .video-play img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.video-play img { border-radius: 0; box-shadow: none; filter: brightness(0.8); }
+.video-play:hover img { filter: brightness(0.7); }
+.video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: -6px; }
+.video-btn { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: var(--accent); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); }
+.video-btn::after { content: ""; position: absolute; left: 33px; top: 25px; border-style: solid; border-width: 17px 0 17px 27px; border-color: transparent transparent transparent #fff; }
+.video .note { margin-top: 18px; }

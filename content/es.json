@@ -279,7 +279,7 @@
   "privacy_page": {
     "title": "Política de privacidad",
     "description": "jplus2 no recopila datos: sin cuentas, sin analíticas, sin rastreo. Qué hacen la app, este sitio web y la descarga Lite con tu información.",
-    "updated": "Última actualización: 21 de noviembre de 2026",
+    "updated": "Última actualización: 28 de noviembre de 2026",
     "intro": "jplus2 es un editor de código para Mac creado por Jason Leiton. No recopila ningún dato sobre ti.",
     "sections": [
       {
@@ -300,7 +300,7 @@
       },
       {
         "title": "Este sitio web",
-        "body": "<p>Este sitio web no usa cookies, analíticas ni scripts de terceros. El idioma que eliges con el interruptor EN | ES se recuerda en tu propio navegador y no se envía a ningún lado. El instalador gratuito de jplus2 Lite está alojado en GitHub, que cuenta cuántas veces se descarga; el autor solo ve ese total. Mientras lo descargas se aplica la declaración de privacidad de GitHub.</p>"
+        "body": "<p>Este sitio web no usa cookies, analíticas ni scripts de terceros. El idioma que eliges con el interruptor EN | ES se recuerda en tu propio navegador y no se envía a ningún lado. El instalador gratuito de jplus2 Lite está alojado en GitHub, que cuenta cuántas veces se descarga; el autor solo ve ese total. Mientras lo descargas se aplica la declaración de privacidad de GitHub. La página de inicio tiene un video alojado en YouTube: no se carga nada de YouTube hasta que pulsas reproducir. A partir de ese momento el reproductor se conecta con YouTube (Google), se aplica su propia política de privacidad y puede guardar datos en tu navegador.</p>"
       },
       {
         "title": "Cambios",
@@ -1038,6 +1038,7 @@
     "no": "No figura",
     "card_count": "{n} de {total} otras herramientas"
   },
+  "video": {"id": "PcGlGsDJkJQ", "eyebrow": "Video", "title": "Consulta Excel con SQL, dentro de tu editor.", "text": "Mira jplus2 para Mac en acción.", "play": "Reproducir video", "name": "Consulta Excel con SQL en tu editor de código para Mac | jplus2", "note": "El video está en YouTube. No se carga nada de YouTube hasta que pulsas reproducir.", "watch": "Ver en YouTube"},
   "demo": {
     "label": "Míralo en acción",
     "pause": "Pausar la demostración",

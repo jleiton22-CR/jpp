@@ -279,7 +279,7 @@
   "privacy_page": {
     "title": "Privacy Policy",
     "description": "jplus2 collects no data: no accounts, no analytics, no tracking. See what the app, this website and the Lite download do with your information.",
-    "updated": "Last updated: 21 November 2026",
+    "updated": "Last updated: 28 November 2026",
     "intro": "jplus2 is a code editor for the Mac made by Jason Leiton. It does not collect any data about you.",
     "sections": [
       {
@@ -300,7 +300,7 @@
       },
       {
         "title": "This website",
-        "body": "<p>This website uses no cookies, no analytics and no third-party scripts. The language you pick with the EN | ES switch is remembered in your own browser and is not sent anywhere. The free jplus2 Lite installer is hosted on GitHub, which counts how many times it is downloaded; the author sees only that total. GitHub's own privacy statement applies while you download it.</p>"
+        "body": "<p>This website uses no cookies, no analytics and no third-party scripts. The language you pick with the EN | ES switch is remembered in your own browser and is not sent anywhere. The free jplus2 Lite installer is hosted on GitHub, which counts how many times it is downloaded; the author sees only that total. GitHub's own privacy statement applies while you download it. The home page has a video hosted on YouTube: nothing is loaded from YouTube until you press play. From then on the player connects to YouTube (Google), whose own privacy policy applies and which may store data in your browser.</p>"
       },
       {
         "title": "Changes",
@@ -1043,6 +1043,7 @@
     "no": "Not listed",
     "card_count": "{n} of {total} other tools"
   },
+  "video": {"id": "7TbfqZhgFYk", "eyebrow": "Video", "title": "Query Excel with SQL, inside your editor.", "text": "See jplus2 for Mac at work.", "play": "Play video", "name": "Query Excel with SQL Inside Your Mac Code Editor | jplus2", "note": "The video is on YouTube. Nothing is loaded from YouTube until you press play.", "watch": "Watch on YouTube"},
   "demo": {
     "label": "See it work",
     "pause": "Pause the demo",

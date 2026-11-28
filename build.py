@@ -897,6 +897,26 @@ def demo_html(t, root):
   </div>"""
 
 
+def video_html(t, root):
+    """The YouTube video of this language. Only a local poster is shown; js/main.js puts the YouTube player in its place
+    when the visitor presses play, so nothing is requested from YouTube before that. Without the script it is a link."""
+    v = t["video"]
+    url = f'https://www.youtube.com/watch?v={v["id"]}'
+    w, h = image_size("excel")
+    return f"""<section class="section video" id="video">
+  <div class="wrap">
+    <p class="eyebrow reveal">{v["eyebrow"]}</p>
+    <h2 class="reveal">{v["title"]}</h2>
+    <p class="lead reveal">{v["text"]}</p>
+    <div class="video-box reveal">
+      <a class="video-play" href="{url}" rel="noopener" data-video="{v["id"]}" data-title="{escape(v["name"])}" aria-label="{escape(v["play"] + ": " + v["name"])}" data-goatcounter-click="home-video" data-goatcounter-title="Home: video">{picture(root, "excel", "", w, h)}<span class="video-btn" aria-hidden="true"></span></a>
+    </div>
+    <p class="note reveal">{v["note"]} <a href="{url}" rel="noopener">{v["watch"]} ›</a></p>
+  </div>
+</section>
+"""
+
+
 def home(site, t, lang):
     root = "" if lang == LANGS[0] else "../"
     download = download_link(site, root)
@@ -933,6 +953,7 @@ def home(site, t, lang):
     out += f"""  </div>
 </section>
 
+{video_html(t, root)}
 <section class="section" id="features">
   <div class="wrap">
     <p class="eyebrow reveal">{fe["eyebrow"]}</p>
