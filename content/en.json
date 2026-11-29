@@ -178,12 +178,12 @@
       {
         "id": "run",
         "eyebrow": "Run and debug",
-        "title": "Press F5. In any language.",
-        "text": "Compile and Run work for every language in the menu. The output appears under your code, and after an error the caret jumps to the line the compiler names.",
+        "title": "Press F5.",
+        "text": "Compile and Run use the tools that come with macOS and Xcode: run Python, Swift and shell scripts, and check or compile C, C++ and Objective-C. The Mac App Store version does not run the programs it builds. The output appears under your code, and after an error the caret jumps to the line the compiler names.",
         "bullets": [
           "A Python debugger with breakpoints, stepping, the variables of the frame and an expression field",
           "Built-in checks for JSON, XML, YAML, TOML, HTML, CSS and more",
-          "Manage Compilers shows what is installed and downloads what is missing with Homebrew, npm or pip",
+          "The Mac App Store version starts only tools from macOS and Xcode: it does not download or install compilers",
           "A real integrated terminal (⌃`): your own shell, with vim, Python's REPL and Control-C working, and several terminals in tabs. Configure Commands replaces a language's build and run commands with yours",
           "New in 1.0.1: Find in Folder (⇧⌘F) searches every text file under a folder, with file filters, whole word and regular expressions. Replace All shows what will change first, backs up the files it rewrites, and Undo Last Replace restores them",
           "New in 1.0.1: Scripts. Automate edits with your own JavaScript on the open document. A script has no network, file or shell access, and each run is one undo step"
@@ -279,8 +279,8 @@
   "privacy_page": {
     "title": "Privacy Policy",
     "description": "jplus2 collects no data: no accounts, no analytics, no tracking. See what the app, this website and the Lite download do with your information.",
-    "updated": "Last updated: 28 November 2026",
-    "intro": "jplus2 is a code editor for the Mac made by Jason Leiton. It does not collect any data about you.",
+    "updated": "Last updated: 29 November 2026",
+    "intro": "jplus2 is a code editor for the Mac, iPhone and iPad made by Jason Leiton. It does not collect any data about you.",
     "sections": [
       {
         "title": "What jplus2 does not do",
@@ -288,7 +288,11 @@
       },
       {
         "title": "Your files",
-        "body": "<p>jplus2 opens only the files and folders you choose. They stay on your Mac. To reopen your previous session, jplus2 keeps a list of those files, and a copy of unsaved text, in its own private folder on your Mac.</p>"
+        "body": "<p>jplus2 opens only the files and folders you choose. They stay where you keep them: on your device, or in the cloud storage you chose. To reopen your previous session, jplus2 keeps a list of those files, and a copy of unsaved text, in its own private folder on your device.</p>"
+      },
+      {
+        "title": "iCloud Drive and Handoff",
+        "body": "<p>From version 1.0.2 (not jplus2 Lite), you can save files in the jplus2 folder of iCloud Drive. Apple stores and syncs those files with your own Apple Account, under Apple's terms and privacy policy. Handoff passes between your own devices a reference to the file (its name and place in that folder, size and checksum), your position in it and whether it has unsaved changes, never its text. The developer of jplus2 does not receive your files or this information.</p>"
       },
       {
         "title": "jplus2 Lite",
@@ -332,7 +336,11 @@
       },
       {
         "title": "jplus2 for iPad",
-        "body": "<p>A version for the iPad is planned for the next release. It starts as a focused editor with tabs, find and replace, completion and Files support. Details may change before it is released.</p>"
+        "body": "<p>jplus2 for iPad was sent to App Review on 29 November 2026 and appears on the App Store once Apple approves it. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>"
+      },
+      {
+        "title": "iCloud Drive and Handoff (version 1.0.2)",
+        "body": "<p>From version 1.0.2, jplus2 for Mac (Mac App Store), iPhone and iPad can keep files in the <strong>jplus2</strong> folder of iCloud Drive. Each version is sold separately; jplus2 Lite does not have this.</p><ul><li><strong>On the Mac</strong> use File ▸ Save to iCloud… and File ▸ Open from iCloud…. <strong>On an iPhone or iPad</strong> choose iCloud Drive ▸ jplus2 in the Files picker.</li><li><strong>Handoff</strong> works for files saved in that folder. Both devices need the same Apple Account with iCloud Drive and Handoff on, and Bluetooth and Wi-Fi turned on. Save first: the other device opens the version iCloud has brought.</li><li>If jplus2 detects that another app or device changed your file, it asks before saving over it. It cannot protect a version that iCloud has not delivered yet, and it does not show iCloud conflict versions.</li></ul>"
       },
       {
         "title": "Compile or Run says a tool comes with Xcode",
@@ -340,7 +348,7 @@
       },
       {
         "title": "A language has no compiler yet",
-        "body": "<p>Choose <strong>Run ▸ Manage Compilers…</strong>. The list shows which compilers are installed; tick the missing ones and press Install Selected to download them with Homebrew, npm or pip.</p>"
+        "body": "<p>Choose <strong>Run ▸ Manage Compilers…</strong> to see what is installed. The Mac App Store version runs in Apple's sandbox: it starts only the tools that come with macOS and Xcode, and it does not download or install compilers. If the tool you need comes with Xcode, install Xcode and try again.</p>"
       },
       {
         "title": "Running SQL",
@@ -383,7 +391,7 @@
   "editions": {
     "eyebrow": "Versions",
     "title": "jplus2 on Mac, iPhone and iPad",
-    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is now on the Mac App Store, and jplus2 for iPhone is on the App Store; the iPad version is being prepared.",
+    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is on the Mac App Store, and jplus2 for iPhone is on the App Store. Version 1.0.2 for Mac and iPhone, and the first version for iPad, were sent to App Review on 29 November 2026; each appears in the store once Apple approves it.",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Free",
@@ -436,6 +444,11 @@
         "yes"
       ],
       [
+        "jplus2 folder in iCloud Drive, Handoff and a warning before saving over a change from elsewhere (1.0.2)",
+        "no",
+        "yes"
+      ],
+      [
         "16 text encodings, including Japanese, Chinese, Korean, Cyrillic and Greek, with Reopen with Encoding",
         "yes",
         "yes"
@@ -461,7 +474,7 @@
         "yes"
       ],
       [
-        "Compile and Run for every language in the menu",
+        "Compile and Run with the tools from macOS and Xcode",
         "no",
         "yes"
       ],
@@ -531,7 +544,8 @@
         "Row of code keys above the keyboard, and the space bar as a trackpad",
         "Pull requests on GitHub: read diffs, comment, approve, merge",
         "Open CSV, Excel and SQLite files as tables and query them with SQL",
-        "AI agent that proposes changes you approve, with your own key or Apple's on-device model"
+        "AI agent that proposes changes you approve, with your own key or Apple's on-device model",
+        "New in 1.0.2: the jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device"
       ],
       "button_soon": "App Store · coming soon"
     },
@@ -543,7 +557,8 @@
         "Tabs that remember your session, even text you had not saved",
         "Explorer, Go to Anything and a command palette",
         "GitHub pull requests, SQL on tables and the approval-based AI agent",
-        "Version history and recoverable deletes, so a mistake can be undone"
+        "Version history and recoverable deletes, so a mistake can be undone",
+        "The jplus2 folder in iCloud Drive and Handoff (1.0.2)"
       ],
       "button_soon": "App Store · coming soon"
     },
@@ -551,12 +566,12 @@
   },
   "ipad": {
     "eyebrow": "iPhone and iPad",
-    "title": "jplus2 for iPhone is on the App Store. iPad is next.",
-    "text": "jplus2 now runs on the iPhone: the editing engine of jplus2 Lite, built natively for touch, keyboard and the Files app, plus tools for review and data. The iPad version, with the same features, is coming soon.",
+    "title": "jplus2 for iPhone is on the App Store. iPad is in review.",
+    "text": "jplus2 runs on the iPhone: the editing engine of jplus2 Lite, built natively for touch, keyboard and the Files app, plus tools for review and data. The iPad version was sent to App Review on 29 November 2026.",
     "badge": "Coming soon",
     "badge_live": "iPhone: available now",
     "button_live": "Get jplus2 for iPhone · {iphone_price}",
-    "badge_note_live": "The iPad version is being prepared for the App Store. Details may change before it is published.",
+    "badge_note_live": "The iPad version is waiting for Apple's review. It appears on the App Store once Apple approves it.",
     "items": [
       {
         "title": "Tabs that remember",
@@ -1043,7 +1058,16 @@
     "no": "Not listed",
     "card_count": "{n} of {total} other tools"
   },
-  "video": {"id": "7TbfqZhgFYk", "eyebrow": "Video", "title": "Query Excel with SQL, inside your editor.", "text": "See jplus2 for Mac at work.", "play": "Play video", "name": "Query Excel with SQL Inside Your Mac Code Editor | jplus2", "note": "The video is on YouTube. Nothing is loaded from YouTube until you press play.", "watch": "Watch on YouTube"},
+  "video": {
+    "id": "7TbfqZhgFYk",
+    "eyebrow": "Video",
+    "title": "Query Excel with SQL, inside your editor.",
+    "text": "See jplus2 for Mac at work.",
+    "play": "Play video",
+    "name": "Query Excel with SQL Inside Your Mac Code Editor | jplus2",
+    "note": "The video is on YouTube. Nothing is loaded from YouTube until you press play.",
+    "watch": "Watch on YouTube"
+  },
   "demo": {
     "label": "See it work",
     "pause": "Pause the demo",
