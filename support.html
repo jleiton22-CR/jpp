@@ -63,11 +63,13 @@
 <h2>jplus2 Lite or the full version?</h2>
 <p><strong>jplus2 Lite</strong> is free and can be downloaded from this website. It is an editor: syntax colouring for 95 languages, tabs, find and replace, a file explorer, Go to Anything, the Command Palette and a minimap.</p><p>The <strong>full jplus2</strong> is available on the Mac App Store. It adds IntelliSense, Compile and Run, the Python debugger, SQL, GitHub, the AI assistant and the built-in guide. You can keep both installed.</p>
 <h2>jplus2 for iPad</h2>
-<p>A version for the iPad is planned for the next release. It starts as a focused editor with tabs, find and replace, completion and Files support. Details may change before it is released.</p>
+<p>jplus2 for iPad was sent to App Review on 29 November 2026 and appears on the App Store once Apple approves it. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>
+<h2>iCloud Drive and Handoff (version 1.0.2)</h2>
+<p>From version 1.0.2, jplus2 for Mac (Mac App Store), iPhone and iPad can keep files in the <strong>jplus2</strong> folder of iCloud Drive. Each version is sold separately; jplus2 Lite does not have this.</p><ul><li><strong>On the Mac</strong> use File ▸ Save to iCloud… and File ▸ Open from iCloud…. <strong>On an iPhone or iPad</strong> choose iCloud Drive ▸ jplus2 in the Files picker.</li><li><strong>Handoff</strong> works for files saved in that folder. Both devices need the same Apple Account with iCloud Drive and Handoff on, and Bluetooth and Wi-Fi turned on. Save first: the other device opens the version iCloud has brought.</li><li>If jplus2 detects that another app or device changed your file, it asks before saving over it. It cannot protect a version that iCloud has not delivered yet, and it does not show iCloud conflict versions.</li></ul>
 <h2>Compile or Run says a tool comes with Xcode</h2>
 <p>jplus2 uses Apple's developer tools for C, C++, Objective-C, Swift, Python and Git. Install Xcode from the App Store, or run <code>xcode-select --install</code> in Terminal, then try again.</p>
 <h2>A language has no compiler yet</h2>
-<p>Choose <strong>Run ▸ Manage Compilers…</strong>. The list shows which compilers are installed; tick the missing ones and press Install Selected to download them with Homebrew, npm or pip.</p>
+<p>Choose <strong>Run ▸ Manage Compilers…</strong> to see what is installed. The Mac App Store version runs in Apple's sandbox: it starts only the tools that come with macOS and Xcode, and it does not download or install compilers. If the tool you need comes with Xcode, install Xcode and try again.</p>
 <h2>Running SQL</h2>
 <p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. PostgreSQL, MySQL and SQL Server need their command line clients, which you can install with Homebrew.</p>
 <h2>Debugging Python</h2>
