@@ -85,7 +85,7 @@
       {
         "icon": "data",
         "title": "Databricks and Snowflake, one query away",
-        "text": "Connect to Databricks on Azure, AWS or GCP and to Snowflake, and run SQL from the same window as your code. Also Azure SQL, Synapse, Azure SQL, Synapse, PostgreSQL, MySQL and SQLite. Add GitHub and an AI agent in the same window, with no extensions to install."
+        "text": "Connect to Databricks on Azure, AWS or GCP and to Snowflake, and run SQL from the same window as your code. The same SQL tab also queries SQLite files, Excel workbooks and CSV files. Add GitHub and an AI agent in the same window, with no extensions to install."
       },
       {
         "icon": "ai",
@@ -119,8 +119,8 @@
           "Reviews uncommitted changes or pull requests, and runs your own prompts from ai-commands.json",
           "Claude with your own API key, any OpenAI-compatible endpoint (including a local model such as Ollama), or a company gateway",
           "Saves your conversations: reopen, search and export them as Markdown. Switch between Claude models from a menu under the chat",
-          "New in 1.0.1: inline suggestions (off by default): the next lines appear as grey text while you type. Tab accepts them, Option-Right takes one word, Escape drops them",
-          "New in 1.0.1: MCP servers. Connect the agent to tool servers over HTTP, and every call asks for your approval first",
+          "Inline suggestions (off by default): the next lines appear as grey text while you type. Tab accepts them, Option-Right takes one word, Escape drops them",
+          "MCP servers. Connect the agent to tool servers over HTTP, and every call asks for your approval first",
           "Full version only: none of this is in jplus2 Lite"
         ],
         "image": "assistant",
@@ -185,8 +185,9 @@
           "Built-in checks for JSON, XML, YAML, TOML, HTML, CSS and more",
           "The Mac App Store version starts only tools from macOS and Xcode: it does not download or install compilers",
           "A real integrated terminal (⌃`): your own shell, with vim, Python's REPL and Control-C working, and several terminals in tabs. Configure Commands replaces a language's build and run commands with yours",
-          "New in 1.0.1: Find in Folder (⇧⌘F) searches every text file under a folder, with file filters, whole word and regular expressions. Replace All shows what will change first, backs up the files it rewrites, and Undo Last Replace restores them",
-          "New in 1.0.1: Scripts. Automate edits with your own JavaScript on the open document. A script has no network, file or shell access, and each run is one undo step"
+          "Find in Folder (⇧⌘F) searches every text file under a folder, with file filters, whole word and regular expressions. Replace All shows what will change first, backs up the files it rewrites, and Undo Last Replace restores them",
+          "Scripts. Automate edits with your own JavaScript on the open document. A script has no network, file or shell access, and each run is one undo step",
+          "Compare menu: two files side by side with the changed words marked, compare folders, and compare in hex"
         ],
         "image": "debug",
         "alt": "The Python debugger paused on a line, with the variables listed beside the output.",
@@ -196,7 +197,7 @@
         "id": "sql",
         "eyebrow": "Databases",
         "title": "Databricks and Snowflake, right next to your code.",
-        "text": "Save a Databricks or Snowflake connection once, then press ⌘↩ in a SQL tab. The results arrive in a grid you can copy or export as CSV (from version 1.0.1, also as Excel .xlsx or JSON). They connect through their own SQL APIs, so there is no client tool to install.",
+        "text": "Save a Databricks or Snowflake connection once, then press ⌘↩ in a SQL tab. The results arrive in a grid you can copy or export as CSV, an Excel workbook (.xlsx) or JSON. They connect through their own SQL APIs, so there is no client tool to install.",
         "bullets": [
           "Databricks on Azure, AWS and GCP",
           "Snowflake",
@@ -205,7 +206,7 @@
           "MySQL and MariaDB (including Azure Database for MySQL)",
           "SQLite files, with nothing to install",
           "Excel workbooks and CSV files: every sheet becomes a table",
-          "New in 1.0.1: Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name",
+          "Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name",
           "Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL and MariaDB connections are not offered there"
         ],
         "image": "excel",
@@ -336,7 +337,7 @@
       },
       {
         "title": "jplus2 for iPad",
-        "body": "<p>jplus2 for iPad was sent to App Review on 29 November 2026 and appears on the App Store once Apple approves it. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>"
+        "body": "<p>jplus2 for iPad is not on the App Store yet; it appears there once Apple approves it. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>"
       },
       {
         "title": "iCloud Drive and Handoff (version 1.0.2)",
@@ -352,7 +353,7 @@
       },
       {
         "title": "Running SQL",
-        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. PostgreSQL, MySQL and SQL Server need their command line clients, which you can install with Homebrew.</p>"
+        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections.</p>"
       },
       {
         "title": "Debugging Python",
@@ -391,7 +392,7 @@
   "editions": {
     "eyebrow": "Versions",
     "title": "jplus2 on Mac, iPhone and iPad",
-    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is on the Mac App Store, and jplus2 for iPhone is on the App Store. Version 1.0.2 for Mac and iPhone, and the first version for iPad, were sent to App Review on 29 November 2026; each appears in the store once Apple approves it.",
+    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is on the Mac App Store and jplus2 for iPhone is on the App Store, both in version 1.0.2 with iCloud Drive and Handoff. The iPad version is coming soon.",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Free",
@@ -438,13 +439,14 @@
         "yes",
         "yes"
       ],
+      ["Compare side by side, compare folders and hex compare", "no", "yes"],
       [
-        "Find and replace in a folder, and Scripts in JavaScript (1.0.1)",
+        "Find and replace in a folder, and Scripts in JavaScript",
         "no",
         "yes"
       ],
       [
-        "jplus2 folder in iCloud Drive, Handoff and a warning before saving over a change from elsewhere (1.0.2)",
+        "jplus2 folder in iCloud Drive, Handoff and a warning before saving over a change from elsewhere",
         "no",
         "yes"
       ],
@@ -545,7 +547,7 @@
         "Pull requests on GitHub: read diffs, comment, approve, merge",
         "Open CSV, Excel and SQLite files as tables and query them with SQL",
         "AI agent that proposes changes you approve, with your own key or Apple's on-device model",
-        "New in 1.0.2: the jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device"
+        "The jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device"
       ],
       "button_soon": "App Store · coming soon"
     },
@@ -558,7 +560,7 @@
         "Explorer, Go to Anything and a command palette",
         "GitHub pull requests, SQL on tables and the approval-based AI agent",
         "Version history and recoverable deletes, so a mistake can be undone",
-        "The jplus2 folder in iCloud Drive and Handoff (1.0.2)"
+        "The jplus2 folder in iCloud Drive and Handoff"
       ],
       "button_soon": "App Store · coming soon"
     },
@@ -566,12 +568,12 @@
   },
   "ipad": {
     "eyebrow": "iPhone and iPad",
-    "title": "jplus2 for iPhone is on the App Store. iPad is in review.",
-    "text": "jplus2 runs on the iPhone: the editing engine of jplus2 Lite, built natively for touch, keyboard and the Files app, plus tools for review and data. The iPad version was sent to App Review on 29 November 2026.",
+    "title": "jplus2 for iPhone is on the App Store. iPad is coming soon.",
+    "text": "jplus2 runs on the iPhone: the editing engine of jplus2 Lite, built natively for touch, keyboard and the Files app, plus tools for review and data. The iPad version is not on the App Store yet.",
     "badge": "Coming soon",
     "badge_live": "iPhone: available now",
     "button_live": "Get jplus2 for iPhone · {iphone_price}",
-    "badge_note_live": "The iPad version is waiting for Apple's review. It appears on the App Store once Apple approves it.",
+    "badge_note_live": "The iPad version is not on the App Store yet. It appears there once Apple approves it.",
     "items": [
       {
         "title": "Tabs that remember",
@@ -610,7 +612,7 @@
         "text": "On the iPhone, a row of code keys and a space bar that moves the cursor. On both: the Files app, 16 encodings, light and dark appearance, Siri and Shortcuts, and widgets."
       }
     ],
-    "note": "No compilers and no database connections: running code, the terminal, the debugger and SQL on Databricks, Snowflake and PostgreSQL stay in the full jplus2 for the Mac.",
+    "note": "No compilers and no database connections: running code, the terminal, the debugger and SQL on Databricks and Snowflake stay in the full jplus2 for the Mac.",
     "image_alt": "jplus2 on iPad in landscape: the icon bars under the toolbar, the Explorer sidebar with a project's folders, a Python file with syntax colouring and the minimap on the right.",
     "badge_note": "Being prepared for the App Store. Details may change before it is published.",
     "image_alt_phone": "jplus2 on iPhone: a code file with syntax colouring and a row of code keys above the keyboard."
@@ -714,7 +716,7 @@
     "meta_title": "jplus2 Press Kit: Logo, Screenshots and Facts",
     "meta_description": "Press kit for jplus2, a native code editor for Mac: description, verified facts, icon and screenshot downloads, brand notes and contact.",
     "h1": "jplus2 press kit",
-    "updated": "2026-11-16",
+    "updated": "2026-12-01",
     "lead": "Everything you need to write about jplus2, a native code editor for the Mac: verified facts, descriptions you can copy, the icon and screenshots in one download, and how to reach the developer.",
     "facts_title": "Quick facts",
     "facts": [
@@ -732,7 +734,7 @@
       ],
       [
         "Platforms",
-        "macOS 12 or later, Apple silicon and Intel. An iPadOS version is planned for the next release; details may change."
+        "macOS 12 or later, Apple silicon and Intel. jplus2 for iPhone is sold separately on the App Store ({iphone_price}). An iPad version is coming soon."
       ],
       [
         "Editions",
@@ -781,7 +783,7 @@
       },
       {
         "label": "Long (about 110 words)",
-        "text": "jplus2 is a native code editor for macOS, written in Cocoa on top of the Scintilla 5 editing component and made by one developer, Jason Leiton. The free Lite version, a download of about {size}, gives syntax colouring and folding for 95 languages, tabs with session restore, find and replace with regular expressions, macros, bookmarks, a file explorer, Go to Anything, a command palette and a minimap, with no account and no telemetry. The full version, on the Mac App Store, adds IntelliSense, compile and run, a Python debugger, SQL on databases and on Excel or CSV files, GitHub integration and an AI assistant that works with your own Claude API key, an OpenAI-compatible service or a local model. An iPadOS version is planned."
+        "text": "jplus2 is a native code editor for macOS, written in Cocoa on top of the Scintilla 5 editing component and made by one developer, Jason Leiton. The free Lite version, a download of about {size}, gives syntax colouring and folding for 95 languages, tabs with session restore, find and replace with regular expressions, macros, bookmarks, a file explorer, Go to Anything, a command palette and a minimap, with no account and no telemetry. The full version, on the Mac App Store, adds IntelliSense, compile and run, a Python debugger, SQL on databases and on Excel or CSV files, GitHub integration and an AI assistant that works with your own Claude API key, an OpenAI-compatible service or a local model. There is also jplus2 for iPhone, sold separately."
       }
     ],
     "assets_title": "Download the assets",
@@ -828,7 +830,7 @@
     ],
     "know_title": "Good to know before you write",
     "know": [
-      "jplus2 is version 1.0 from a single developer, and it is closed source. There is no plugin system.",
+      "jplus2 is made by a single developer, and it is closed source. There is no plugin system.",
       "The full version is on the Mac App Store; the free Lite version downloads from jplus2.com. The Mac App Store version does not offer the Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL or MariaDB connections.",
       "Since version 1.0.2, the Lite download is signed with a Developer ID and notarized by Apple.",
       "Comparisons on this site cite each vendor's own pages and say when they were checked."
@@ -972,7 +974,7 @@
         ]
       ],
       [
-        "Run SQL on Databricks, Snowflake, Azure SQL, Synapse, PostgreSQL, MySQL and SQLite",
+        "Run SQL on Databricks, Snowflake and SQLite",
         [
           "y",
           "n",
@@ -1132,7 +1134,7 @@
     "empty_table": "No data loaded yet.",
     "run": "Run query",
     "shortcut": "or press ⌘↩ / Ctrl+↩",
-    "after": "That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks, Snowflake, Azure SQL, PostgreSQL and MySQL, and you can export the results.",
+    "after": "That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks and Snowflake, and you can export the results.",
     "cta_live": "Get jplus2 on the Mac App Store",
     "cta_soon": "Get notified when the full version is out",
     "msg": {
