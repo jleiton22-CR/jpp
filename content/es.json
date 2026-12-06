@@ -1030,7 +1030,7 @@
         ]
       ],
       [
-        "Ejecutar SQL en Databricks, Snowflake, ClickHouse y SQLite",
+        "SQL integrado en Databricks, Snowflake, ClickHouse y SQLite",
         [
           "y",
           "n",
@@ -1145,7 +1145,7 @@
         "windsurf.com, que ahora redirige a devin.ai/desktop: Windsurf ahora se llama Devin Desktop"
       ]
     ],
-    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. La documentación de VS Code lista autocompletado SQL con los objetos del esquema mediante su extensión mssql, solo para SQL Server. La columna de jplus2 incluye la versión 1.0.4 (explorador de esquema, diagrama ER, edición de filas, ClickHouse), que está en revisión en la App Store.",
+    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. La documentación de Cursor (ahora Grok Build) menciona consultas a Snowflake y SQLite mediante extensiones, así que esa fila significa los cuatro integrados, no mediante extensiones. La documentación de VS Code lista autocompletado SQL con los objetos del esquema mediante su extensión mssql, solo para SQL Server. La columna de jplus2 incluye la versión 1.0.4 (explorador de esquema, diagrama ER, edición de filas, ClickHouse), que está en revisión en la App Store.",
     "more": "Lee la comparativa detallada del agente de IA",
     "tab": "Comparar",
     "yes": "Figura",
