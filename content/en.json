@@ -937,7 +937,7 @@
       "You bring your own model: Claude with your API key, an OpenAI-compatible service or a local model. jplus2 has no subscription",
       "Also reads .cursorrules files, so a project set up for Cursor works as it is"
     ],
-    "source": "Based on the public documentation of Cursor and Windsurf, checked on 16 November 2026. Their features change often, so check their sites for the current list. Cursor and Windsurf are trademarks of their owners; jplus2 is not affiliated with them. Windsurf is now called Devin Desktop.",
+    "source": "Based on the public documentation of Cursor and Windsurf, checked on 16 November 2026; names, AGENTS.md and rules files, and the step limit were checked again on 6 December 2026. Their features change often, so check their sites for the current list. Cursor and Windsurf are trademarks of their owners; jplus2 is not affiliated with them. Cursor is now called Grok Build and Windsurf is now called Devin Desktop.",
     "lite": "jplus2 Lite does not include the AI assistant or Agent mode.",
     "more": "Compare it with each tool, one by one",
     "more_slug": "ai-agent-code-editor-mac-compared"
@@ -945,7 +945,7 @@
   "compare": {
     "eyebrow": "Compared",
     "title": "jplus2 next to six other editors",
-    "text": "One table, seven tools. ✓ means the tool's own website lists it. ✗ means its website does not list it, which is not proof that it is missing: an extension or plugin may add it. The other tools' facts come from their websites, read on 16 November 2026 (the three database rows were checked again on 6 December 2026). The jplus2 column is the full version; jplus2 Lite is the editor only, without the AI agent or SQL.",
+    "text": "One table, seven tools. ✓ means the tool's own website lists it. ✗ means its website does not list it, which is not proof that it is missing: an extension or plugin may add it. The other tools' facts come from their websites, read on 16 November 2026 (the three database rows, the tool names and the agent facts were checked again on 6 December 2026). The jplus2 column is the full version; jplus2 Lite is the editor only, without the AI agent or SQL.",
     "corner": "",
     "names": [
       "jplus2 (full)",
@@ -953,7 +953,7 @@
       "Sublime Text",
       "Nextpad++",
       "Notepad++",
-      "Cursor",
+      "Cursor (now Grok Build)",
       "Windsurf (now Devin Desktop)"
     ],
     "rows": [
@@ -1138,7 +1138,7 @@
       ],
       [
         "Cursor",
-        "cursor.com and cursor.com/docs"
+        "cursor.com, whose docs now redirect to docs.grok.com: Cursor is now called Grok Build"
       ],
       [
         "Windsurf",

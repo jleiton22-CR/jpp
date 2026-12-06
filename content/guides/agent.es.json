@@ -19,7 +19,7 @@
     "notepad"
   ],
   "published": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "sections": [
     {
       "h2": "Qué se añadió",
@@ -51,7 +51,7 @@
     },
     {
       "h2": "Cómo se comprobó",
-      "html": "<p>Los datos de otras herramientas salen de su documentación y sus webs públicas, leídas el 16 de noviembre de 2026: Cursor (cursor.com/docs), Windsurf (docs.windsurf.com), VS Code (code.visualstudio.com/docs), Sublime Text (sublimetext.com) y Nextpad++ (nextpad.org). Una función marcada como no listada significa que la web no la describe, no que no exista. Estos productos cambian a menudo, así que consulta sus webs para el estado actual. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. Windsurf ahora se llama Devin Desktop.</p>"
+      "html": "<p>Los datos de otras herramientas salen de su documentación y sus webs públicas, leídas el 16 de noviembre de 2026 (nombres, AGENTS.md, clave propia, modelos locales y límite de pasos comprobados de nuevo el 6 de diciembre de 2026): Cursor, ahora Grok Build (cursor.com/docs, que ahora redirige a docs.grok.com), Windsurf (docs.windsurf.com), VS Code (code.visualstudio.com/docs), Sublime Text (sublimetext.com) y Nextpad++ (nextpad.org). Una función marcada como no listada significa que la web no la describe, no que no exista. Estos productos cambian a menudo, así que consulta sus webs para el estado actual. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. Cursor ahora se llama Grok Build y Windsurf ahora se llama Devin Desktop.</p>"
     }
   ],
   "faq": [
