@@ -14,7 +14,7 @@
   "sections": [
     {
       "h2": "What Sublime Text says about itself",
-      "html": "<p>From <a href=\"https://www.sublimetext.com/\" rel=\"noopener\">sublimetext.com</a> and its <a href=\"https://www.sublimehq.com/store/text\" rel=\"noopener\">store page</a>, checked in November 2026:</p><ul><li>It runs on Windows, Mac and Linux, with Apple silicon support.</li><li>It highlights GPU rendering and lower memory use.</li><li>It offers Goto Anything, multiple selections and split editing.</li><li>It has a Python 3.8 plugin API and a package ecosystem.</li><li>Personal licenses are a once-off purchase with 3 years of updates, and it can be evaluated for free.</li></ul>"
+      "html": "<p>From <a href=\"https://www.sublimetext.com/\" rel=\"noopener\">sublimetext.com</a> and its <a href=\"https://www.sublimehq.com/store/text\" rel=\"noopener\">store page</a>, checked in November 2026 and again on 6 December 2026:</p><ul><li>It runs on Windows, Mac and Linux, with Apple silicon support.</li><li>It highlights GPU rendering and lower memory use.</li><li>It offers Goto Anything, multiple selections and split editing.</li><li>It has a Python 3.8 plugin API and a package ecosystem.</li><li>Personal licenses are a once-off purchase with 3 years of updates, and it can be evaluated for free.</li></ul>"
     },
     {
       "h2": "Side by side",

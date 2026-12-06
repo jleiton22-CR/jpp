@@ -937,7 +937,7 @@
       "Traes tu propio modelo: Claude con tu clave de API, un servicio compatible con OpenAI o un modelo local. jplus2 no tiene suscripción",
       "También lee archivos .cursorrules, así que un proyecto preparado para Cursor funciona tal cual"
     ],
-    "source": "Basado en la documentación pública de Cursor y Windsurf, consultada el 16 de noviembre de 2026; los nombres, AGENTS.md y los archivos de reglas, y el límite de pasos se comprobaron de nuevo el 6 de diciembre de 2026. Sus funciones cambian a menudo, así que consulta sus webs para la lista actual. Cursor y Windsurf son marcas de sus propietarios; jplus2 no está afiliado a ellos. Cursor ahora se llama Grok Build y Windsurf ahora se llama Devin Desktop.",
+    "source": "Basado en la documentación pública de Cursor y Windsurf, consultada el 16 de noviembre de 2026, y se comprobó de nuevo el 6 de diciembre de 2026. Sus funciones cambian a menudo, así que consulta sus webs para la lista actual. Cursor y Windsurf son marcas de sus propietarios; jplus2 no está afiliado a ellos. Cursor ahora se llama Grok Build y Windsurf ahora se llama Devin Desktop.",
     "lite": "jplus2 Lite no incluye el asistente de IA ni el modo Agente.",
     "more": "Compáralo con cada herramienta, una por una",
     "more_slug": "editor-con-agente-de-ia-mac-comparativa"
@@ -945,7 +945,7 @@
   "compare": {
     "eyebrow": "Comparativa",
     "title": "jplus2 junto a otros seis editores",
-    "text": "Una tabla, siete herramientas. ✓ significa que la propia web de la herramienta lo lista. ✗ significa que su web no lo lista, lo que no prueba que falte: una extensión o un plugin puede añadirlo. Los datos de las otras herramientas salen de sus webs, leídas el 16 de noviembre de 2026 (las tres filas de bases de datos, los nombres de las herramientas y los datos del agente se revisaron de nuevo el 6 de diciembre de 2026). La columna de jplus2 es la versión completa; jplus2 Lite es solo el editor, sin el agente de IA ni SQL.",
+    "text": "Una tabla, siete herramientas. ✓ significa que la propia web de la herramienta lo lista. ✗ significa que su web no lo lista, lo que no prueba que falte: una extensión o un plugin puede añadirlo. Los datos de las otras herramientas salen de sus webs, leídas el 16 de noviembre de 2026 (todas las filas se revisaron de nuevo el 6 de diciembre de 2026). La columna de jplus2 es la versión completa; jplus2 Lite es solo el editor, sin el agente de IA ni SQL.",
     "corner": "",
     "names": [
       "jplus2 (completa)",

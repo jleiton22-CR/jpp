@@ -43,7 +43,7 @@
     },
     {
       "h2": "jplus2 and Nextpad++",
-      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\">Feature</th><th scope=\"col\">jplus2 (full)</th><th scope=\"col\">Nextpad++</th></tr></thead><tbody><tr><th scope=\"row\">Built-in AI assistant, agent or terminal</th><td>Yes</td><td>Not described on its website</td></tr><tr><th scope=\"row\">License</th><td>Proprietary; Lite is free</td><td>Free and open source (GPL v3)</td></tr><tr><th scope=\"row\">Plugins</th><td>None</td><td>Plugin Admin, with Windows Notepad++ plugins being ported</td></tr><tr><th scope=\"row\">Platforms</th><td>macOS</td><td>macOS and Linux</td></tr></tbody></table></div><p>Nextpad++ is a Mac port of Notepad++, not an AI editor. If you want an open-source, plugin-friendly editor it is a good fit; if you want an agent inside the editor, that is what jplus2's full version adds.</p>"
+      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\">Feature</th><th scope=\"col\">jplus2 (full)</th><th scope=\"col\">Nextpad++</th></tr></thead><tbody><tr><th scope=\"row\">Built-in AI assistant, agent or terminal</th><td>Yes</td><td>Not described on its website</td></tr><tr><th scope=\"row\">License</th><td>Proprietary; Lite is free</td><td>Free and open source (GPL v3)</td></tr><tr><th scope=\"row\">Plugins</th><td>None</td><td>Plugin Admin, with Windows Notepad++ plugins being ported</td></tr><tr><th scope=\"row\">Platforms</th><td>macOS</td><td>macOS, Linux and iOS</td></tr></tbody></table></div><p>Nextpad++ is a Mac port of Notepad++, not an AI editor. If you want an open-source, plugin-friendly editor it is a good fit; if you want an agent inside the editor, that is what jplus2's full version adds.</p>"
     },
     {
       "h2": "Is it available now?",
@@ -51,7 +51,7 @@
     },
     {
       "h2": "How this was checked",
-      "html": "<p>The facts about other tools come from their public documentation and websites, read on 16 November 2026 (names, AGENTS.md, bring-your-own-key, local models and the step limit checked again on 6 December 2026): Cursor, now Grok Build (cursor.com/docs, which now redirects to docs.grok.com), Windsurf (docs.windsurf.com), VS Code (code.visualstudio.com/docs), Sublime Text (sublimetext.com) and Nextpad++ (nextpad.org). A feature marked as not listed means the site does not describe it, not that it does not exist. These products change often, so check their sites for the current state. All names are trademarks of their owners; jplus2 is not affiliated with them. Cursor is now called Grok Build and Windsurf is now called Devin Desktop.</p>"
+      "html": "<p>The facts about other tools come from their public documentation and websites, read on 16 November 2026 (every fact in the tables was checked again on 6 December 2026): Cursor, now Grok Build (cursor.com/docs, which now redirects to docs.grok.com), Windsurf (docs.windsurf.com), VS Code (code.visualstudio.com/docs), Sublime Text (sublimetext.com) and Nextpad++ (nextpad.org). A feature marked as not listed means the site does not describe it, not that it does not exist. These products change often, so check their sites for the current state. All names are trademarks of their owners; jplus2 is not affiliated with them. Cursor is now called Grok Build and Windsurf is now called Devin Desktop.</p>"
     }
   ],
   "faq": [
