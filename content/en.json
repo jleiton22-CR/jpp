@@ -25,7 +25,7 @@
   "hero": {
     "eyebrow": "Version {version} for macOS",
     "title": "A native AI code editor for Mac. <span class=\"grad\">Fast, complete, private.</span>",
-    "text": "A native Cocoa editor built for macOS. Free Lite covers everyday editing in 95 languages; the full version adds SQL on Databricks and Snowflake, GitHub and an AI agent that proposes changes and acts only on your approval, with the local or cloud model you choose.",
+    "text": "A native Cocoa editor built for macOS. Free Lite covers everyday editing in 95 languages; the full version adds SQL with a schema browser and ER diagram for Databricks, Snowflake, SQLite, Excel and more, GitHub and an AI agent that proposes changes and acts only on your approval, with the local or cloud model you choose.",
     "primary": "jplus2 Lite: free, {size}",
     "secondary": "Full version: features and waitlist",
     "app_store": "Full version on the Mac App Store",
@@ -84,8 +84,8 @@
       },
       {
         "icon": "data",
-        "title": "Databricks and Snowflake, one query away",
-        "text": "Connect to Databricks on Azure, AWS or GCP and to Snowflake, and run SQL from the same window as your code. The same SQL tab also queries SQLite files, Excel workbooks and CSV files. Add GitHub and an AI agent in the same window, with no extensions to install."
+        "title": "SQL, schema and ER diagram, next to your code",
+        "text": "Run SQL on Databricks (Azure, AWS, GCP), Snowflake, ClickHouse, SQLite files, Excel workbooks and CSV files from the same window as your code. Browse the schema, get autocomplete for your own tables and columns, edit rows in a grid and see the database as an ER diagram. Add GitHub and an AI agent in the same window, with no extensions to install."
       },
       {
         "icon": "ai",
@@ -117,7 +117,7 @@
           "Agent mode: reads files, shows every change as a diff to Apply or Cancel, and shows every command in the Terminal panel with Run and Reject; the output goes back to the assistant",
           "Reads AGENTS.md, CLAUDE.md or .cursorrules from your project and keeps per-project memories. Type @ to bring in files, open tabs (even unsaved), line ranges, terminals, the diff, the branch or an earlier conversation",
           "Reviews uncommitted changes or pull requests, and runs your own prompts from ai-commands.json",
-          "Claude with your own API key, any OpenAI-compatible endpoint (including a local model such as Ollama), or a company gateway",
+          "Claude with your own API key, any OpenAI-compatible endpoint, a local model through Ollama (Detect Ollama lists your installed models, and Ollama's own API lets you choose how much text the model reads), or a company gateway",
           "Saves your conversations: reopen, search and export them as Markdown. Switch between Claude models from a menu under the chat",
           "Inline suggestions (off by default): the next lines appear as grey text while you type. Tab accepts them, Option-Right takes one word, Escape drops them",
           "MCP servers. Connect the agent to tool servers over HTTP, and every call asks for your approval first",
@@ -140,7 +140,9 @@
           "Icon toolbars you show or hide one by one (Editing, Code, View, Panels), and a status bar you can hide",
           "16 text encodings, with Reopen with Encoding, and Compare Two Files as a diff",
           "Session restore that keeps even your unsaved text",
-          "Tabs that mark unsaved changes and can be dragged to reorder. Match macOS, Light or Dark appearance"
+          "Tabs that mark unsaved changes and can be dragged to reorder. Match macOS, Light or Dark appearance",
+          "Four extra editor themes, Dusk, Meadow, Ember and Contrast (high legibility), each in light and dark",
+          "A + button on the tab bar in both tab styles, and Shortcuts actions: Open My Last File and New Document (macOS 14 or later)"
         ],
         "image": "overview",
         "alt": "The jplus2 editor with the explorer sidebar and a Python file.",
@@ -196,18 +198,20 @@
       {
         "id": "sql",
         "eyebrow": "Databases",
-        "title": "Databricks and Snowflake, right next to your code.",
-        "text": "Save a Databricks or Snowflake connection once, then press ⌘↩ in a SQL tab. The results arrive in a grid you can copy or export as CSV, an Excel workbook (.xlsx) or JSON. They connect through their own SQL APIs, so there is no client tool to install.",
+        "title": "SQL next to your code: Databricks, Snowflake, ClickHouse and your files.",
+        "text": "Save a connection once, then press ⌘↩ in a SQL tab. The results arrive in a grid you can copy, chart or export as CSV, an Excel workbook (.xlsx) or JSON. Databricks, Snowflake and ClickHouse connect through their own APIs, so there is no client tool to install.",
         "bullets": [
           "Databricks on Azure, AWS and GCP",
           "Snowflake",
+          "ClickHouse, over its HTTP interface",
           "Azure SQL, SQL Server and Synapse",
-          "PostgreSQL (including Azure Database for PostgreSQL)",
+          "PostgreSQL (including Azure Database for PostgreSQL), CockroachDB and Amazon Redshift",
           "MySQL and MariaDB (including Azure Database for MySQL)",
-          "SQLite files, with nothing to install",
+          "SQLite and DuckDB files",
           "Excel workbooks and CSV files: every sheet becomes a table",
+          "Chart any column of numbers as bars or a line, and copy the picture",
           "Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name",
-          "Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL and MariaDB connections are not offered there"
+          "Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB and DuckDB connections are not offered there (they need command-line tools). Databricks, Snowflake, ClickHouse, SQLite, Excel and CSV work"
         ],
         "image": "excel",
         "alt": "A SQL query over an Excel workbook, with the results in a grid under the code.",
@@ -217,12 +221,13 @@
         "id": "er",
         "eyebrow": "Schema and ER diagram",
         "title": "See how your database fits together.",
-        "text": "Open a SQLite file, an Excel workbook or a CSV and jplus2 draws the entity-relationship diagram: every table with its columns and types, primary keys marked PK, foreign keys marked FK, and a line for each relationship. The schema browser lists the same tables and columns in a sidebar, and the SQL box autocompletes table and column names from it.",
+        "text": "jplus2 draws the entity-relationship diagram of a database: every table as a box with its columns and types, primary keys marked PK, foreign keys marked FK, and a line from each foreign key to the key it points to. Drag a table to move it, copy the picture or save it as a PNG. The schema browser lists the same tables, views and columns in a window, and the SQL box autocompletes your table and column names from it.",
         "bullets": [
-          "ER diagram of the whole database, drawn from its real keys",
-          "Schema browser with tables, views, columns, types and keys",
-          "SQL autocomplete that knows your tables and columns",
-          "Also on iPhone and iPad (iPhone and iPad Full)"
+          "Relationships are read from SQLite, PostgreSQL, CockroachDB, Redshift, MySQL and SQL Server; for other sources only the tables are drawn",
+          "Schema browser (⇧⌘B) with tables, views, columns, types and keys, and a filter",
+          "SQL autocomplete that knows your tables, and the columns of a table or alias",
+          "Also on iPhone and iPad, for SQLite, Excel and CSV files and for the read-only copies of ClickHouse, Databricks and Snowflake",
+          "New in version 1.0.4, which is in App Store review"
         ],
         "image": "er-diagram",
         "alt": "The ER diagram of a database: tables with PK and FK columns joined by relationship lines.",
@@ -235,8 +240,10 @@
         "text": "In a table with a primary key you can change a cell, add a row or delete one right in the grid. Changes are highlighted (yellow edited, green new, red deleted) and nothing is written until you press Apply, which shows the exact SQL first.",
         "bullets": [
           "Changed, new and deleted rows are colour-marked before you apply",
-          "Applied as plain UPDATE, INSERT and DELETE, found by primary key",
-          "ClickHouse, Databricks and Snowflake open as read-only copies on iPhone and iPad: up to 20,000 rows per table, nothing on the server is changed"
+          "Applied as plain UPDATE, INSERT and DELETE, found by primary key, in one transaction: all of them or none",
+          "On the Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite and DuckDB (the first 1,000 rows). Views, Excel, CSV, ClickHouse, Snowflake, Databricks and Redshift are read only",
+          "On iPhone and iPad: SQLite tables with a primary key. ClickHouse, Databricks and Snowflake open as read-only copies (up to 20,000 rows per table); nothing on the server is changed",
+          "New in version 1.0.4, which is in App Store review"
         ],
         "image": "edit-rows",
         "alt": "A data grid with an edited cell in yellow, a new row in green, a deleted row in red and an Apply 4 Changes button.",
@@ -309,7 +316,7 @@
   "privacy_page": {
     "title": "Privacy Policy",
     "description": "jplus2 collects no data: no accounts, no analytics, no tracking. See what the app, this website and the Lite download do with your information.",
-    "updated": "Last updated: 29 November 2026",
+    "updated": "Last updated: 6 December 2026",
     "intro": "jplus2 is a code editor for the Mac, iPhone and iPad made by Jason Leiton. It does not collect any data about you.",
     "sections": [
       {
@@ -330,7 +337,7 @@
       },
       {
         "title": "Services you connect",
-        "body": "<p>jplus2 talks to other services only when you set them up and ask for something:</p><ul><li><strong>Databases.</strong> If you add a database connection, your queries go directly from your Mac to the server you entered.</li><li><strong>GitHub.</strong> If you connect a GitHub account, jplus2 uses it to list your repositories and show their folders and files, to create and merge pull requests, to clone, push and pull, and to create gists when you ask. Files you open from GitHub are saved as temporary copies on your Mac.</li><li><strong>AI models.</strong> If you connect a model, the question you type, and the file and selection you chose to include, are sent to that model's provider (for example Anthropic) when you press Send. If you also switch on Inline Suggestions (off unless you turn it on), the code around your cursor (about 100 lines of the file you are editing) is sent to that same model each time you pause typing, to propose the next lines. That provider's own terms and privacy policy apply to what it receives.</li><li><strong>MCP servers.</strong> If you add MCP servers in AI &gt; MCP Servers… and use Agent mode, jplus2 connects to the addresses you listed (to ask which tools they offer) and, after you approve each call, sends the arguments of that call to that server. What the server returns is passed to your AI model. Those servers are run by third parties you chose, and their own terms and privacy policies apply. The list, with any token you put in it, is kept in a private file on your Mac.</li></ul><p>Connection details are stored on your Mac, and passwords, tokens and API keys are stored in the macOS Keychain. None of this passes through the developer of jplus2.</p>"
+        "body": "<p>jplus2 talks to other services only when you set them up and ask for something:</p><ul><li><strong>Databases.</strong> If you add a database connection, your queries go directly from your Mac to the server you entered. On iPhone and iPad (version 1.0.4), a ClickHouse, Databricks or Snowflake connection sends only read statements (SELECT and SHOW) to the address you typed and keeps a copy of the tables, up to 20,000 rows each, on your device; nothing on the server is changed.</li><li><strong>GitHub.</strong> If you connect a GitHub account, jplus2 uses it to list your repositories and show their folders and files, to create and merge pull requests, to clone, push and pull, and to create gists when you ask. Files you open from GitHub are saved as temporary copies on your Mac.</li><li><strong>AI models.</strong> If you connect a model, the question you type, and the file and selection you chose to include, are sent to that model's provider (for example Anthropic) when you press Send. If you also switch on Inline Suggestions (off unless you turn it on), the code around your cursor (about 100 lines of the file you are editing) is sent to that same model each time you pause typing, to propose the next lines. That provider's own terms and privacy policy apply to what it receives.</li><li><strong>MCP servers.</strong> If you add MCP servers in AI &gt; MCP Servers… and use Agent mode, jplus2 connects to the addresses you listed (to ask which tools they offer) and, after you approve each call, sends the arguments of that call to that server. What the server returns is passed to your AI model. Those servers are run by third parties you chose, and their own terms and privacy policies apply. The list, with any token you put in it, is kept in a private file on your Mac.</li></ul><p>Connection details are stored on your Mac, and passwords, tokens and API keys are stored in the macOS Keychain. None of this passes through the developer of jplus2.</p>"
       },
       {
         "title": "This website",
@@ -382,7 +389,7 @@
       },
       {
         "title": "Running SQL",
-        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections.</p>"
+        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 (in App Store review) adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong>, an ER diagram and ClickHouse; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>"
       },
       {
         "title": "Debugging Python",
@@ -402,7 +409,7 @@
       },
       {
         "title": "The Mac App Store version",
-        "body": "<p>Apple requires App Store apps to run in a sandbox, so that version uses only the tools from macOS and Xcode. It cannot start a program it has just built from C, C++ or Objective-C, and it does not offer PostgreSQL, MySQL or SQL Server connections. When a compiler needs other files in the same folder, press <strong>Allow Folder Access…</strong> in the output pane. Claude CLI cannot be started from the sandbox either, so the assistant button always opens the chat.</p>"
+        "body": "<p>Apple requires App Store apps to run in a sandbox, so that version uses only the tools from macOS and Xcode. It cannot start a program it has just built from C, C++ or Objective-C, and it does not offer connections that need command-line tools, such as PostgreSQL, MySQL, SQL Server, CockroachDB, Redshift or DuckDB. When a compiler needs other files in the same folder, press <strong>Allow Folder Access…</strong> in the output pane. Claude CLI cannot be started from the sandbox either, so the assistant button always opens the chat.</p>"
       },
       {
         "title": "Contact",
@@ -421,7 +428,7 @@
   "editions": {
     "eyebrow": "Versions",
     "title": "jplus2 on Mac, iPhone and iPad",
-    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is on the Mac App Store and jplus2 for iPhone is on the App Store, both in version 1.0.2 with iCloud Drive and Handoff. The iPad version is coming soon.",
+    "text": "Four versions of the same editor. jplus2 Lite for the Mac is free and downloads from this page. The full jplus2 for the Mac is on the Mac App Store and jplus2 for iPhone is on the App Store, both in version 1.0.2 with iCloud Drive and Handoff. Version 1.0.4 of both, with the schema browser, ER diagram, row editing and more database engines, is in App Store review. The iPad version is coming soon.",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Free",
@@ -524,7 +531,22 @@
         "yes"
       ],
       [
-        "SQL on Databricks, Snowflake, SQLite, Excel and CSV",
+        "SQL on Databricks, Snowflake, ClickHouse, SQLite, Excel and CSV",
+        "no",
+        "yes"
+      ],
+      [
+        "Schema browser, SQL autocomplete from your tables and columns, and an ER diagram (version 1.0.4)",
+        "no",
+        "yes"
+      ],
+      [
+        "Edit rows in a grid, review the SQL, then apply (version 1.0.4)",
+        "no",
+        "yes"
+      ],
+      [
+        "Chart of query results, extra editor themes and Shortcuts actions (version 1.0.4)",
         "no",
         "yes"
       ],
@@ -579,6 +601,7 @@
         "Row of code keys above the keyboard, and the space bar as a trackpad",
         "Pull requests on GitHub: read diffs, comment, approve, merge",
         "Open CSV, Excel and SQLite files as tables and query them with SQL",
+        "Version 1.0.4 (in review): schema browser, SQL autocomplete, row editing, ER diagram, and read-only ClickHouse, Databricks and Snowflake",
         "AI agent that proposes changes you approve, with your own key or Apple's on-device model",
         "The jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device"
       ],
@@ -591,7 +614,7 @@
       "items": [
         "Tabs that remember your session, even text you had not saved",
         "Explorer, Go to Anything and a command palette",
-        "GitHub pull requests, SQL on tables and the approval-based AI agent",
+        "GitHub pull requests, SQL on tables with a schema browser and ER diagram, and the approval-based AI agent",
         "Version history and recoverable deletes, so a mistake can be undone",
         "The jplus2 folder in iCloud Drive and Handoff"
       ],
@@ -630,7 +653,7 @@
       },
       {
         "title": "Tables and SQL",
-        "text": "Open CSV, Excel and SQLite files as tables you can sort and filter, and query them with SQL. The file is never changed."
+        "text": "Open CSV, Excel and SQLite files as tables you can sort and filter, and query them with SQL. Version 1.0.4 adds a schema browser, SQL autocomplete, an ER diagram and row editing for SQLite tables with a primary key: the SQL is shown first, and a file is changed only when you apply it."
       },
       {
         "title": "AI agent with approval",
@@ -645,7 +668,7 @@
         "text": "On the iPhone, a row of code keys and a space bar that moves the cursor. On both: the Files app, 16 encodings, light and dark appearance, Siri and Shortcuts, and widgets."
       }
     ],
-    "note": "No compilers and no database connections: running code, the terminal, the debugger and SQL on Databricks and Snowflake stay in the full jplus2 for the Mac.",
+    "note": "No compilers and no command-line database clients: running code, the terminal, the debugger and the other database engines stay in the full jplus2 for the Mac. Version 1.0.4 adds read-only connections to ClickHouse, Databricks and Snowflake.",
     "image_alt": "jplus2 on iPad in landscape: the icon bars under the toolbar, the Explorer sidebar with a project's folders, a Python file with syntax colouring and the minimap on the right.",
     "badge_note": "Being prepared for the App Store. Details may change before it is published.",
     "image_alt_phone": "jplus2 on iPhone: a code file with syntax colouring and a row of code keys above the keyboard."
@@ -783,7 +806,7 @@
       ],
       [
         "The full version adds",
-        "IntelliSense, compile and run, a Python debugger, SQL (Databricks, Snowflake, SQLite, Excel and CSV files), GitHub, an AI assistant with an Agent mode that proposes file changes and terminal commands for your approval (Claude with your own API key, OpenAI-compatible services or local models such as Ollama) and a built-in guide in English and Spanish"
+        "IntelliSense, compile and run, a Python debugger, SQL (Databricks, Snowflake, ClickHouse, SQLite, Excel and CSV files, with a schema browser, ER diagram and row editing), GitHub, an AI assistant with an Agent mode that proposes file changes and terminal commands for your approval (Claude with your own API key, OpenAI-compatible services or local models such as Ollama) and a built-in guide in English and Spanish"
       ],
       [
         "Privacy",
@@ -864,7 +887,7 @@
     "know_title": "Good to know before you write",
     "know": [
       "jplus2 is made by a single developer, and it is closed source. There is no plugin system.",
-      "The full version is on the Mac App Store; the free Lite version downloads from jplus2.com. The Mac App Store version does not offer the Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL or MariaDB connections.",
+      "The full version is on the Mac App Store; the free Lite version downloads from jplus2.com. The Mac App Store version does not offer the connections that need command-line tools (Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB and DuckDB).",
       "Since version 1.0.2, the Lite download is signed with a Developer ID and notarized by Apple.",
       "Comparisons on this site cite each vendor's own pages and say when they were checked."
     ],
@@ -922,7 +945,7 @@
   "compare": {
     "eyebrow": "Compared",
     "title": "jplus2 next to six other editors",
-    "text": "One table, seven tools. ✓ means the tool's own website lists it. ✗ means its website does not list it, which is not proof that it is missing: an extension or plugin may add it. The other tools' facts come from their websites, read on 16 November 2026. The jplus2 column is the full version; jplus2 Lite is the editor only, without the AI agent or SQL.",
+    "text": "One table, seven tools. ✓ means the tool's own website lists it. ✗ means its website does not list it, which is not proof that it is missing: an extension or plugin may add it. The other tools' facts come from their websites, read on 16 November 2026 (the three database rows were checked again on 6 December 2026). The jplus2 column is the full version; jplus2 Lite is the editor only, without the AI agent or SQL.",
     "corner": "",
     "names": [
       "jplus2 (full)",
@@ -1007,7 +1030,7 @@
         ]
       ],
       [
-        "Run SQL on Databricks, Snowflake and SQLite",
+        "Run SQL on Databricks, Snowflake, ClickHouse and SQLite",
         [
           "y",
           "n",
@@ -1020,6 +1043,42 @@
       ],
       [
         "Query Excel and CSV files with SQL",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "Schema browser and SQL autocomplete from your tables",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "ER diagram of a database",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "Edit table rows in a grid, with the SQL shown first",
         [
           "y",
           "n",
@@ -1086,7 +1145,7 @@
         "windsurf.com, which now redirects to devin.ai/desktop: Windsurf is now called Devin Desktop"
       ]
     ],
-    "note": "These products change often. If something here is out of date, write to us at {email} and we will fix it. All names are trademarks of their owners; jplus2 is not affiliated with them.",
+    "note": "These products change often. If something here is out of date, write to us at {email} and we will fix it. All names are trademarks of their owners; jplus2 is not affiliated with them. The jplus2 column includes version 1.0.4 (schema browser, ER diagram, row editing, ClickHouse), which is in App Store review.",
     "more": "Read the detailed comparison of the AI agent",
     "tab": "Compare",
     "yes": "Listed",
@@ -1167,7 +1226,7 @@
     "empty_table": "No data loaded yet.",
     "run": "Run query",
     "shortcut": "or press ⌘↩ / Ctrl+↩",
-    "after": "That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks and Snowflake, and you can export the results.",
+    "after": "That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks, Snowflake and ClickHouse, and you can browse the schema, see an ER diagram, chart and export the results.",
     "cta_live": "Get jplus2 on the Mac App Store",
     "cta_soon": "Get notified when the full version is out",
     "msg": {

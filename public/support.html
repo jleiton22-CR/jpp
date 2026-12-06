@@ -71,7 +71,7 @@
 <h2>A language has no compiler yet</h2>
 <p>Choose <strong>Run ▸ Manage Compilers…</strong> to see what is installed. The Mac App Store version runs in Apple's sandbox: it starts only the tools that come with macOS and Xcode, and it does not download or install compilers. If the tool you need comes with Xcode, install Xcode and try again.</p>
 <h2>Running SQL</h2>
-<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections.</p>
+<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 (in App Store review) adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong>, an ER diagram and ClickHouse; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>
 <h2>Debugging Python</h2>
 <p>Click the margin next to a line to set a breakpoint, then press <code>F6</code>. Use the toolbar to step through the code.</p>
 <h2>Finding files, symbols and commands</h2>
@@ -81,7 +81,7 @@
 <h2>Light or dark appearance</h2>
 <p>Choose <strong>jplus2 ▸ Settings ▸ Appearance</strong>: <strong>Match macOS</strong> (the default), <strong>Light</strong> or <strong>Dark</strong>. The choice sets the whole app and the colours of the code.</p>
 <h2>The Mac App Store version</h2>
-<p>Apple requires App Store apps to run in a sandbox, so that version uses only the tools from macOS and Xcode. It cannot start a program it has just built from C, C++ or Objective-C, and it does not offer PostgreSQL, MySQL or SQL Server connections. When a compiler needs other files in the same folder, press <strong>Allow Folder Access…</strong> in the output pane. Claude CLI cannot be started from the sandbox either, so the assistant button always opens the chat.</p>
+<p>Apple requires App Store apps to run in a sandbox, so that version uses only the tools from macOS and Xcode. It cannot start a program it has just built from C, C++ or Objective-C, and it does not offer connections that need command-line tools, such as PostgreSQL, MySQL, SQL Server, CockroachDB, Redshift or DuckDB. When a compiler needs other files in the same folder, press <strong>Allow Folder Access…</strong> in the output pane. Claude CLI cannot be started from the sandbox either, so the assistant button always opens the chat.</p>
 <h2>Contact</h2>
 <p>Write to <a href="mailto:leiton@live.com?subject=J%2B%2B">leiton@live.com</a>. Please include your macOS version and what you were doing.</p>
 </article>

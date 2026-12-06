@@ -25,7 +25,7 @@
   "hero": {
     "eyebrow": "Versión {version} para macOS",
     "title": "Un editor de código nativo con IA para Mac. <span class=\"grad\">Rápido, completo y privado.</span>",
-    "text": "Un editor Cocoa nativo creado para macOS. Lite, gratis, cubre la edición diaria en 95 lenguajes; la versión completa añade SQL en Databricks y Snowflake, GitHub y un agente de IA que propone cambios y solo actúa con tu aprobación, con el modelo local o en la nube que elijas.",
+    "text": "Un editor Cocoa nativo para macOS. Lite, gratis, cubre la edición diaria en 95 lenguajes; la versión completa añade SQL con explorador de esquema y diagrama ER para Databricks, Snowflake, SQLite, Excel y más, GitHub y un agente de IA que propone cambios y solo actúa con tu aprobación, con el modelo local o en la nube que elijas.",
     "primary": "jplus2 Lite: gratis, {size}",
     "secondary": "Versión completa: funciones y lista de espera",
     "app_store": "Versión completa en el Mac App Store",
@@ -84,8 +84,8 @@
       },
       {
         "icon": "data",
-        "title": "Databricks y Snowflake, a una consulta",
-        "text": "Conéctate a Databricks en Azure, AWS o GCP y a Snowflake, y ejecuta SQL desde la misma ventana que tu código. La misma pestaña SQL también consulta archivos SQLite, libros de Excel y archivos CSV. Suma GitHub y un agente de IA en la misma ventana, sin extensiones que instalar."
+        "title": "SQL, esquema y diagrama ER, junto a tu código",
+        "text": "Ejecuta SQL en Databricks (Azure, AWS, GCP), Snowflake, ClickHouse, archivos SQLite, libros de Excel y archivos CSV desde la misma ventana que tu código. Explora el esquema, autocompleta tus propias tablas y columnas, edita filas en una tabla y mira la base de datos como un diagrama ER. Añade GitHub y un agente de IA en la misma ventana, sin extensiones que instalar."
       },
       {
         "icon": "ai",
@@ -117,7 +117,7 @@
           "Modo Agente: lee archivos, muestra cada cambio como diff para Aplicar o Cancelar y muestra cada comando en el panel Terminal con Run y Reject; la salida vuelve al asistente",
           "Lee AGENTS.md, CLAUDE.md o .cursorrules de tu proyecto y guarda memorias por proyecto. Escribe @ para traer archivos, pestañas abiertas (incluso sin guardar), rangos de líneas, terminales, el diff, la rama o una conversación anterior",
           "Revisa cambios sin confirmar o pull requests, y ejecuta tus propios prompts desde ai-commands.json",
-          "Claude con tu propia clave de API, cualquier servicio compatible con OpenAI (incluido un modelo local como Ollama) o un gateway de empresa",
+          "Claude con tu propia clave de API, cualquier endpoint compatible con OpenAI, un modelo local con Ollama (Detect Ollama lista tus modelos instalados y la API propia de Ollama te deja elegir cuánto texto lee el modelo), o una pasarela de empresa",
           "Guarda tus conversaciones: reábrelas, búscalas y expórtalas como Markdown. Cambia entre modelos de Claude desde un menú bajo el chat",
           "Sugerencias en línea (desactivadas por defecto): las siguientes líneas aparecen en gris mientras escribes. Tab las acepta, Option-Derecha toma una palabra y Escape las descarta",
           "Servidores MCP. Conecta el agente a servidores de herramientas por HTTP; cada llamada pide tu aprobación antes",
@@ -140,7 +140,9 @@
           "Barras de iconos que muestras u ocultas una a una (Edición, Código, Vista, Paneles) y una barra de estado que puedes ocultar",
           "16 codificaciones de texto, con Reopen with Encoding, y Comparar dos archivos como diff",
           "Restauración de la sesión que conserva hasta el texto sin guardar",
-          "Pestañas que marcan los cambios sin guardar y se pueden arrastrar para reordenar. Apariencia Match macOS, Light o Dark"
+          "Pestañas que marcan los cambios sin guardar y se pueden arrastrar para reordenar. Apariencia Match macOS, Light o Dark",
+          "Cuatro temas de editor más, Dusk, Meadow, Ember y Contrast (alta legibilidad), cada uno en claro y oscuro",
+          "Un botón + en la barra de pestañas en ambos estilos, y acciones de Atajos: Open My Last File y New Document (macOS 14 o posterior)"
         ],
         "image": "overview",
         "alt": "El editor de jplus2 con el explorador lateral y un archivo de Python.",
@@ -196,18 +198,20 @@
       {
         "id": "sql",
         "eyebrow": "Bases de datos",
-        "title": "Databricks y Snowflake, justo al lado de tu código.",
-        "text": "Guarda una conexión a Databricks o Snowflake una vez y pulsa ⌘↩ en una pestaña SQL. Los resultados llegan a una tabla que puedes copiar o exportar como CSV, libro de Excel (.xlsx) o JSON. Se conectan mediante sus propias API de SQL, así que no hay que instalar ninguna herramienta cliente.",
+        "title": "SQL junto a tu código: Databricks, Snowflake, ClickHouse y tus archivos.",
+        "text": "Guarda una conexión una vez y pulsa ⌘↩ en una pestaña SQL. Los resultados llegan a una tabla que puedes copiar, graficar o exportar como CSV, libro de Excel (.xlsx) o JSON. Databricks, Snowflake y ClickHouse se conectan mediante sus propias API, así que no hay que instalar ninguna herramienta cliente.",
         "bullets": [
           "Databricks en Azure, AWS y GCP",
           "Snowflake",
+          "ClickHouse, mediante su interfaz HTTP",
           "Azure SQL, SQL Server y Synapse",
-          "PostgreSQL (incluido Azure Database for PostgreSQL)",
+          "PostgreSQL (incluido Azure Database for PostgreSQL), CockroachDB y Amazon Redshift",
           "MySQL y MariaDB (incluido Azure Database for MySQL)",
-          "Archivos SQLite, sin instalar nada",
+          "Archivos SQLite y DuckDB",
           "Libros de Excel y archivos CSV: cada hoja se convierte en una tabla",
+          "Grafica cualquier columna de números como barras o línea, y copia la imagen",
           "Export guarda los resultados como CSV, libro de Excel o JSON, en Descargas y con un nombre con fecha",
-          "Versión del Mac App Store: no ofrece las conexiones a Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL ni MariaDB"
+          "Versión del Mac App Store: no ofrece las conexiones a Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB ni DuckDB (necesitan herramientas de línea de comandos). Databricks, Snowflake, ClickHouse, SQLite, Excel y CSV funcionan"
         ],
         "image": "excel",
         "alt": "Una consulta SQL sobre un libro de Excel, con los resultados en una tabla bajo el código.",
@@ -217,12 +221,13 @@
         "id": "er",
         "eyebrow": "Esquema y diagrama ER",
         "title": "Mira cómo encaja tu base de datos.",
-        "text": "Abre un archivo SQLite, un libro de Excel o un CSV y jplus2 dibuja el diagrama entidad-relación: cada tabla con sus columnas y tipos, las claves primarias marcadas PK, las foráneas marcadas FK y una línea por cada relación. El explorador de esquema lista las mismas tablas y columnas en una barra lateral, y la caja SQL autocompleta tablas y columnas a partir de él.",
+        "text": "jplus2 dibuja el diagrama entidad-relación de una base de datos: cada tabla como una caja con sus columnas y tipos, las claves primarias marcadas PK, las foráneas marcadas FK y una línea desde cada clave foránea hasta la clave a la que apunta. Arrastra una tabla para moverla, copia la imagen o guárdala como PNG. El explorador de esquema lista las mismas tablas, vistas y columnas en una ventana, y la caja SQL autocompleta tus nombres de tablas y columnas a partir de él.",
         "bullets": [
-          "Diagrama ER de toda la base de datos, dibujado con sus claves reales",
-          "Explorador de esquema con tablas, vistas, columnas, tipos y claves",
-          "Autocompletado SQL que conoce tus tablas y columnas",
-          "También en iPhone y iPad (iPhone y iPad Full)"
+          "Las relaciones se leen en SQLite, PostgreSQL, CockroachDB, Redshift, MySQL y SQL Server; en otras fuentes solo se dibujan las tablas",
+          "Explorador de esquema (⇧⌘B) con tablas, vistas, columnas, tipos y claves, y un filtro",
+          "Autocompletado SQL que conoce tus tablas y las columnas de una tabla o alias",
+          "También en iPhone y iPad, para archivos SQLite, Excel y CSV y para las copias de solo lectura de ClickHouse, Databricks y Snowflake",
+          "Novedad de la versión 1.0.4, que está en revisión en la App Store"
         ],
         "image": "er-diagram",
         "alt": "El diagrama ER de una base de datos: tablas con columnas PK y FK unidas por líneas de relación.",
@@ -235,8 +240,10 @@
         "text": "En una tabla con clave primaria puedes cambiar una celda, añadir una fila o borrarla directamente en la tabla. Los cambios se resaltan (amarillo editado, verde nuevo, rojo borrado) y no se escribe nada hasta que pulsas Aplicar, que antes muestra el SQL exacto.",
         "bullets": [
           "Las filas cambiadas, nuevas y borradas se marcan con color antes de aplicar",
-          "Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria",
-          "ClickHouse, Databricks y Snowflake se abren como copias de solo lectura en iPhone y iPad: hasta 20.000 filas por tabla, no se cambia nada en el servidor"
+          "Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria, en una sola transacción: todos o ninguno",
+          "En el Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite y DuckDB (las primeras 1.000 filas). Las vistas, Excel, CSV, ClickHouse, Snowflake, Databricks y Redshift son de solo lectura",
+          "En iPhone y iPad: tablas SQLite con clave primaria. ClickHouse, Databricks y Snowflake se abren como copias de solo lectura (hasta 20.000 filas por tabla); no se cambia nada en el servidor",
+          "Novedad de la versión 1.0.4, que está en revisión en la App Store"
         ],
         "image": "edit-rows",
         "alt": "Una tabla de datos con una celda editada en amarillo, una fila nueva en verde, una borrada en rojo y un botón Apply 4 Changes.",
@@ -309,7 +316,7 @@
   "privacy_page": {
     "title": "Política de privacidad",
     "description": "jplus2 no recopila datos: sin cuentas, sin analíticas, sin rastreo. Qué hacen la app, este sitio web y la descarga Lite con tu información.",
-    "updated": "Última actualización: 29 de noviembre de 2026",
+    "updated": "Última actualización: 6 de diciembre de 2026",
     "intro": "jplus2 es un editor de código para Mac, iPhone y iPad creado por Jason Leiton. No recopila ningún dato sobre ti.",
     "sections": [
       {
@@ -330,7 +337,7 @@
       },
       {
         "title": "Servicios que conectas",
-        "body": "<p>jplus2 se comunica con otros servicios solo cuando tú los configuras y pides algo:</p><ul><li><strong>Bases de datos.</strong> Si añades una conexión a una base de datos, tus consultas van directamente de tu Mac al servidor que indicaste.</li><li><strong>GitHub.</strong> Si conectas una cuenta de GitHub, jplus2 la usa para mostrar tus repositorios con sus carpetas y archivos, para crear y fusionar pull requests, para clonar, enviar y recibir cambios, y para crear gists cuando lo pides. Los archivos que abres desde GitHub se guardan como copias temporales en tu Mac.</li><li><strong>Modelos de IA.</strong> Si conectas un modelo, la pregunta que escribes, y el archivo y la selección que elegiste incluir, se envían al proveedor de ese modelo (por ejemplo, Anthropic) cuando pulsas Enviar. Si además activas las sugerencias en línea (apagadas salvo que las enciendas), el código alrededor del cursor (unas 100 líneas del archivo que editas) se envía a ese mismo modelo cada vez que haces una pausa al escribir, para proponer las líneas siguientes. A lo que ese proveedor recibe se aplican sus propios términos y su política de privacidad.</li><li><strong>Servidores MCP.</strong> Si añades servidores MCP en AI &gt; MCP Servers… y usas el modo Agente, jplus2 se conecta a las direcciones que indicaste (para preguntar qué herramientas ofrecen) y, tras aprobar tú cada llamada, envía los argumentos de esa llamada a ese servidor. Lo que el servidor devuelve se pasa a tu modelo de IA. Esos servidores los gestionan terceros que tú elegiste, y se aplican sus propios términos y políticas de privacidad. La lista, con cualquier token que pongas en ella, se guarda en un archivo privado en tu Mac.</li></ul><p>Los datos de conexión se guardan en tu Mac, y las contraseñas, los tokens y las claves de API se guardan en el Llavero de macOS. Nada de esto pasa por el desarrollador de jplus2.</p>"
+        "body": "<p>jplus2 se comunica con otros servicios solo cuando tú los configuras y pides algo:</p><ul><li><strong>Bases de datos.</strong> Si añades una conexión a una base de datos, tus consultas van directamente de tu Mac al servidor que indicaste. En iPhone y iPad (versión 1.0.4), una conexión a ClickHouse, Databricks o Snowflake envía solo instrucciones de lectura (SELECT y SHOW) a la dirección que escribiste y guarda en tu dispositivo una copia de las tablas, hasta 20.000 filas cada una; no se cambia nada en el servidor.</li><li><strong>GitHub.</strong> Si conectas una cuenta de GitHub, jplus2 la usa para mostrar tus repositorios con sus carpetas y archivos, para crear y fusionar pull requests, para clonar, enviar y recibir cambios, y para crear gists cuando lo pides. Los archivos que abres desde GitHub se guardan como copias temporales en tu Mac.</li><li><strong>Modelos de IA.</strong> Si conectas un modelo, la pregunta que escribes, y el archivo y la selección que elegiste incluir, se envían al proveedor de ese modelo (por ejemplo, Anthropic) cuando pulsas Enviar. Si además activas las sugerencias en línea (apagadas salvo que las enciendas), el código alrededor del cursor (unas 100 líneas del archivo que editas) se envía a ese mismo modelo cada vez que haces una pausa al escribir, para proponer las líneas siguientes. A lo que ese proveedor recibe se aplican sus propios términos y su política de privacidad.</li><li><strong>Servidores MCP.</strong> Si añades servidores MCP en AI &gt; MCP Servers… y usas el modo Agente, jplus2 se conecta a las direcciones que indicaste (para preguntar qué herramientas ofrecen) y, tras aprobar tú cada llamada, envía los argumentos de esa llamada a ese servidor. Lo que el servidor devuelve se pasa a tu modelo de IA. Esos servidores los gestionan terceros que tú elegiste, y se aplican sus propios términos y políticas de privacidad. La lista, con cualquier token que pongas en ella, se guarda en un archivo privado en tu Mac.</li></ul><p>Los datos de conexión se guardan en tu Mac, y las contraseñas, los tokens y las claves de API se guardan en el Llavero de macOS. Nada de esto pasa por el desarrollador de jplus2.</p>"
       },
       {
         "title": "Este sitio web",
@@ -382,7 +389,7 @@
       },
       {
         "title": "Ejecutar SQL",
-        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server.</p>"
+        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. La versión 1.0.4 (en revisión en la App Store) añade <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), autocompletado SQL con tus tablas, <strong>Edit Data…</strong>, un diagrama ER y ClickHouse; la versión de la App Store tampoco ofrece CockroachDB, Redshift ni DuckDB.</p>"
       },
       {
         "title": "Depurar Python",
@@ -402,7 +409,7 @@
       },
       {
         "title": "La versión del Mac App Store",
-        "body": "<p>Apple exige que las apps del App Store funcionen en un entorno aislado, así que esa versión usa solo las herramientas de macOS y de Xcode. No puede iniciar un programa que acaba de compilar en C, C++ u Objective-C, y no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. Cuando un compilador necesite otros archivos de la misma carpeta, pulsa <strong>Allow Folder Access…</strong> en el panel de salida. Claude CLI tampoco se puede iniciar desde el entorno aislado, así que el botón del asistente siempre abre el chat.</p>"
+        "body": "<p>Apple exige que las apps del App Store funcionen en un entorno aislado, así que esa versión usa solo las herramientas de macOS y de Xcode. No puede iniciar un programa que acaba de compilar en C, C++ u Objective-C, y no ofrece las conexiones que necesitan herramientas de línea de comandos, como PostgreSQL, MySQL, SQL Server, CockroachDB, Redshift o DuckDB. Cuando un compilador necesite otros archivos de la misma carpeta, pulsa <strong>Allow Folder Access…</strong> en el panel de salida. Claude CLI tampoco se puede iniciar desde el entorno aislado, así que el botón del asistente siempre abre el chat.</p>"
       },
       {
         "title": "Contacto",
@@ -421,7 +428,7 @@
   "editions": {
     "eyebrow": "Versiones",
     "title": "jplus2 en Mac, iPhone y iPad",
-    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone en el App Store, ambos en la versión 1.0.2 con iCloud Drive y Handoff. La versión para iPad llega pronto.",
+    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, ambos en la versión 1.0.2 con iCloud Drive y Handoff. La versión 1.0.4 de ambos, con explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos, está en revisión en la App Store. La versión para iPad llega pronto.",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Gratis",
@@ -524,7 +531,22 @@
         "yes"
       ],
       [
-        "SQL en Databricks, Snowflake, SQLite, Excel y CSV",
+        "SQL en Databricks, Snowflake, ClickHouse, SQLite, Excel y CSV",
+        "no",
+        "yes"
+      ],
+      [
+        "Explorador de esquema, autocompletado SQL con tus tablas y columnas, y diagrama ER (versión 1.0.4)",
+        "no",
+        "yes"
+      ],
+      [
+        "Editar filas en una tabla, revisar el SQL y aplicar (versión 1.0.4)",
+        "no",
+        "yes"
+      ],
+      [
+        "Gráfico de resultados, temas de editor extra y acciones de Atajos (versión 1.0.4)",
         "no",
         "yes"
       ],
@@ -579,6 +601,7 @@
         "Fila de teclas de código sobre el teclado, y la barra espaciadora como trackpad",
         "Pull requests de GitHub: leer diffs, comentar, aprobar y fusionar",
         "Abre archivos CSV, Excel y SQLite como tablas y consúltalos con SQL",
+        "Versión 1.0.4 (en revisión): explorador de esquema, autocompletado SQL, edición de filas, diagrama ER, y ClickHouse, Databricks y Snowflake de solo lectura",
         "Agente de IA que propone cambios que tú apruebas, con tu propia clave o el modelo del propio dispositivo de Apple",
         "La carpeta jplus2 en iCloud Drive y Handoff, y una pregunta antes de guardar sobre un cambio de otra app o equipo"
       ],
@@ -591,7 +614,7 @@
       "items": [
         "Pestañas que recuerdan tu sesión, incluso el texto sin guardar",
         "Explorador, Ir a cualquier cosa y paleta de comandos",
-        "Pull requests de GitHub, SQL sobre tablas y el agente de IA con aprobación",
+        "Pull requests de GitHub, SQL sobre tablas con explorador de esquema y diagrama ER, y el agente de IA con aprobación",
         "Historial de versiones y borrados recuperables, para poder deshacer un error",
         "La carpeta jplus2 en iCloud Drive y Handoff"
       ],
@@ -630,7 +653,7 @@
       },
       {
         "title": "Tablas y SQL",
-        "text": "Abre archivos CSV, Excel y SQLite como tablas que puedes ordenar y filtrar, y consúltalos con SQL. El archivo nunca se modifica."
+        "text": "Abre archivos CSV, Excel y SQLite como tablas que puedes ordenar y filtrar, y consúltalos con SQL. La versión 1.0.4 añade explorador de esquema, autocompletado SQL, diagrama ER y edición de filas en tablas SQLite con clave primaria: el SQL se muestra antes y el archivo solo cambia cuando lo aplicas."
       },
       {
         "title": "Agente de IA con aprobación",
@@ -645,7 +668,7 @@
         "text": "En el iPhone, una fila de teclas de código y una barra espaciadora que mueve el cursor. En ambos: la app Archivos, 16 codificaciones, apariencia clara y oscura, Siri y Atajos, y widgets."
       }
     ],
-    "note": "Sin compiladores ni conexiones a bases de datos: ejecutar código, la terminal, el depurador y SQL sobre Databricks y Snowflake siguen en el jplus2 completo para Mac.",
+    "note": "Sin compiladores ni clientes de bases de datos de línea de comandos: ejecutar código, la terminal, el depurador y los demás motores de bases de datos se quedan en el jplus2 completo para Mac. La versión 1.0.4 añade conexiones de solo lectura a ClickHouse, Databricks y Snowflake.",
     "image_alt": "jplus2 en iPad en horizontal: las barras de iconos bajo la barra de herramientas, el explorador lateral con las carpetas de un proyecto, un archivo de Python con colores de sintaxis y el minimapa a la derecha.",
     "badge_note": "En preparación para el App Store. Los detalles pueden cambiar antes de publicarla.",
     "image_alt_phone": "jplus2 en iPhone: un archivo de código con colores de sintaxis y una fila de teclas de código sobre el teclado."
@@ -783,7 +806,7 @@
       ],
       [
         "La versión completa añade",
-        "IntelliSense, compilar y ejecutar, un depurador de Python, SQL (Databricks, Snowflake, SQLite y archivos de Excel y CSV), GitHub, un asistente de IA con modo Agente que propone cambios en archivos y comandos de terminal para tu aprobación (Claude con tu propia clave de API, servicios compatibles con OpenAI o modelos locales como Ollama) y una guía integrada en inglés y español"
+        "IntelliSense, compilar y ejecutar, un depurador de Python, SQL (Databricks, Snowflake, ClickHouse, SQLite, archivos Excel y CSV, con explorador de esquema, diagrama ER y edición de filas), GitHub, un asistente de IA con modo Agente que propone cambios en archivos y comandos de terminal para tu aprobación (Claude con tu propia clave de API, servicios compatibles con OpenAI o modelos locales como Ollama) y una guía integrada en inglés y español"
       ],
       [
         "Privacidad",
@@ -864,7 +887,7 @@
     "know_title": "Conviene saber antes de escribir",
     "know": [
       "jplus2 es obra de un solo desarrollador y es de código cerrado. No tiene sistema de complementos.",
-      "La versión completa está en el Mac App Store; la versión Lite, gratis, se descarga desde jplus2.com. La versión del Mac App Store no ofrece las conexiones a Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL ni MariaDB.",
+      "La versión completa está en el Mac App Store; la versión Lite, gratis, se descarga desde jplus2.com. La versión del Mac App Store no ofrece las conexiones que necesitan herramientas de línea de comandos (Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB y DuckDB).",
       "Desde la versión 1.0.2, la descarga de Lite está firmada con un Developer ID y notarizada por Apple.",
       "Las comparaciones de este sitio citan las páginas de cada fabricante y dicen cuándo se consultaron."
     ],
@@ -922,7 +945,7 @@
   "compare": {
     "eyebrow": "Comparativa",
     "title": "jplus2 junto a otros seis editores",
-    "text": "Una tabla, siete herramientas. ✓ significa que la propia web de la herramienta lo lista. ✗ significa que su web no lo lista, lo que no prueba que falte: una extensión o un plugin puede añadirlo. Los datos de las otras herramientas salen de sus webs, leídas el 16 de noviembre de 2026. La columna de jplus2 es la versión completa; jplus2 Lite es solo el editor, sin el agente de IA ni SQL.",
+    "text": "Una tabla, siete herramientas. ✓ significa que la propia web de la herramienta lo lista. ✗ significa que su web no lo lista, lo que no prueba que falte: una extensión o un plugin puede añadirlo. Los datos de las otras herramientas salen de sus webs, leídas el 16 de noviembre de 2026 (las tres filas de bases de datos se revisaron de nuevo el 6 de diciembre de 2026). La columna de jplus2 es la versión completa; jplus2 Lite es solo el editor, sin el agente de IA ni SQL.",
     "corner": "",
     "names": [
       "jplus2 (completa)",
@@ -1007,7 +1030,7 @@
         ]
       ],
       [
-        "Ejecutar SQL en Databricks, Snowflake y SQLite",
+        "Ejecutar SQL en Databricks, Snowflake, ClickHouse y SQLite",
         [
           "y",
           "n",
@@ -1020,6 +1043,42 @@
       ],
       [
         "Consultar archivos de Excel y CSV con SQL",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "Explorador de esquema y autocompletado SQL con tus tablas",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "Diagrama ER de una base de datos",
+        [
+          "y",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      ],
+      [
+        "Editar filas de una tabla en una cuadrícula, con el SQL a la vista",
         [
           "y",
           "n",
@@ -1086,7 +1145,7 @@
         "windsurf.com, que ahora redirige a devin.ai/desktop: Windsurf ahora se llama Devin Desktop"
       ]
     ],
-    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos.",
+    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. La columna de jplus2 incluye la versión 1.0.4 (explorador de esquema, diagrama ER, edición de filas, ClickHouse), que está en revisión en la App Store.",
     "more": "Lee la comparativa detallada del agente de IA",
     "tab": "Comparar",
     "yes": "Figura",
@@ -1167,7 +1226,7 @@
     "empty_table": "Aún no hay datos cargados.",
     "run": "Ejecutar consulta",
     "shortcut": "o pulsa ⌘↩ / Ctrl+↩",
-    "after": "Eso fue un CSV y una tabla. En jplus2 completo la misma pestaña SQL también consulta libros de Excel con varias hojas, archivos SQLite, Databricks y Snowflake, y permite exportar los resultados.",
+    "after": "Eso fue un CSV y una tabla. En jplus2 completo la misma pestaña SQL también consulta libros de Excel con varias hojas, archivos SQLite, Databricks, Snowflake y ClickHouse, y permite explorar el esquema, ver un diagrama ER, graficar y exportar los resultados.",
     "cta_live": "Conseguir jplus2 en la Mac App Store",
     "cta_soon": "Avísame cuando salga la versión completa",
     "msg": {
