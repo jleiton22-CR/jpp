@@ -1145,7 +1145,7 @@
         "windsurf.com, which now redirects to devin.ai/desktop: Windsurf is now called Devin Desktop"
       ]
     ],
-    "note": "These products change often. If something here is out of date, write to us at {email} and we will fix it. All names are trademarks of their owners; jplus2 is not affiliated with them. Cursor's documentation (now Grok Build) mentions running queries on Snowflake and SQLite through extensions, so that row means all four built in, not through extensions. VS Code's documentation lists schema-aware SQL autocomplete through its mssql extension, for SQL Server only. The jplus2 column includes version 1.0.4 (schema browser, ER diagram, row editing, ClickHouse), which is in App Store review.",
+    "note": "These products change often. If something here is out of date, write to us at {email} and we will fix it. All names are trademarks of their owners; jplus2 is not affiliated with them. The table compares what each editor lists as built in. Extensions and packages can add more: the Windsurf marketplace lists third-party SQLite and SQL clients with ER diagrams and row editing, and Sublime has third-party database packages such as DB1. Cursor's documentation (now Grok Build) mentions running queries on Snowflake and SQLite through extensions, so that row means all four built in, not through extensions. VS Code's documentation lists schema-aware SQL autocomplete through its mssql extension, for SQL Server only. The jplus2 column includes version 1.0.4 (schema browser, ER diagram, row editing, ClickHouse), which is in App Store review.",
     "more": "Read the detailed comparison of the AI agent",
     "tab": "Compare",
     "yes": "Listed",
