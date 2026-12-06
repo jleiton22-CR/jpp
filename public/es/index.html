@@ -106,7 +106,7 @@
   </div>
   <div class="wrap">
     <p class="lead reveal ftabs-pick">Elige un tema para ver qué hace</p>
-    <nav class="ftabs reveal" role="tablist" aria-label="Ejecuta, depura, SQL, GitHub e IA en una sola ventana"><a class="ftab" role="tab" id="tab-ai" href="#ai" aria-controls="ai" aria-selected="true">Asistente de IA</a><a class="ftab" role="tab" id="tab-edit" href="#edit" aria-controls="edit" aria-selected="false">Editar</a><a class="ftab" role="tab" id="tab-goto" href="#goto" aria-controls="goto" aria-selected="false">Ir a cualquier cosa</a><a class="ftab" role="tab" id="tab-intellisense" href="#intellisense" aria-controls="intellisense" aria-selected="false">IntelliSense</a><a class="ftab" role="tab" id="tab-run" href="#run" aria-controls="run" aria-selected="false">Ejecutar y depurar</a><a class="ftab" role="tab" id="tab-sql" href="#sql" aria-controls="sql" aria-selected="false">Bases de datos</a><a class="ftab" role="tab" id="tab-github" href="#github" aria-controls="github" aria-selected="false">GitHub</a></nav>
+    <nav class="ftabs reveal" role="tablist" aria-label="Ejecuta, depura, SQL, GitHub e IA en una sola ventana"><a class="ftab" role="tab" id="tab-ai" href="#ai" aria-controls="ai" aria-selected="true">Asistente de IA</a><a class="ftab" role="tab" id="tab-edit" href="#edit" aria-controls="edit" aria-selected="false">Editar</a><a class="ftab" role="tab" id="tab-goto" href="#goto" aria-controls="goto" aria-selected="false">Ir a cualquier cosa</a><a class="ftab" role="tab" id="tab-intellisense" href="#intellisense" aria-controls="intellisense" aria-selected="false">IntelliSense</a><a class="ftab" role="tab" id="tab-run" href="#run" aria-controls="run" aria-selected="false">Ejecutar y depurar</a><a class="ftab" role="tab" id="tab-sql" href="#sql" aria-controls="sql" aria-selected="false">Bases de datos</a><a class="ftab" role="tab" id="tab-er" href="#er" aria-controls="er" aria-selected="false">Esquema y diagrama ER</a><a class="ftab" role="tab" id="tab-editrows" href="#editrows" aria-controls="editrows" aria-selected="false">Editar datos</a><a class="ftab" role="tab" id="tab-github" href="#github" aria-controls="github" aria-selected="false">GitHub</a></nav>
   </div>
   <div class="fpanels">
   <article class="feature" id="ai" role="tabpanel" aria-labelledby="tab-ai">
@@ -162,6 +162,24 @@
       <ul><li>Databricks en Azure, AWS y GCP</li><li>Snowflake</li><li>Azure SQL, SQL Server y Synapse</li><li>PostgreSQL (incluido Azure Database for PostgreSQL)</li><li>MySQL y MariaDB (incluido Azure Database for MySQL)</li><li>Archivos SQLite, sin instalar nada</li><li>Libros de Excel y archivos CSV: cada hoja se convierte en una tabla</li><li>Export guarda los resultados como CSV, libro de Excel o JSON, en Descargas y con un nombre con fecha</li><li>Versión del Mac App Store: no ofrece las conexiones a Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL ni MariaDB</li></ul>
     </div>
     <div class="feature-shot"><picture><source srcset="../img/excel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="../img/excel-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="../img/excel-light.webp" type="image/webp"><img class="shot " src="../img/excel-light.jpg" alt="Una consulta SQL sobre un libro de Excel, con los resultados en una tabla bajo el código." width="1500" height="1001" loading="lazy" decoding="async"></picture></div>
+  </article>
+  <article class="feature" id="er" role="tabpanel" aria-labelledby="tab-er">
+    <div class="feature-text">
+      <p class="eyebrow">Esquema y diagrama ER <span class="chip chip-full">Solo versión completa</span></p>
+      <h3>Mira cómo encaja tu base de datos.</h3>
+      <p>Abre un archivo SQLite, un libro de Excel o un CSV y jplus2 dibuja el diagrama entidad-relación: cada tabla con sus columnas y tipos, las claves primarias marcadas PK, las foráneas marcadas FK y una línea por cada relación. El explorador de esquema lista las mismas tablas y columnas en una barra lateral, y la caja SQL autocompleta tablas y columnas a partir de él.</p>
+      <ul><li>Diagrama ER de toda la base de datos, dibujado con sus claves reales</li><li>Explorador de esquema con tablas, vistas, columnas, tipos y claves</li><li>Autocompletado SQL que conoce tus tablas y columnas</li><li>También en iPhone y iPad (iPhone y iPad Full)</li></ul>
+    </div>
+    <div class="feature-shot"><picture><source srcset="../img/er-diagram-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="../img/er-diagram-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="../img/er-diagram-light.webp" type="image/webp"><img class="shot " src="../img/er-diagram-light.jpg" alt="El diagrama ER de una base de datos: tablas con columnas PK y FK unidas por líneas de relación." width="1500" height="413" loading="lazy" decoding="async"></picture></div>
+  </article>
+  <article class="feature" id="editrows" role="tabpanel" aria-labelledby="tab-editrows">
+    <div class="feature-text">
+      <p class="eyebrow">Editar datos <span class="chip chip-full">Solo versión completa</span></p>
+      <h3>Edita filas en la tabla, revisa y aplica.</h3>
+      <p>En una tabla con clave primaria puedes cambiar una celda, añadir una fila o borrarla directamente en la tabla. Los cambios se resaltan (amarillo editado, verde nuevo, rojo borrado) y no se escribe nada hasta que pulsas Aplicar, que antes muestra el SQL exacto.</p>
+      <ul><li>Las filas cambiadas, nuevas y borradas se marcan con color antes de aplicar</li><li>Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria</li><li>ClickHouse, Databricks y Snowflake se abren como copias de solo lectura en iPhone y iPad: hasta 20.000 filas por tabla, no se cambia nada en el servidor</li></ul>
+    </div>
+    <div class="feature-shot"><picture><source srcset="../img/edit-rows-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="../img/edit-rows-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="../img/edit-rows-light.webp" type="image/webp"><img class="shot " src="../img/edit-rows-light.jpg" alt="Una tabla de datos con una celda editada en amarillo, una fila nueva en verde, una borrada en rojo y un botón Apply 4 Changes." width="1500" height="384" loading="lazy" decoding="async"></picture></div>
   </article>
   <article class="feature dialog" id="github" role="tabpanel" aria-labelledby="tab-github">
     <div class="feature-text">

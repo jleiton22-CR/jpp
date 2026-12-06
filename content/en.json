@@ -214,6 +214,35 @@
         "edition": "full"
       },
       {
+        "id": "er",
+        "eyebrow": "Schema and ER diagram",
+        "title": "See how your database fits together.",
+        "text": "Open a SQLite file, an Excel workbook or a CSV and jplus2 draws the entity-relationship diagram: every table with its columns and types, primary keys marked PK, foreign keys marked FK, and a line for each relationship. The schema browser lists the same tables and columns in a sidebar, and the SQL box autocompletes table and column names from it.",
+        "bullets": [
+          "ER diagram of the whole database, drawn from its real keys",
+          "Schema browser with tables, views, columns, types and keys",
+          "SQL autocomplete that knows your tables and columns",
+          "Also on iPhone and iPad (iPhone and iPad Full)"
+        ],
+        "image": "er-diagram",
+        "alt": "The ER diagram of a database: tables with PK and FK columns joined by relationship lines.",
+        "edition": "full"
+      },
+      {
+        "id": "editrows",
+        "eyebrow": "Edit data",
+        "title": "Edit rows in the grid, review, then apply.",
+        "text": "In a table with a primary key you can change a cell, add a row or delete one right in the grid. Changes are highlighted (yellow edited, green new, red deleted) and nothing is written until you press Apply, which shows the exact SQL first.",
+        "bullets": [
+          "Changed, new and deleted rows are colour-marked before you apply",
+          "Applied as plain UPDATE, INSERT and DELETE, found by primary key",
+          "ClickHouse, Databricks and Snowflake open as read-only copies on iPhone and iPad: up to 20,000 rows per table, nothing on the server is changed"
+        ],
+        "image": "edit-rows",
+        "alt": "A data grid with an edited cell in yellow, a new row in green, a deleted row in red and an Apply 4 Changes button.",
+        "edition": "full"
+      },
+      {
         "id": "github",
         "eyebrow": "GitHub",
         "title": "From browse to merge, without leaving.",
@@ -439,7 +468,11 @@
         "yes",
         "yes"
       ],
-      ["Compare side by side, compare folders and hex compare", "no", "yes"],
+      [
+        "Compare side by side, compare folders and hex compare",
+        "no",
+        "yes"
+      ],
       [
         "Find and replace in a folder, and Scripts in JavaScript",
         "no",

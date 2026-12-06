@@ -214,6 +214,35 @@
         "edition": "full"
       },
       {
+        "id": "er",
+        "eyebrow": "Esquema y diagrama ER",
+        "title": "Mira cómo encaja tu base de datos.",
+        "text": "Abre un archivo SQLite, un libro de Excel o un CSV y jplus2 dibuja el diagrama entidad-relación: cada tabla con sus columnas y tipos, las claves primarias marcadas PK, las foráneas marcadas FK y una línea por cada relación. El explorador de esquema lista las mismas tablas y columnas en una barra lateral, y la caja SQL autocompleta tablas y columnas a partir de él.",
+        "bullets": [
+          "Diagrama ER de toda la base de datos, dibujado con sus claves reales",
+          "Explorador de esquema con tablas, vistas, columnas, tipos y claves",
+          "Autocompletado SQL que conoce tus tablas y columnas",
+          "También en iPhone y iPad (iPhone y iPad Full)"
+        ],
+        "image": "er-diagram",
+        "alt": "El diagrama ER de una base de datos: tablas con columnas PK y FK unidas por líneas de relación.",
+        "edition": "full"
+      },
+      {
+        "id": "editrows",
+        "eyebrow": "Editar datos",
+        "title": "Edita filas en la tabla, revisa y aplica.",
+        "text": "En una tabla con clave primaria puedes cambiar una celda, añadir una fila o borrarla directamente en la tabla. Los cambios se resaltan (amarillo editado, verde nuevo, rojo borrado) y no se escribe nada hasta que pulsas Aplicar, que antes muestra el SQL exacto.",
+        "bullets": [
+          "Las filas cambiadas, nuevas y borradas se marcan con color antes de aplicar",
+          "Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria",
+          "ClickHouse, Databricks y Snowflake se abren como copias de solo lectura en iPhone y iPad: hasta 20.000 filas por tabla, no se cambia nada en el servidor"
+        ],
+        "image": "edit-rows",
+        "alt": "Una tabla de datos con una celda editada en amarillo, una fila nueva en verde, una borrada en rojo y un botón Apply 4 Changes.",
+        "edition": "full"
+      },
+      {
         "id": "github",
         "eyebrow": "GitHub",
         "title": "De explorar a fusionar, sin salir.",
@@ -439,7 +468,11 @@
         "yes",
         "yes"
       ],
-      ["Comparar lado a lado, comparar carpetas y comparar en hexadecimal", "no", "yes"],
+      [
+        "Comparar lado a lado, comparar carpetas y comparar en hexadecimal",
+        "no",
+        "yes"
+      ],
       [
         "Buscar y reemplazar en carpeta, y Scripts en JavaScript",
         "no",
