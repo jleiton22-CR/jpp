@@ -106,7 +106,7 @@
   </div>
   <div class="wrap">
     <p class="lead reveal ftabs-pick">Pick a topic to see what it does</p>
-    <nav class="ftabs reveal" role="tablist" aria-label="Run, debug, SQL, GitHub and AI in one window"><a class="ftab" role="tab" id="tab-ai" href="#ai" aria-controls="ai" aria-selected="true">AI assistant</a><a class="ftab" role="tab" id="tab-edit" href="#edit" aria-controls="edit" aria-selected="false">Edit</a><a class="ftab" role="tab" id="tab-goto" href="#goto" aria-controls="goto" aria-selected="false">Go to Anything</a><a class="ftab" role="tab" id="tab-intellisense" href="#intellisense" aria-controls="intellisense" aria-selected="false">IntelliSense</a><a class="ftab" role="tab" id="tab-run" href="#run" aria-controls="run" aria-selected="false">Run and debug</a><a class="ftab" role="tab" id="tab-sql" href="#sql" aria-controls="sql" aria-selected="false">Databases</a><a class="ftab" role="tab" id="tab-github" href="#github" aria-controls="github" aria-selected="false">GitHub</a></nav>
+    <nav class="ftabs reveal" role="tablist" aria-label="Run, debug, SQL, GitHub and AI in one window"><a class="ftab" role="tab" id="tab-ai" href="#ai" aria-controls="ai" aria-selected="true">AI assistant</a><a class="ftab" role="tab" id="tab-edit" href="#edit" aria-controls="edit" aria-selected="false">Edit</a><a class="ftab" role="tab" id="tab-goto" href="#goto" aria-controls="goto" aria-selected="false">Go to Anything</a><a class="ftab" role="tab" id="tab-intellisense" href="#intellisense" aria-controls="intellisense" aria-selected="false">IntelliSense</a><a class="ftab" role="tab" id="tab-run" href="#run" aria-controls="run" aria-selected="false">Run and debug</a><a class="ftab" role="tab" id="tab-sql" href="#sql" aria-controls="sql" aria-selected="false">Databases</a><a class="ftab" role="tab" id="tab-er" href="#er" aria-controls="er" aria-selected="false">Schema and ER diagram</a><a class="ftab" role="tab" id="tab-editrows" href="#editrows" aria-controls="editrows" aria-selected="false">Edit data</a><a class="ftab" role="tab" id="tab-github" href="#github" aria-controls="github" aria-selected="false">GitHub</a></nav>
   </div>
   <div class="fpanels">
   <article class="feature" id="ai" role="tabpanel" aria-labelledby="tab-ai">
@@ -162,6 +162,24 @@
       <ul><li>Databricks on Azure, AWS and GCP</li><li>Snowflake</li><li>Azure SQL, SQL Server and Synapse</li><li>PostgreSQL (including Azure Database for PostgreSQL)</li><li>MySQL and MariaDB (including Azure Database for MySQL)</li><li>SQLite files, with nothing to install</li><li>Excel workbooks and CSV files: every sheet becomes a table</li><li>Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name</li><li>Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, MySQL and MariaDB connections are not offered there</li></ul>
     </div>
     <div class="feature-shot"><picture><source srcset="img/excel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/excel-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/excel-light.webp" type="image/webp"><img class="shot " src="img/excel-light.jpg" alt="A SQL query over an Excel workbook, with the results in a grid under the code." width="1500" height="1001" loading="lazy" decoding="async"></picture></div>
+  </article>
+  <article class="feature" id="er" role="tabpanel" aria-labelledby="tab-er">
+    <div class="feature-text">
+      <p class="eyebrow">Schema and ER diagram <span class="chip chip-full">Full version only</span></p>
+      <h3>See how your database fits together.</h3>
+      <p>Open a SQLite file, an Excel workbook or a CSV and jplus2 draws the entity-relationship diagram: every table with its columns and types, primary keys marked PK, foreign keys marked FK, and a line for each relationship. The schema browser lists the same tables and columns in a sidebar, and the SQL box autocompletes table and column names from it.</p>
+      <ul><li>ER diagram of the whole database, drawn from its real keys</li><li>Schema browser with tables, views, columns, types and keys</li><li>SQL autocomplete that knows your tables and columns</li><li>Also on iPhone and iPad (iPhone and iPad Full)</li></ul>
+    </div>
+    <div class="feature-shot"><picture><source srcset="img/er-diagram-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/er-diagram-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/er-diagram-light.webp" type="image/webp"><img class="shot " src="img/er-diagram-light.jpg" alt="The ER diagram of a database: tables with PK and FK columns joined by relationship lines." width="1500" height="413" loading="lazy" decoding="async"></picture></div>
+  </article>
+  <article class="feature" id="editrows" role="tabpanel" aria-labelledby="tab-editrows">
+    <div class="feature-text">
+      <p class="eyebrow">Edit data <span class="chip chip-full">Full version only</span></p>
+      <h3>Edit rows in the grid, review, then apply.</h3>
+      <p>In a table with a primary key you can change a cell, add a row or delete one right in the grid. Changes are highlighted (yellow edited, green new, red deleted) and nothing is written until you press Apply, which shows the exact SQL first.</p>
+      <ul><li>Changed, new and deleted rows are colour-marked before you apply</li><li>Applied as plain UPDATE, INSERT and DELETE, found by primary key</li><li>ClickHouse, Databricks and Snowflake open as read-only copies on iPhone and iPad: up to 20,000 rows per table, nothing on the server is changed</li></ul>
+    </div>
+    <div class="feature-shot"><picture><source srcset="img/edit-rows-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/edit-rows-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/edit-rows-light.webp" type="image/webp"><img class="shot " src="img/edit-rows-light.jpg" alt="A data grid with an edited cell in yellow, a new row in green, a deleted row in red and an Apply 4 Changes button." width="1500" height="384" loading="lazy" decoding="async"></picture></div>
   </article>
   <article class="feature dialog" id="github" role="tabpanel" aria-labelledby="tab-github">
     <div class="feature-text">
