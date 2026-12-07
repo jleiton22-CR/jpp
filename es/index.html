@@ -373,12 +373,34 @@
   </div>
 </section>
 
+<style>
+.cl{padding:72px 22px;scroll-margin-top:60px}
+.cl-in{max-width:980px;margin:0 auto}
+.cl h2{text-align:center;margin:0 0 8px}
+.cl-lead{text-align:center;opacity:.7;margin:0 0 28px}
+.cl table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.45}
+.cl th,.cl td{padding:14px 12px;border-bottom:1px solid rgba(128,128,128,.3);vertical-align:top;text-align:left}
+.cl thead th{font-size:13px;opacity:.65;font-weight:600}
+.cl td.v{font-weight:600;white-space:nowrap}
+.cl td.d,.cl td.p{white-space:nowrap}
+.cl ul{margin:0;padding-left:18px}
+.cl li{margin:0 0 4px}
+@media (max-width:700px){
+.cl{padding:48px 18px}
+.cl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cl table,.cl tbody,.cl tr,.cl td{display:block}
+.cl tr{padding:14px 0;border-bottom:1px solid rgba(128,128,128,.3)}
+.cl td{border:0;padding:0}
+.cl td.v,.cl td.d,.cl td.p{display:inline-block;margin:0 10px 6px 0}
+}
+</style>
+<section class="cl" id="changelog" aria-labelledby="cl-title"><div class="cl-in"><h2 id="cl-title">Historial de cambios</h2><p class="cl-lead">Qué cambió en cada versión publicada.</p><table><thead><tr><th scope="col">Versión</th><th scope="col">Fecha</th><th scope="col">Plataforma</th><th scope="col">Cambios</th></tr></thead><tbody><tr><td class="v">1.0.4</td><td class="d">7 dic 2026</td><td class="p">iPhone</td><td><ul><li>Explorador de esquemas para SQLite, Excel y CSV, con autocompletado SQL que conoce tus tablas y columnas.</li><li>Edita filas en tablas SQLite con clave primaria; primero se muestra el SQL.</li><li>Diagrama ER: arrastrar, ampliar, copiar y compartir.</li><li>Conexiones de solo lectura a ClickHouse, Databricks y Snowflake.</li><li>Incluye las mejoras de estabilidad de la 1.0.3.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">30 nov 2026</td><td class="p">iPhone</td><td><ul><li>Carpeta en iCloud Drive para tus archivos.</li><li>Handoff con la Mac.</li><li>Guardado más seguro: pregunta antes de reemplazar un archivo cambiado en otro lado, también con guardado automático.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">29 nov 2026</td><td class="p">Mac</td><td><ul><li>Abre y guarda archivos en la carpeta jplus2 de iCloud Drive.</li><li>Handoff con el iPhone.</li><li>Guardado más seguro: pregunta antes de reemplazar un archivo cambiado en otro lado.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">28 nov 2026</td><td class="p">Mac</td><td><ul><li>Exporta resultados de consultas a CSV, Excel (.xlsx) o JSON.</li><li>Reemplazar todo en Buscar en carpeta, con vista previa, respaldo y deshacer.</li><li>Corrige un posible cierre inesperado al descartar un documento.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">26 nov 2026</td><td class="p">iPhone</td><td><ul><li>Exporta tablas y resultados SQL como CSV, Excel (.xlsx) o JSON, con tu filtro y orden.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">26 nov 2026</td><td class="p">Mac Lite</td><td><ul><li>Firmada con Developer ID y notarizada por Apple. Mismas funciones que la 1.0.1.</li></ul></td></tr><tr><td class="v">1.0</td><td class="d">25 nov 2026</td><td class="p">Mac</td><td><ul><li>Primera versión en la Mac App Store.</li></ul></td></tr><tr><td class="v">1.0</td><td class="d">21 nov 2026</td><td class="p">iPhone</td><td><ul><li>Primera versión en el App Store.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">16 nov 2026</td><td class="p">Mac Lite</td><td><ul><li>16 codificaciones de texto con Reabrir con codificación.</li><li>Comparar dos archivos.</li><li>Barras de herramientas con iconos y barra de estado ocultable.</li></ul></td></tr><tr><td class="v">1.0.0</td><td class="d">14 nov 2026</td><td class="p">Mac Lite</td><td><ul><li>Primera descarga gratuita.</li></ul></td></tr></tbody></table></div></section>
 </main>
 <footer class="footer">
   <div class="wrap">
     <div class="footer-top">
       <a class="brand" href="#top"><picture><source srcset="../img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="../img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
-      <nav class="footer-links" aria-label="Enlaces del pie">
+      <nav class="footer-links" aria-label="Enlaces del pie"><a href="#changelog">Cambios</a>
         <a href="privacy.html">Política de privacidad</a>
         <a href="support.html">Soporte</a>
         <a href="prensa.html">Prensa</a>
