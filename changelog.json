@@ -1,0 +1,136 @@
+[
+ {
+  "version": "1.0.4",
+  "date": "2026-12-07",
+  "platform": "iPhone",
+  "en": [
+   "Schema browser for SQLite, Excel and CSV files, with SQL autocomplete that knows your tables and columns.",
+   "Edit rows in SQLite tables with a primary key; the SQL is shown first.",
+   "ER diagram: drag, zoom, copy and share.",
+   "Read-only connections to ClickHouse, Databricks and Snowflake.",
+   "Includes the stability improvements of 1.0.3."
+  ],
+  "es": [
+   "Explorador de esquemas para SQLite, Excel y CSV, con autocompletado SQL que conoce tus tablas y columnas.",
+   "Edita filas en tablas SQLite con clave primaria; primero se muestra el SQL.",
+   "Diagrama ER: arrastrar, ampliar, copiar y compartir.",
+   "Conexiones de solo lectura a ClickHouse, Databricks y Snowflake.",
+   "Incluye las mejoras de estabilidad de la 1.0.3."
+  ]
+ },
+ {
+  "version": "1.0.2",
+  "date": "2026-11-30",
+  "platform": "iPhone",
+  "en": [
+   "iCloud Drive folder for your files.",
+   "Handoff with the Mac.",
+   "Safer saving: asks before replacing a file changed elsewhere, including Auto-Save."
+  ],
+  "es": [
+   "Carpeta en iCloud Drive para tus archivos.",
+   "Handoff con la Mac.",
+   "Guardado más seguro: pregunta antes de reemplazar un archivo cambiado en otro lado, también con guardado automático."
+  ]
+ },
+ {
+  "version": "1.0.2",
+  "date": "2026-11-29",
+  "platform": "Mac",
+  "en": [
+   "Open and save files in the jplus2 folder of iCloud Drive.",
+   "Handoff with the iPhone.",
+   "Safer saving: asks before replacing a file changed elsewhere."
+  ],
+  "es": [
+   "Abre y guarda archivos en la carpeta jplus2 de iCloud Drive.",
+   "Handoff con el iPhone.",
+   "Guardado más seguro: pregunta antes de reemplazar un archivo cambiado en otro lado."
+  ]
+ },
+ {
+  "version": "1.0.1",
+  "date": "2026-11-28",
+  "platform": "Mac",
+  "en": [
+   "Export query results to CSV, Excel (.xlsx) or JSON.",
+   "Replace All in Find in Folder, with preview, backup and undo.",
+   "Fixes a possible crash when discarding a document."
+  ],
+  "es": [
+   "Exporta resultados de consultas a CSV, Excel (.xlsx) o JSON.",
+   "Reemplazar todo en Buscar en carpeta, con vista previa, respaldo y deshacer.",
+   "Corrige un posible cierre inesperado al descartar un documento."
+  ]
+ },
+ {
+  "version": "1.0.1",
+  "date": "2026-11-26",
+  "platform": "iPhone",
+  "en": [
+   "Export tables and SQL results as CSV, Excel (.xlsx) or JSON, keeping your filter and sort."
+  ],
+  "es": [
+   "Exporta tablas y resultados SQL como CSV, Excel (.xlsx) o JSON, con tu filtro y orden."
+  ]
+ },
+ {
+  "version": "1.0.2",
+  "date": "2026-11-26",
+  "platform": "Mac Lite",
+  "en": [
+   "Signed with Developer ID and notarized by Apple. Same features as 1.0.1."
+  ],
+  "es": [
+   "Firmada con Developer ID y notarizada por Apple. Mismas funciones que la 1.0.1."
+  ]
+ },
+ {
+  "version": "1.0",
+  "date": "2026-11-25",
+  "platform": "Mac",
+  "en": [
+   "First release on the Mac App Store."
+  ],
+  "es": [
+   "Primera versión en la Mac App Store."
+  ]
+ },
+ {
+  "version": "1.0",
+  "date": "2026-11-21",
+  "platform": "iPhone",
+  "en": [
+   "First release on the App Store."
+  ],
+  "es": [
+   "Primera versión en el App Store."
+  ]
+ },
+ {
+  "version": "1.0.1",
+  "date": "2026-11-16",
+  "platform": "Mac Lite",
+  "en": [
+   "16 text encodings with Reopen with Encoding.",
+   "Compare Two Files.",
+   "Icon toolbars and a hideable status bar."
+  ],
+  "es": [
+   "16 codificaciones de texto con Reabrir con codificación.",
+   "Comparar dos archivos.",
+   "Barras de herramientas con iconos y barra de estado ocultable."
+  ]
+ },
+ {
+  "version": "1.0.0",
+  "date": "2026-11-14",
+  "platform": "Mac Lite",
+  "en": [
+   "First free download."
+  ],
+  "es": [
+   "Primera descarga gratuita."
+  ]
+ }
+]

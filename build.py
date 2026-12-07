@@ -15,6 +15,8 @@ import datetime
 import sys
 from html import escape
 from pathlib import Path
+
+import changelog
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
@@ -1072,7 +1074,7 @@ def build():
     for lang in LANGS:
         t = load(f"content/{lang}.json")
         d = OUT / lang_dir(lang)
-        put(d / "index.html", home(site, t, lang).encode("utf-8"))
+        put(d / "index.html", changelog.add(home(site, t, lang), lang).encode("utf-8"))
         for page in ("privacy", "support"):
             put(d / PAGES[page], article(site, t, lang, page).encode("utf-8"))
         if site.get("download_url"):

@@ -373,12 +373,34 @@
   </div>
 </section>
 
+<style>
+.cl{padding:72px 22px;scroll-margin-top:60px}
+.cl-in{max-width:980px;margin:0 auto}
+.cl h2{text-align:center;margin:0 0 8px}
+.cl-lead{text-align:center;opacity:.7;margin:0 0 28px}
+.cl table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.45}
+.cl th,.cl td{padding:14px 12px;border-bottom:1px solid rgba(128,128,128,.3);vertical-align:top;text-align:left}
+.cl thead th{font-size:13px;opacity:.65;font-weight:600}
+.cl td.v{font-weight:600;white-space:nowrap}
+.cl td.d,.cl td.p{white-space:nowrap}
+.cl ul{margin:0;padding-left:18px}
+.cl li{margin:0 0 4px}
+@media (max-width:700px){
+.cl{padding:48px 18px}
+.cl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cl table,.cl tbody,.cl tr,.cl td{display:block}
+.cl tr{padding:14px 0;border-bottom:1px solid rgba(128,128,128,.3)}
+.cl td{border:0;padding:0}
+.cl td.v,.cl td.d,.cl td.p{display:inline-block;margin:0 10px 6px 0}
+}
+</style>
+<section class="cl" id="changelog" aria-labelledby="cl-title"><div class="cl-in"><h2 id="cl-title">Changelog</h2><p class="cl-lead">What changed in each released version.</p><table><thead><tr><th scope="col">Version</th><th scope="col">Date</th><th scope="col">Platform</th><th scope="col">What changed</th></tr></thead><tbody><tr><td class="v">1.0.4</td><td class="d">Dec 7, 2026</td><td class="p">iPhone</td><td><ul><li>Schema browser for SQLite, Excel and CSV files, with SQL autocomplete that knows your tables and columns.</li><li>Edit rows in SQLite tables with a primary key; the SQL is shown first.</li><li>ER diagram: drag, zoom, copy and share.</li><li>Read-only connections to ClickHouse, Databricks and Snowflake.</li><li>Includes the stability improvements of 1.0.3.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">Nov 30, 2026</td><td class="p">iPhone</td><td><ul><li>iCloud Drive folder for your files.</li><li>Handoff with the Mac.</li><li>Safer saving: asks before replacing a file changed elsewhere, including Auto-Save.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">Nov 29, 2026</td><td class="p">Mac</td><td><ul><li>Open and save files in the jplus2 folder of iCloud Drive.</li><li>Handoff with the iPhone.</li><li>Safer saving: asks before replacing a file changed elsewhere.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">Nov 28, 2026</td><td class="p">Mac</td><td><ul><li>Export query results to CSV, Excel (.xlsx) or JSON.</li><li>Replace All in Find in Folder, with preview, backup and undo.</li><li>Fixes a possible crash when discarding a document.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">Nov 26, 2026</td><td class="p">iPhone</td><td><ul><li>Export tables and SQL results as CSV, Excel (.xlsx) or JSON, keeping your filter and sort.</li></ul></td></tr><tr><td class="v">1.0.2</td><td class="d">Nov 26, 2026</td><td class="p">Mac Lite</td><td><ul><li>Signed with Developer ID and notarized by Apple. Same features as 1.0.1.</li></ul></td></tr><tr><td class="v">1.0</td><td class="d">Nov 25, 2026</td><td class="p">Mac</td><td><ul><li>First release on the Mac App Store.</li></ul></td></tr><tr><td class="v">1.0</td><td class="d">Nov 21, 2026</td><td class="p">iPhone</td><td><ul><li>First release on the App Store.</li></ul></td></tr><tr><td class="v">1.0.1</td><td class="d">Nov 16, 2026</td><td class="p">Mac Lite</td><td><ul><li>16 text encodings with Reopen with Encoding.</li><li>Compare Two Files.</li><li>Icon toolbars and a hideable status bar.</li></ul></td></tr><tr><td class="v">1.0.0</td><td class="d">Nov 14, 2026</td><td class="p">Mac Lite</td><td><ul><li>First free download.</li></ul></td></tr></tbody></table></div></section>
 </main>
 <footer class="footer">
   <div class="wrap">
     <div class="footer-top">
       <a class="brand" href="#top"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
-      <nav class="footer-links" aria-label="Footer links">
+      <nav class="footer-links" aria-label="Footer links"><a href="#changelog">Changelog</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="support.html">Support</a>
         <a href="press.html">Press</a>
