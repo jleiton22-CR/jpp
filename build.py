@@ -242,7 +242,7 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
 <a class="skip" href="#top">{n["skip"]}</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="{home or '#top'}">{icon_img(root, 28, "brand-icon")}<span>{site["app_name"]}</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="{root}img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="{home or '#top'}">{icon_img(root, 28, "brand-icon")}<span>{site["app_name"]}</span></a>
     <nav class="nav-links" id="menu" aria-label="{escape(n['main_label'])}">
       <a href="{home}#features">{n["features"]}</a>
       <a href="{home}#compare">{n["compare"]}</a>
