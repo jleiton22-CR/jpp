@@ -143,7 +143,8 @@
           "Session restore that keeps even your unsaved text",
           "Tabs that mark unsaved changes and can be dragged to reorder. Match macOS, Light or Dark appearance",
           "Four extra editor themes, Dusk, Meadow, Ember and Contrast (high legibility), each in light and dark (full version)",
-          "A + button on the tab bar in both tab styles, and Shortcuts actions: Open My Last File and New Document (macOS 14 or later) (full version)"
+          "A + button on the tab bar in both tab styles",
+          "Shortcuts actions: Open My Last File and New Document (macOS 14 or later, full version)"
         ],
         "image": "overview",
         "alt": "The jplus2 editor with the explorer sidebar and a Python file.",

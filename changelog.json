@@ -1,5 +1,58 @@
 [
  {
+  "version": "1.0.5",
+  "date": "2026-12-20",
+  "platform": "iPhone",
+  "en": [
+   "Safer saving: files in other encodings keep their bytes, and you are asked before anything would be lost.",
+   "SQL on CSV and Excel detects column types from every row and keeps leading zeros.",
+   "Saving over a file open in another tab keeps the unsaved text in Version History.",
+   "Network requests no longer follow redirects to another server."
+  ],
+  "es": [
+   "Guardado más seguro: los archivos en otras codificaciones conservan sus bytes y se pregunta antes de perder algo.",
+   "SQL sobre CSV y Excel detecta el tipo de columna con todas las filas y conserva los ceros iniciales.",
+   "Guardar sobre un archivo abierto en otra pestaña conserva el texto sin guardar en el historial de versiones.",
+   "Las peticiones de red ya no siguen redirecciones a otro servidor."
+  ]
+ },
+ {
+  "version": "1.0.5",
+  "date": "2026-12-20",
+  "platform": "iPad",
+  "en": [
+   "Safer saving: files in other encodings keep their bytes, and you are asked before anything would be lost.",
+   "SQL on CSV and Excel detects column types from every row and keeps leading zeros.",
+   "Saving over a file open in another tab keeps the unsaved text in Version History.",
+   "Network requests no longer follow redirects to another server."
+  ],
+  "es": [
+   "Guardado más seguro: los archivos en otras codificaciones conservan sus bytes y se pregunta antes de perder algo.",
+   "SQL sobre CSV y Excel detecta el tipo de columna con todas las filas y conserva los ceros iniciales.",
+   "Guardar sobre un archivo abierto en otra pestaña conserva el texto sin guardar en el historial de versiones.",
+   "Las peticiones de red ya no siguen redirecciones a otro servidor."
+  ]
+ },
+ {
+  "version": "1.0.4",
+  "date": "2026-12-09",
+  "platform": "Mac",
+  "en": [
+   "Schema browser and SQL autocomplete that knows your tables and columns.",
+   "Change, add and delete rows in tables with a primary key; the SQL is shown first.",
+   "ER diagram of your database, and charts from your SQL results.",
+   "ClickHouse (read only), CockroachDB, Redshift and DuckDB engines in jplus2; the Mac App Store version offers only those that need no extra tools.",
+   "Ollama's own API, four new editor themes and Shortcuts actions."
+  ],
+  "es": [
+   "Explorador de esquema y autocompletado SQL que conoce tus tablas y columnas.",
+   "Cambia, añade y borra filas en tablas con clave primaria; primero se muestra el SQL.",
+   "Diagrama ER de tu base de datos y gráficos de tus resultados SQL.",
+   "Motores ClickHouse (solo lectura), CockroachDB, Redshift y DuckDB en jplus2; la versión del Mac App Store ofrece solo los que no necesitan herramientas adicionales.",
+   "API propia de Ollama, cuatro temas de editor nuevos y acciones de Atajos."
+  ]
+ },
+ {
   "version": "1.0.4",
   "date": "2026-12-07",
   "platform": "iPhone",

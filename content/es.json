@@ -143,7 +143,8 @@
           "Restauración de la sesión que conserva hasta el texto sin guardar",
           "Pestañas que marcan los cambios sin guardar y se pueden arrastrar para reordenar. Apariencia Match macOS, Light o Dark",
           "Cuatro temas de editor más, Dusk, Meadow, Ember y Contrast (alta legibilidad), cada uno en claro y oscuro (versión completa)",
-          "Un botón + en la barra de pestañas en ambos estilos, y acciones de Atajos: Open My Last File y New Document (macOS 14 o posterior) (versión completa)"
+          "Un botón + en la barra de pestañas en ambos estilos",
+          "Acciones de Atajos: Open My Last File y New Document (macOS 14 o posterior, versión completa)"
         ],
         "image": "overview",
         "alt": "El editor de jplus2 con el explorador lateral y un archivo de Python.",
