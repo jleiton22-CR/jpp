@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('es/consultar-csv-excel-con-sql-mac.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('es/consultar-csv-excel-con-sql-mac.html'+location.hash)}catch(e){}})();</script>
 <title>Query CSV and Excel Files with SQL on Mac | jplus2</title>
 <meta name="description" content="Run SQL on CSV and Excel files on your Mac: a free method with sqlite3, and how the full version of jplus2 does it in a native editor.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <a href="index.html#features">Features</a>
       <a href="index.html#compare">Compare</a>
@@ -64,11 +64,11 @@
 <p>macOS includes the <code>sqlite3</code> command-line tool. For a CSV file called <code>people.csv</code> whose first row holds the column names:</p><pre><code>sqlite3 :memory: -cmd ".mode csv" -cmd ".import people.csv people" -cmd ".headers on" -cmd ".mode column" \
   "select city, count(*) as n from people group by city order by n desc;"</code></pre><p>The first row becomes the column names, the file is loaded into an in-memory database, and the query prints a table. An Excel workbook (.xlsx) must be exported to CSV first.</p>
 <h2>Method 2: jplus2, in a code editor</h2>
-<p>In the full version of jplus2, an Excel workbook or a CSV file is a database connection. Every sheet becomes a table in an in-memory SQLite database, and you query it from a SQL tab.</p><ol><li>Choose <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) and add a connection of type Excel workbook or CSV file.</li><li>Open a SQL tab and write your query.</li><li>Press <code>⌘↩</code> to run the selection, or the statement at the caret.</li><li>The results appear in a grid. Copy them, or export them as CSV. <strong>Export…</strong> also saves an Excel workbook (.xlsx) or JSON.</li></ol><p>The same SQL tab also works with SQLite files, Databricks, Snowflake and ClickHouse. <strong>Database ▸ Browse Schema…</strong> lists the tables and columns, completion knows their names, and the ER diagram draws how the tables relate (version 1.0.4, in App Store review).</p>
+<p>In the full version of jplus2, an Excel workbook or a CSV file is a database connection. Every sheet becomes a table in an in-memory SQLite database, and you query it from a SQL tab.</p><ol><li>Choose <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) and add a connection of type Excel workbook or CSV file.</li><li>Open a SQL tab and write your query.</li><li>Press <code>⌘↩</code> to run the selection, or the statement at the caret.</li><li>The results appear in a grid. Copy them, or export them as CSV. <strong>Export…</strong> also saves an Excel workbook (.xlsx) or JSON.</li></ol><p>The same SQL tab also works with SQLite files, Databricks, Snowflake and ClickHouse. <strong>Database ▸ Browse Schema…</strong> lists the tables and columns, completion knows their names, and the ER diagram draws how the tables relate (version 1.0.4).</p>
 <h2>Other apps</h2>
 <p>Dedicated apps, some on the Mac App Store, and open source tools such as DuckDB also query files with SQL. Pick the one that fits how often you do this.</p>
 <h2>Is it available now?</h2>
-<p>The SQL features are part of the full version of jplus2, which is <a href="https://apps.apple.com/app/jplus2/id6834867299">on the Mac App Store</a>. jplus2 Lite, the free download, is an editor without SQL.</p>
+<p>The SQL features are part of the full version of jplus2, which is <a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/jplus2/id6834867299">on the Mac App Store</a>. jplus2 Lite, the free download, is an editor without SQL.</p>
 <section class="pg" id="pg" data-root="" data-msg="{&quot;loading&quot;: &quot;Loading SQLite…&quot;, &quot;reading&quot;: &quot;Reading the file…&quot;, &quot;empty&quot;: &quot;The file needs a header row and at least one data row.&quot;, &quot;fail&quot;: &quot;The file could not be loaded.&quot;, &quot;big&quot;: &quot;That file is larger than 25 MB. Try a smaller one, or use jplus2.&quot;, &quot;table&quot;: &quot;Table data ({n} rows): {cols}&quot;, &quot;ready&quot;: &quot;{name} loaded. Edit the query and run it.&quot;, &quot;sample_name&quot;: &quot;Sample data&quot;, &quot;nothing&quot;: &quot;The query ran and returned no table.&quot;, &quot;rows&quot;: &quot;{n} rows.&quot;, &quot;shown&quot;: &quot;Showing the first {m}.&quot;, &quot;error&quot;: &quot;SQL error:&quot;}">
 <h2>Try it now: SQL on your CSV, in this page</h2><p>Drop a CSV file or use the sample, then write a query. The table is called data. This runs in your browser with SQLite: your file is never uploaded.</p>
 <div class="pg-load"><label class="btn btn-ghost pg-pick">Choose a CSV file…<input type="file" id="pg-file" accept=".csv,.tsv,.txt,text/csv" hidden></label>
@@ -78,10 +78,10 @@
 <p><button type="button" class="btn" id="pg-run" disabled>Run query</button> <span class="fine">or press ⌘↩ / Ctrl+↩</span></p>
 <p class="pg-status" id="pg-status" role="status" aria-live="polite"></p>
 <div class="pg-out" id="pg-out"></div>
-<div class="pg-after" id="pg-after" hidden><p>That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks, Snowflake and ClickHouse, and you can browse the schema, see an ER diagram, chart and export the results.</p><p><a class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener" data-goatcounter-click="playground-appstore" data-goatcounter-title="Playground: Mac App Store">Get jplus2 on the Mac App Store</a></p><p class="note eu-note">Not yet available in the European Union: jplus2 for Mac and iPhone are waiting for Apple's verification. Meanwhile, you can download jplus2 Lite for Mac for free.</p></div>
+<div class="pg-after" id="pg-after" hidden><p>That was one CSV and one table. In the full jplus2 the same SQL tab also queries Excel workbooks with several sheets, SQLite files, Databricks, Snowflake and ClickHouse, and you can browse the schema, see an ER diagram, chart and export the results.</p><p><a target="_blank" class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener noreferrer" data-goatcounter-click="playground-appstore" data-goatcounter-title="Playground: Mac App Store">Get jplus2 on the Mac App Store</a></p></div>
 </section>
 <script src="js/playground.js" defer></script>
-<aside class="gcta"><h2>Get the full jplus2 on the Mac App Store</h2><p><a class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Get it on the Mac App Store</a></p><p class="note eu-note">Not yet available in the European Union: jplus2 for Mac and iPhone are waiting for Apple's verification. Meanwhile, you can download jplus2 Lite for Mac for free.</p></aside>
+<aside class="gcta"><h2>Get the full jplus2 on the Mac App Store</h2><p><a target="_blank" class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener noreferrer" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Get it on the Mac App Store</a></p></aside>
 <h2>Frequently asked questions</h2>
 <dl class="faq"><dt>Do I need to install a database?</dt><dd>No. For Excel and CSV files, jplus2 uses an in-memory SQLite database.</dd><dt>Can I export the results?</dt><dd>Yes. Copy the grid, or export it as CSV. You can also export an Excel workbook or JSON.</dd><dt>Does my file leave my Mac?</dt><dd>No. Files stay on your Mac. Only connections you set up yourself, such as Databricks or Snowflake, use the network.</dd></dl>
 <h2>Related guides</h2>
@@ -97,7 +97,7 @@
         <a href="support.html">Support</a>
         <a href="press.html">Press</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contact</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Support jplus2 with a donation</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Support jplus2 with a donation</a>
         <a href="es/consultar-csv-excel-con-sql-mac.html?lang=es" lang="es" hreflang="es">Español</a>
       </nav>
     </div>

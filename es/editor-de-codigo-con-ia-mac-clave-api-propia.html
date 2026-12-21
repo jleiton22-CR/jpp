@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='es',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('../ai-code-editor-mac-own-api-key.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='es',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('../ai-code-editor-mac-own-api-key.html'+location.hash)}catch(e){}})();</script>
 <title>Editor con IA para Mac con tu propia clave de API | jplus2</title>
 <meta name="description" content="Usa Claude, un servicio compatible con OpenAI o un modelo local con Ollama en un editor nativo para Mac. Tu código sale del Mac solo cuando lo pides.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Saltar al contenido</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="../img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="../img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="../img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="../img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="../img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Principal">
       <a href="index.html#features">Funciones</a>
       <a href="index.html#compare">Comparar</a>
@@ -71,8 +71,8 @@
 <h2>Configurar un modelo local</h2>
 <ol><li>Instala Ollama y descarga un modelo con él.</li><li>En jplus2, elige <strong>AI ▸ Model Connections…</strong> y escoge la opción compatible con OpenAI.</li><li>Escribe <code>http://localhost:11434/v1</code> y el nombre del modelo que descargaste.</li></ol>
 <h2>¿Está disponible ya?</h2>
-<p>El asistente forma parte de la versión completa de jplus2, que está <a href="https://apps.apple.com/app/jplus2/id6834867299">en el Mac App Store</a>. jplus2 Lite, la descarga gratis, no lo incluye.</p>
-<aside class="gcta"><h2>Consigue el jplus2 completo en el Mac App Store</h2><p><a class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Consíguelo en el Mac App Store</a></p><p class="note eu-note">Aún no disponible en la Unión Europea: jplus2 para Mac y iPhone esperan la verificación de Apple. Mientras tanto, puedes descargar gratis jplus2 Lite para Mac.</p></aside>
+<p>El asistente forma parte de la versión completa de jplus2, que está <a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/jplus2/id6834867299">en el Mac App Store</a>. jplus2 Lite, la descarga gratis, no lo incluye.</p>
+<aside class="gcta"><h2>Consigue el jplus2 completo en el Mac App Store</h2><p><a target="_blank" class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener noreferrer" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Consíguelo en el Mac App Store</a></p></aside>
 <h2>Preguntas frecuentes</h2>
 <dl class="faq"><dt>¿Necesito una suscripción?</dt><dd>No hay suscripción a jplus2. Usas tu propia clave de API o un modelo local.</dd><dt>¿Dónde se guarda mi clave de API?</dt><dd>En el Llavero de macOS.</dd><dt>¿Funciona sin conexión a internet?</dt><dd>Con un modelo local mediante Ollama, sí.</dd></dl>
 <h2>Guías relacionadas</h2>
@@ -88,7 +88,7 @@
         <a href="support.html">Soporte</a>
         <a href="prensa.html">Prensa</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contacto</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Apoya a jplus2 con una donación</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Apoya a jplus2 con una donación</a>
         <a href="../ai-code-editor-mac-own-api-key.html?lang=en" lang="en" hreflang="en">English</a>
       </nav>
     </div>

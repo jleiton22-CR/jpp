@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('es/editor-con-agente-de-ia-mac-comparativa.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('es/editor-con-agente-de-ia-mac-comparativa.html'+location.hash)}catch(e){}})();</script>
 <title>AI Agent Code Editor for Mac vs Cursor, Windsurf | jplus2</title>
 <meta name="description" content="What jplus2&#x27;s new Agent mode shares with Cursor, Windsurf and VS Code, and how Sublime Text and Nextpad++ differ. Checked against their public sites.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <a href="index.html#features">Features</a>
       <a href="index.html#compare">Compare</a>
@@ -73,10 +73,10 @@
 <h2>jplus2 and Nextpad++</h2>
 <div class="guide-table-wrap"><table class="guide-table"><thead><tr><th scope="col">Feature</th><th scope="col">jplus2 (full)</th><th scope="col">Nextpad++</th></tr></thead><tbody><tr><th scope="row">Built-in AI assistant, agent or terminal</th><td>Yes</td><td>Not described on its website</td></tr><tr><th scope="row">License</th><td>Proprietary; Lite is free</td><td>Free and open source (GPL v3)</td></tr><tr><th scope="row">Plugins</th><td>None</td><td>Plugin Admin, with Windows Notepad++ plugins being ported</td></tr><tr><th scope="row">Platforms</th><td>macOS</td><td>macOS, Linux and iOS</td></tr></tbody></table></div><p>Nextpad++ is a Mac port of Notepad++, not an AI editor. If you want an open-source, plugin-friendly editor it is a good fit; if you want an agent inside the editor, that is what jplus2's full version adds.</p>
 <h2>Is it available now?</h2>
-<p>Agent mode is part of the full version of jplus2, which is <a href="https://apps.apple.com/app/jplus2/id6834867299">on the Mac App Store</a>. <strong>jplus2 Lite, the free download, does not include the assistant or Agent mode.</strong></p>
+<p>Agent mode is part of the full version of jplus2, which is <a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/jplus2/id6834867299">on the Mac App Store</a>. <strong>jplus2 Lite, the free download, does not include the assistant or Agent mode.</strong></p>
 <h2>How this was checked</h2>
 <p>The facts about other tools come from their public documentation and websites, read on 16 November 2026 (every fact in the tables was checked again on 6 December 2026): Cursor, now Grok Build (cursor.com/docs, which now redirects to docs.grok.com), Windsurf (docs.windsurf.com), VS Code (code.visualstudio.com/docs), Sublime Text (sublimetext.com) and Nextpad++ (nextpad.org). A feature marked as not listed means the site does not describe it, not that it does not exist. These products change often, so check their sites for the current state. All names are trademarks of their owners; jplus2 is not affiliated with them. Cursor is now called Grok Build and Windsurf is now called Devin Desktop.</p>
-<aside class="gcta"><h2>Get the full jplus2 on the Mac App Store</h2><p><a class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Get it on the Mac App Store</a></p><p class="note eu-note">Not yet available in the European Union: jplus2 for Mac and iPhone are waiting for Apple's verification. Meanwhile, you can download jplus2 Lite for Mac for free.</p></aside>
+<aside class="gcta"><h2>Get the full jplus2 on the Mac App Store</h2><p><a target="_blank" class="btn" href="https://apps.apple.com/app/jplus2/id6834867299" rel="noopener noreferrer" data-goatcounter-click="appstore-button" data-goatcounter-title="Mac App Store button">Get it on the Mac App Store</a></p></aside>
 <h2>Frequently asked questions</h2>
 <dl class="faq"><dt>Is Agent mode in jplus2 Lite?</dt><dd>No. It is part of the full version, which is on the Mac App Store.</dd><dt>Can the agent change my files without asking?</dt><dd>No. Every file change opens as a diff to apply or cancel, and every command waits for you to press Run.</dd><dt>Does it work with a project set up for Cursor?</dt><dd>It reads .cursorrules and AGENTS.md files, so the instructions already in the project are used.</dd><dt>Is my code sent anywhere?</dt><dd>Only when you use the assistant, and to the model you chose. In agent mode, what it reads and what your commands print is sent so it can continue.</dd></dl>
 <h2>Related guides</h2>
@@ -92,7 +92,7 @@
         <a href="support.html">Support</a>
         <a href="press.html">Press</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contact</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Support jplus2 with a donation</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Support jplus2 with a donation</a>
         <a href="es/editor-con-agente-de-ia-mac-comparativa.html?lang=es" lang="es" hreflang="es">Español</a>
       </nav>
     </div>

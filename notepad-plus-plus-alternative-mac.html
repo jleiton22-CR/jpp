@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('es/alternativa-notepad-plus-plus-mac.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('es/alternativa-notepad-plus-plus-mac.html'+location.hash)}catch(e){}})();</script>
 <title>Notepad++ for Mac: a Native Alternative | jplus2</title>
 <meta name="description" content="Notepad++ is a Windows app. jplus2 Lite is a free, native Mac editor with 95 languages, tabs, regex find and replace, macros and bookmarks.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <a href="index.html#features">Features</a>
       <a href="index.html#compare">Compare</a>
@@ -61,7 +61,7 @@
 <p class="fine">Last updated: <time datetime="2026-12-06">2026-12-06</time></p>
 <p class="lead">Notepad++ is a Windows program, so it does not run natively on a Mac. If you are coming from Windows and want something similar, this page lists what you can use and where jplus2 Lite fits, including what it does not do.</p>
 <h2>Can you use Notepad++ on a Mac?</h2>
-<p>Notepad++'s <a href="https://notepad-plus-plus.org/" rel="noopener">own website</a> describes it as a program for the Windows environment, built on the Scintilla editing component and released under the GNU General Public License. A community project, <a href="https://nextpad.org/" rel="noopener">Nextpad++</a>, ports it to macOS; according to its website it is free, open source (GPL v3) and supports plugins ported from the Windows version.</p>
+<p>Notepad++'s <a target="_blank" href="https://notepad-plus-plus.org/" rel="noopener noreferrer">own website</a> describes it as a program for the Windows environment, built on the Scintilla editing component and released under the GNU General Public License. A community project, <a target="_blank" href="https://nextpad.org/" rel="noopener noreferrer">Nextpad++</a>, ports it to macOS; according to its website it is free, open source (GPL v3) and supports plugins ported from the Windows version.</p>
 <h2>What jplus2 Lite gives you</h2>
 <p>jplus2 Lite is a free, native Mac editor. It is built on Scintilla 5 too, so the editing core will feel familiar. It includes:</p><ul><li>Syntax colouring and code folding for 95 languages</li><li>Tabs with session restore</li><li>Find, replace and mark in normal, extended and regular-expression modes, with a results window</li><li>Macros: record, play back and run several times</li><li>Bookmarks: toggle, jump, and cut, copy or remove the bookmarked lines</li><li>A file explorer sidebar</li><li>Go to Anything (⌘P), the Command Palette (⇧⌘P) and a minimap</li><li>Encodings (UTF-8, UTF-8 with BOM, UTF-16, ANSI) and line-ending conversion</li><li>Line tools such as sort, duplicate, join and trim</li><li>Light and dark appearance that follows macOS</li></ul>
 <h2>Side by side</h2>
@@ -69,7 +69,7 @@
 <h2>Where jplus2 is not a replacement</h2>
 <ul><li>If you depend on specific Notepad++ plugins, jplus2 has no plugin system and will not replace them.</li><li>jplus2 is for Apple devices only: a Mac and iPhone app today, with an iPad version coming.</li><li>It is version 1.0 from a single author, so it has less mileage on huge files and unusual workflows than long-established editors.</li></ul>
 <h2>Other native editors on Mac</h2>
-<p>Nextpad++ (the community port above), CotEditor, BBEdit, <a href="https://www.codeedit.app/" rel="noopener">CodeEdit</a> and Nova are all native Mac editors. Try two or three and keep the one that fits how you work.</p>
+<p>Nextpad++ (the community port above), CotEditor, BBEdit, <a target="_blank" href="https://www.codeedit.app/" rel="noopener noreferrer">CodeEdit</a> and Nova are all native Mac editors. Try two or three and keep the one that fits how you work.</p>
 <h2>When the full version helps</h2>
 <p>The full jplus2, on the Mac App Store, adds IntelliSense, compile and run, a Python debugger, SQL on databases and on Excel or CSV files, GitHub and an AI assistant in the same window. See <a href="index.html#editions">jplus2 Lite and the full version</a>.</p>
 <aside class="gcta"><h2>Try jplus2 Lite, free</h2><p>A native Mac editor in a 5.6 MB download. No account and no extensions to install. Use the “Download Lite” button in the top bar.</p><p class="note">Free · macOS 12 or later · Apple silicon and Intel · 5.6 MB</p></aside>
@@ -88,7 +88,7 @@
         <a href="support.html">Support</a>
         <a href="press.html">Press</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contact</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Support jplus2 with a donation</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Support jplus2 with a donation</a>
         <a href="es/alternativa-notepad-plus-plus-mac.html?lang=es" lang="es" hreflang="es">Español</a>
       </nav>
     </div>
