@@ -740,6 +740,11 @@ def device_card(d, li, url="", price="", device="iphone"):
             f'<ul>{li(d["items"])}</ul><div class="actions">{btn}</div></article>')
 
 
+def windows_card(w):
+    return (f'<article class="edition reveal"><p class="tag">{w["tag"]}</p><h3>{w["name"]}</h3><p>{w["text"]}</p>'
+            f'<div class="actions"><span class="btn btn-soon">{w["soon"]}</span></div></article>')
+
+
 def editions_html(site, t, root, lang):
     e = t["editions"]
     lite, full = e["lite"], e["full"]
@@ -776,6 +781,7 @@ def editions_html(site, t, root, lang):
       </article>
       {device_card(e["iphone"], li, site.get("iphone_store_url", ""), site.get("iphone_price", ""))}
       {device_card(e["ipad"], li, site.get("ipad_store_url", ""), site.get("ipad_price", ""), "ipad")}
+      {windows_card(e["windows"])}
     </div>
     {eu_note(site, t)}
     <p class="note reveal">{fill(e["price_note"], site)}</p>
@@ -957,6 +963,7 @@ def home(site, t, lang):
     <p class="eyebrow reveal">{fill(h["eyebrow"], site)}</p>
     <h1 class="reveal">{h["title"]}</h1>
     <p class="tagline reveal">{h["tagline"]}</p>
+    <p class="note reveal"><a href="#editions">{h["windows"]}</a></p>
     <p class="lead reveal">{h["text"]}</p>
     {hero_actions}
     {eu_note(site, t) if live else ""}

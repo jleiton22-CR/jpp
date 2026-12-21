@@ -47,7 +47,8 @@
         "Cada cambio es un diff que aplicas o cancelas, y cada comando espera a que pulses Run. Trae tu propia clave o un modelo local: sin suscripción, y nada sale del Mac hasta que lo pidas."
       ]
     ],
-    "pill_note": "El asistente de IA es parte de la versión completa. jplus2 Lite no lo incluye."
+    "pill_note": "El asistente de IA es parte de la versión completa. jplus2 Lite no lo incluye.",
+    "windows": "Pronto también en Windows."
   },
   "stats": [
     {
@@ -308,7 +309,7 @@
     "contact": "Contacto",
     "donate": "Apoya a jplus2 con una donación",
     "rights": "Todos los derechos reservados.",
-    "credits": "Scintilla y Lexilla son © Neil Hodgson y se usan bajo su propia licencia. Mac, macOS y Xcode son marcas comerciales de Apple Inc.",
+    "credits": "Scintilla y Lexilla son © Neil Hodgson y se usan bajo su propia licencia. Mac, macOS y Xcode son marcas comerciales de Apple Inc. Windows y Microsoft Store son marcas de Microsoft.",
     "nav_label": "Enlaces del pie",
     "guides": "Guías",
     "press": "Prensa"
@@ -427,7 +428,7 @@
   },
   "editions": {
     "eyebrow": "Versiones",
-    "title": "jplus2 en Mac, iPhone y iPad",
+    "title": "jplus2 en Mac, iPhone y iPad, y pronto en Windows",
     "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y la de iPhone en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
     "lite": {
       "name": "jplus2 Lite",
@@ -622,7 +623,13 @@
       "button": "Consíguelo en el App Store · {ipad_price}",
       "button_soon": "App Store · próximamente"
     },
-    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. jplus2 para iPad cuesta {ipad_price}; en el App Store aparece como «jplus2 Code Editor»."
+    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. jplus2 para iPad cuesta {ipad_price}; en el App Store aparece como «jplus2 Code Editor».",
+    "windows": {
+      "tag": "Próximamente · Microsoft Store",
+      "name": "jplus2 para Windows",
+      "text": "Viene una versión de jplus2 para Windows. Todavía no tiene fecha ni precio publicados.",
+      "soon": "Próximamente"
+    }
   },
   "ipad": {
     "eyebrow": "iPhone y iPad",
