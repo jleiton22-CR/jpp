@@ -8,6 +8,8 @@
   "app_store_url": "https://apps.apple.com/app/jplus2/id6834867299",
   "iphone_store_url": "https://apps.apple.com/us/app/jplus2-for-iphone/id6837368729",
   "iphone_price": "9.99",
+  "ipad_store_url": "https://apps.apple.com/us/app/jplus2-code-editor/id6837396505",
+  "ipad_price": "9.99",
   "contact_email": "leiton@live.com",
   "donate_url": "https://www.paypal.com/donate/?business=leiton%40live.com&no_recurring=0&item_name=jplus2&currency_code=USD",
   "base_url": "https://jplus2.com",
@@ -16,5 +18,5 @@
   "buttondown_username": "jason_g",
   "github_profile": "https://github.com/jleiton22-CR",
   "full_price": "19.99",
-  "eu_notice": true
+  "eu_notice": false
 }

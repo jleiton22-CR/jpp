@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('es/support.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='en',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('es/support.html'+location.hash)}catch(e){}})();</script>
 <title>jplus2 Help — Install, run code, SQL and GitHub on Mac</title>
 <meta name="description" content="Answers about installing jplus2, running and debugging code, SQL on CSV and Excel, GitHub, and the difference between Lite and the full version.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <a href="index.html#features">Features</a>
       <a href="index.html#compare">Compare</a>
@@ -63,7 +63,7 @@
 <h2>jplus2 Lite or the full version?</h2>
 <p><strong>jplus2 Lite</strong> is free and can be downloaded from this website. It is an editor: syntax colouring for 95 languages, tabs, find and replace, a file explorer, Go to Anything, the Command Palette and a minimap.</p><p>The <strong>full jplus2</strong> is available on the Mac App Store. It adds IntelliSense, Compile and Run, the Python debugger, SQL, GitHub, the AI assistant and the built-in guide. You can keep both installed.</p>
 <h2>jplus2 for iPad</h2>
-<p>jplus2 for iPad is not on the App Store yet; it appears there once Apple approves it. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>
+<p>jplus2 for iPad is on the App Store, where it is listed as “jplus2 Code Editor”. It is an editor with tabs, find and replace, completion and Files support, with tables and SQL, previews, GitHub and an AI agent that uses your own key.</p>
 <h2>iCloud Drive and Handoff (version 1.0.2)</h2>
 <p>From version 1.0.2, jplus2 for Mac (Mac App Store), iPhone and iPad can keep files in the <strong>jplus2</strong> folder of iCloud Drive. Each version is sold separately; jplus2 Lite does not have this.</p><ul><li><strong>On the Mac</strong> use File ▸ Save to iCloud… and File ▸ Open from iCloud…. <strong>On an iPhone or iPad</strong> choose iCloud Drive ▸ jplus2 in the Files picker.</li><li><strong>Handoff</strong> works for files saved in that folder. Both devices need the same Apple Account with iCloud Drive and Handoff on, and Bluetooth and Wi-Fi turned on. Save first: the other device opens the version iCloud has brought.</li><li>If jplus2 detects that another app or device changed your file, it asks before saving over it. It cannot protect a version that iCloud has not delivered yet, and it does not show iCloud conflict versions.</li></ul>
 <h2>Compile or Run says a tool comes with Xcode</h2>
@@ -71,7 +71,7 @@
 <h2>A language has no compiler yet</h2>
 <p>Choose <strong>Run ▸ Manage Compilers…</strong> to see what is installed. The Mac App Store version runs in Apple's sandbox: it starts only the tools that come with macOS and Xcode, and it does not download or install compilers. If the tool you need comes with Xcode, install Xcode and try again.</p>
 <h2>Running SQL</h2>
-<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 (in App Store review) adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong>, an ER diagram and ClickHouse; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>
+<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong>, an ER diagram and ClickHouse; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>
 <h2>Debugging Python</h2>
 <p>Click the margin next to a line to set a breakpoint, then press <code>F6</code>. Use the toolbar to step through the code.</p>
 <h2>Finding files, symbols and commands</h2>
@@ -96,7 +96,7 @@
         <a href="support.html">Support</a>
         <a href="press.html">Press</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contact</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Support jplus2 with a donation</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Support jplus2 with a donation</a>
         <a href="es/support.html?lang=es" lang="es" hreflang="es">Español</a>
       </nav>
     </div>

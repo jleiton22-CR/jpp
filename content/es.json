@@ -227,7 +227,7 @@
           "Explorador de esquema (⇧⌘B) con tablas, vistas, columnas, tipos y claves, y un filtro",
           "Autocompletado SQL que conoce tus tablas y las columnas de una tabla o alias",
           "También en iPhone y iPad, para archivos SQLite, Excel y CSV y para las copias de solo lectura de ClickHouse, Databricks y Snowflake",
-          "Novedad de la versión 1.0.4, que está en revisión en la App Store"
+          "Novedad de la versión 1.0.4 de las apps de la App Store"
         ],
         "image": "er-diagram",
         "alt": "El diagrama ER de una base de datos: tablas con columnas PK y FK unidas por líneas de relación.",
@@ -243,7 +243,7 @@
           "Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria, en una sola transacción: todos o ninguno",
           "En el Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite y DuckDB (las primeras 1.000 filas). Las vistas, Excel, CSV, ClickHouse, Snowflake, Databricks y Redshift son de solo lectura",
           "En iPhone y iPad: tablas SQLite con clave primaria. ClickHouse, Databricks y Snowflake se abren como copias de solo lectura (hasta 20.000 filas por tabla); no se cambia nada en el servidor",
-          "Novedad de la versión 1.0.4, que está en revisión en la App Store"
+          "Novedad de la versión 1.0.4 de las apps de la App Store"
         ],
         "image": "edit-rows",
         "alt": "Una tabla de datos con una celda editada en amarillo, una fila nueva en verde, una borrada en rojo y un botón Apply 4 Changes.",
@@ -373,7 +373,7 @@
       },
       {
         "title": "jplus2 para iPad",
-        "body": "<p>jplus2 para iPad todavía no está en el App Store; aparecerá allí cuando Apple lo apruebe. Es un editor con pestañas, buscar y reemplazar, autocompletado y compatibilidad con Archivos, con tablas y SQL, vistas previas, GitHub y un agente de IA que usa tu propia clave.</p>"
+        "body": "<p>jplus2 para iPad está en el App Store, donde aparece como «jplus2 Code Editor». Es un editor con pestañas, buscar y reemplazar, autocompletado y compatibilidad con Archivos, con tablas y SQL, vistas previas, GitHub y un agente de IA que usa tu propia clave.</p>"
       },
       {
         "title": "iCloud Drive y Handoff (versión 1.0.2)",
@@ -389,7 +389,7 @@
       },
       {
         "title": "Ejecutar SQL",
-        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. La versión 1.0.4 (en revisión en la App Store) añade <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), autocompletado SQL con tus tablas, <strong>Edit Data…</strong>, un diagrama ER y ClickHouse; la versión de la App Store tampoco ofrece CockroachDB, Redshift ni DuckDB.</p>"
+        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. La versión 1.0.4 añade <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), autocompletado SQL con tus tablas, <strong>Edit Data…</strong>, un diagrama ER y ClickHouse; la versión de la App Store tampoco ofrece CockroachDB, Redshift ni DuckDB.</p>"
       },
       {
         "title": "Depurar Python",
@@ -428,7 +428,7 @@
   "editions": {
     "eyebrow": "Versiones",
     "title": "jplus2 en Mac, iPhone y iPad",
-    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, ambos en la versión 1.0.2 con iCloud Drive y Handoff. La versión 1.0.4 de ambos, con explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos, está en revisión en la App Store. La versión para iPad llega pronto.",
+    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y la de iPhone en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Gratis",
@@ -601,7 +601,7 @@
         "Fila de teclas de código sobre el teclado, y la barra espaciadora como trackpad",
         "Pull requests de GitHub: leer diffs, comentar, aprobar y fusionar",
         "Abre archivos CSV, Excel y SQLite como tablas y consúltalos con SQL",
-        "Versión 1.0.4 (en revisión): explorador de esquema, autocompletado SQL, edición de filas, diagrama ER, y ClickHouse, Databricks y Snowflake de solo lectura",
+        "Versión 1.0.4: explorador de esquema, autocompletado SQL, edición de filas, diagrama ER, y ClickHouse, Databricks y Snowflake de solo lectura",
         "Agente de IA que propone cambios que tú apruebas, con tu propia clave o el modelo del propio dispositivo de Apple",
         "La carpeta jplus2 en iCloud Drive y Handoff, y una pregunta antes de guardar sobre un cambio de otra app o equipo"
       ],
@@ -618,18 +618,21 @@
         "Historial de versiones y borrados recuperables, para poder deshacer un error",
         "La carpeta jplus2 en iCloud Drive y Handoff"
       ],
+      "tag_live": "Disponible ahora · App Store",
+      "button": "Consíguelo en el App Store · {ipad_price}",
       "button_soon": "App Store · próximamente"
     },
-    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. El precio de la versión de iPad se mostrará en su página del App Store cuando se publique."
+    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. jplus2 para iPad cuesta {ipad_price}; en el App Store aparece como «jplus2 Code Editor»."
   },
   "ipad": {
     "eyebrow": "iPhone y iPad",
-    "title": "jplus2 para iPhone está en el App Store. El iPad llega pronto.",
-    "text": "jplus2 funciona en el iPhone: el motor de edición de jplus2 Lite, hecho de forma nativa para el tacto, el teclado y la app Archivos, más herramientas de revisión y de datos. La versión de iPad todavía no está en el App Store.",
+    "title": "jplus2 para iPhone y para iPad están en el App Store.",
+    "text": "jplus2 funciona en el iPhone: el motor de edición de jplus2 Lite, hecho de forma nativa para el tacto, el teclado y la app Archivos, más herramientas de revisión y de datos. La versión de iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
     "badge": "Próximamente",
     "badge_live": "iPhone: disponible ahora",
     "button_live": "Consigue jplus2 para iPhone · {iphone_price}",
-    "badge_note_live": "La versión de iPad todavía no está en el App Store. Aparecerá allí cuando Apple la apruebe.",
+    "badge_note_live": "iPad: disponible ahora en el App Store, como «jplus2 Code Editor».",
+    "button_live_ipad": "Consigue jplus2 para iPad · {ipad_price}",
     "items": [
       {
         "title": "Pestañas que recuerdan",
@@ -711,7 +714,7 @@
         "Ver lo que añade la versión completa"
       ],
       [
-        "jplus2 para iPadOS llega pronto",
+        "jplus2 para iPad está en el App Store",
         "El mismo motor de edición, hecho para el tacto, el teclado y la app Archivos.",
         "index.html#ipad",
         "Ver las características de iPadOS"
@@ -790,7 +793,7 @@
       ],
       [
         "Plataformas",
-        "macOS 12 o posterior, Apple Silicon e Intel. jplus2 para iPhone se vende por separado en el App Store ({iphone_price}). Una versión para iPad llega pronto."
+        "macOS 12 o posterior, Apple Silicon e Intel. jplus2 para iPhone se vende por separado en el App Store ({iphone_price}). jplus2 para iPad también se vende por separado ({ipad_price})."
       ],
       [
         "Ediciones",
@@ -1145,7 +1148,7 @@
         "windsurf.com, que ahora redirige a devin.ai/desktop: Windsurf ahora se llama Devin Desktop"
       ]
     ],
-    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. La tabla compara lo que cada editor lista como integrado. Las extensiones y los paquetes pueden añadir más: el marketplace de Windsurf lista clientes SQL y SQLite de terceros con diagramas ER y edición de filas, y Sublime tiene paquetes de bases de datos de terceros como DB1. La documentación de Cursor (ahora Grok Build) menciona consultas a Snowflake y SQLite mediante extensiones, así que esa fila significa los cuatro integrados, no mediante extensiones. La documentación de VS Code lista autocompletado SQL con los objetos del esquema mediante su extensión mssql, solo para SQL Server. La columna de jplus2 incluye la versión 1.0.4 (explorador de esquema, diagrama ER, edición de filas, ClickHouse), que está en revisión en la App Store.",
+    "note": "Estos productos cambian a menudo. Si algo está desactualizado, escríbenos a {email} y lo corregimos. Todos los nombres son marcas de sus propietarios; jplus2 no está afiliado a ellos. La tabla compara lo que cada editor lista como integrado. Las extensiones y los paquetes pueden añadir más: el marketplace de Windsurf lista clientes SQL y SQLite de terceros con diagramas ER y edición de filas, y Sublime tiene paquetes de bases de datos de terceros como DB1. La documentación de Cursor (ahora Grok Build) menciona consultas a Snowflake y SQLite mediante extensiones, así que esa fila significa los cuatro integrados, no mediante extensiones. La documentación de VS Code lista autocompletado SQL con los objetos del esquema mediante su extensión mssql, solo para SQL Server. La columna de jplus2 incluye la versión 1.0.4 (explorador de esquema, diagrama ER, edición de filas, ClickHouse).",
     "more": "Lee la comparativa detallada del agente de IA",
     "tab": "Comparar",
     "yes": "Figura",

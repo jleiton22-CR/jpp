@@ -34,6 +34,24 @@ ICONS = {
 }
 
 
+
+def _ext_links(html):
+    """Enlaces a otros dominios (no jglapps/jplus2): nueva pestaña + noopener noreferrer (homologación 2026-12-11)."""
+    import re as _re
+    def fix(m):
+        tag = m.group(0)
+        mm = _re.search(r'href="(https?://[^"]+)"', tag)
+        if not mm or _re.search(r'https?://([\w-]+\.)*(jglapps\.com|jplus2\.com)(/|"|$)', mm.group(1) + '"'):
+            return tag
+        if "target=" not in tag:
+            tag = tag.replace("<a ", '<a target="_blank" ', 1)
+        if 'rel="' in tag:
+            tag = _re.sub(r'rel="([^"]*)"', lambda r: 'rel="' + " ".join(dict.fromkeys(r.group(1).split() + ["noopener", "noreferrer"])) + '"', tag, 1)
+        else:
+            tag = tag.replace("<a ", '<a rel="noopener noreferrer" ', 1)
+        return tag
+    return _re.sub(r"<a\b[^>]*>", fix, html)
+
 def load(name):
     return json.loads((ROOT / name).read_text(encoding="utf-8"))
 
@@ -44,7 +62,8 @@ def fill(text, site):
             .replace("{email}", site["contact_email"]).replace("{year}", site["year"])
             .replace("{price}", "$" + site.get("full_price", ""))
             .replace("{app_store_url}", site.get("app_store_url", ""))
-            .replace("{iphone_price}", "$" + site.get("iphone_price", "")))
+            .replace("{iphone_price}", "$" + site.get("iphone_price", ""))
+            .replace("{ipad_price}", "$" + site.get("ipad_price", "")))
 
 
 def file_url(site, root):
@@ -129,6 +148,7 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
         else:
             toggle += f'<a href="{other_href}" lang="{l}" hreflang="{l}" title="{names[l]}" aria-label="{names[l]}">{l.upper()}</a>'
     toggle += "</div>"
+    # only the default (English) address redirects: an explicit /es/ link is respected
     # runs before the page is drawn: a first visit opens in the language of the visitor's system, and later
     # visits in the language chosen with the switch
     detect = ("<script>(function(){try{var here='%s',store=null,q=/[?&]lang=(%s)/.exec(location.search);"
@@ -137,8 +157,8 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
               "history.replaceState(null,'',location.pathname+location.hash);return}"
               "var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);"
               "var want=store||(sys==='%s'?sys:'%s');"
-              "if(want!==here)location.replace('%s'+location.hash)}catch(e){}})();</script>"
-              % (lang, "|".join(LANGS), LANGS[1], LANGS[0], plain))
+              "if(here==='%s'&&want!==here)location.replace('%s'+location.hash)}catch(e){}})();</script>"
+              % (lang, "|".join(LANGS), LANGS[1], LANGS[0], LANGS[0], plain))
     if guide and other not in guide["pairs"]:
         detect = ""      # no translation of this guide: do not bounce the visitor to a page that does not exist
     base = site.get("base_url", "").rstrip("/")
@@ -708,11 +728,11 @@ def decider_html(site, t, root):
 <script src="{root}js/decider.js" defer></script>'''
 
 
-def device_card(d, li, url="", price=""):
+def device_card(d, li, url="", price="", device="iphone"):
     if url and d.get("button"):
         tag = d["tag_live"]
-        btn = (f'<a class="btn" href="{escape(url)}" rel="noopener" data-goatcounter-click="appstore-iphone" '
-               f'data-goatcounter-title="iPhone App Store button">{d["button"].replace("{iphone_price}", "$" + price)}</a>')
+        btn = (f'<a class="btn" href="{escape(url)}" rel="noopener" data-goatcounter-click="appstore-{device}" '
+               f'data-goatcounter-title="{device} App Store button">{d["button"].replace("{iphone_price}", "$" + price).replace("{ipad_price}", "$" + price)}</a>')
     else:
         tag = d["tag"]
         btn = f'<span class="btn btn-soon">{d["button_soon"]}</span>'
@@ -755,7 +775,7 @@ def editions_html(site, t, root, lang):
         <div class="actions">{full_btn}</div>
       </article>
       {device_card(e["iphone"], li, site.get("iphone_store_url", ""), site.get("iphone_price", ""))}
-      {device_card(e["ipad"], li)}
+      {device_card(e["ipad"], li, site.get("ipad_store_url", ""), site.get("ipad_price", ""), "ipad")}
     </div>
     {eu_note(site, t)}
     <p class="note reveal">{fill(e["price_note"], site)}</p>
@@ -789,6 +809,7 @@ def ipad_html(site, t, root):
     <p class="reveal"><span class="soon-badge">{p["badge_live"] if iphone_url and p.get("badge_live") else p["badge"]}</span></p>
     <p class="note reveal">{p["badge_note_live"] if iphone_url and p.get("badge_note_live") else p["badge_note"]}</p>
     {('<p class="actions reveal"><a class="btn" href="' + escape(iphone_url) + '" rel="noopener" data-goatcounter-click="appstore-iphone-section" data-goatcounter-title="iPhone App Store (section)">' + p["button_live"].replace("{iphone_price}", "$" + site.get("iphone_price", "")) + '</a></p>') if iphone_url and p.get("button_live") else ""}
+    {('<p class="actions reveal"><a class="btn" href="' + escape(site.get("ipad_store_url", "")) + '" rel="noopener" data-goatcounter-click="appstore-ipad-section" data-goatcounter-title="iPad App Store (section)">' + p["button_live_ipad"].replace("{ipad_price}", "$" + site.get("ipad_price", "")) + '</a></p>') if site.get("ipad_store_url") and p.get("button_live_ipad") else ""}
     {eu_note(site, t) if iphone_url else ""}
     <div class="ipad-shot reveal">{picture(root, "ipad", p["image_alt"], iw, ih)}</div>
     <div class="phone-shot reveal">{picture_jpg(root, "iphone", p["image_alt_phone"], *image_size("iphone"))}</div>
@@ -1052,6 +1073,8 @@ def build():
 
     def put(path, data):
         written.add(path)
+        if path.suffix == ".html":
+            data = _ext_links(data.decode("utf-8")).encode("utf-8")
         if not path.exists() or path.read_bytes() != data:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("nav-js")</script>
-<script>(function(){try{var here='es',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(want!==here)location.replace('../vs-code-alternative-mac.html'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var here='es',store=null,q=/[?&]lang=(en|es)/.exec(location.search);try{store=localStorage.getItem('jpp-lang')}catch(e){}if(q){try{localStorage.setItem('jpp-lang',q[1])}catch(e){}history.replaceState(null,'',location.pathname+location.hash);return}var sys=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var want=store||(sys==='es'?sys:'en');if(here==='en'&&want!==here)location.replace('../vs-code-alternative-mac.html'+location.hash)}catch(e){}})();</script>
 <title>Alternativa ligera a VS Code para Mac (nativa) | jplus2</title>
 <meta name="description" content="jplus2 es un editor nativo para Mac, no Electron: sin extensiones que gestionar y sin telemetría. Compáralo con VS Code y mira cuándo conviene VS Code.">
 <meta name="color-scheme" content="light dark">
@@ -38,7 +38,7 @@
 <a class="skip" href="#top">Saltar al contenido</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="index.html"><picture><source srcset="../img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="../img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
+    <a class="jgl-home" href="https://jglapps.com/" aria-label="JGL Apps"><img src="../img/jgl-icon.png" alt="" width="28" height="28"></a><a class="brand" href="index.html"><picture><source srcset="../img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="brand-icon" src="../img/icon-light.png" alt="" width="28" height="28"></picture><span>jplus2</span></a>
     <nav class="nav-links" id="menu" aria-label="Principal">
       <a href="index.html#features">Funciones</a>
       <a href="index.html#compare">Comparar</a>
@@ -61,7 +61,7 @@
 <p class="fine">Última actualización: <time datetime="2026-12-06">2026-12-06</time></p>
 <p class="lead">Visual Studio Code es un gran editor, pero se basa en Electron y se apoya en extensiones. jplus2 es un editor nativo para Mac que viene completo. Esta es una comparación honesta, incluido cuándo VS Code sigue siendo la mejor opción.</p>
 <h2>En qué se basa VS Code</h2>
-<p>Las <a href="https://code.visualstudio.com/docs/supporting/faq" rel="noopener">preguntas frecuentes</a> de VS Code mencionan la capa Electron que usa. Recoge datos de uso por defecto y los envía a Microsoft. Puedes desactivarlo con el ajuste Telemetry: Telemetry Level, aunque las extensiones tienen su propia telemetría.</p>
+<p>Las <a target="_blank" href="https://code.visualstudio.com/docs/supporting/faq" rel="noopener noreferrer">preguntas frecuentes</a> de VS Code mencionan la capa Electron que usa. Recoge datos de uso por defecto y los envía a Microsoft. Puedes desactivarlo con el ajuste Telemetry: Telemetry Level, aunque las extensiones tienen su propia telemetría.</p>
 <h2>Qué hace distinto jplus2</h2>
 <ul><li>Es una app nativa de Cocoa, no una app de Electron.</li><li>Las funciones vienen integradas, no como extensiones: en la versión completa, IntelliSense, ejecutar y depurar, SQL, GitHub y un asistente de IA.</li><li>Sin cuenta y sin analíticas. Las claves y tokens se guardan en el Llavero de macOS.</li><li>Una descarga pequeña: la Lite gratuita pesa unos 5.6 MB.</li><li>Apariencia clara y oscura que siguen a macOS.</li></ul>
 <h2>Lado a lado</h2>
@@ -88,7 +88,7 @@
         <a href="support.html">Soporte</a>
         <a href="prensa.html">Prensa</a>
         <a href="mailto:leiton@live.com?subject=jplus2">Contacto</a>
-        <a href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener">Apoya a jplus2 con una donación</a>
+        <a target="_blank" href="https://www.paypal.com/donate/?business=leiton%40live.com&amp;no_recurring=0&amp;item_name=jplus2&amp;currency_code=USD" rel="noopener noreferrer">Apoya a jplus2 con una donación</a>
         <a href="../vs-code-alternative-mac.html?lang=en" lang="en" hreflang="en">English</a>
       </nav>
     </div>
