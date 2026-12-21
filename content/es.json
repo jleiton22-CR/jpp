@@ -142,8 +142,8 @@
           "16 codificaciones de texto, con Reopen with Encoding, y Comparar dos archivos como diff",
           "Restauración de la sesión que conserva hasta el texto sin guardar",
           "Pestañas que marcan los cambios sin guardar y se pueden arrastrar para reordenar. Apariencia Match macOS, Light o Dark",
-          "Cuatro temas de editor más, Dusk, Meadow, Ember y Contrast (alta legibilidad), cada uno en claro y oscuro",
-          "Un botón + en la barra de pestañas en ambos estilos, y acciones de Atajos: Open My Last File y New Document (macOS 14 o posterior)"
+          "Cuatro temas de editor más, Dusk, Meadow, Ember y Contrast (alta legibilidad), cada uno en claro y oscuro (versión completa)",
+          "Un botón + en la barra de pestañas en ambos estilos, y acciones de Atajos: Open My Last File y New Document (macOS 14 o posterior) (versión completa)"
         ],
         "image": "overview",
         "alt": "El editor de jplus2 con el explorador lateral y un archivo de Python.",
@@ -170,9 +170,9 @@
         "title": "Conoce tu código.",
         "text": "Autocompletado mientras escribes, ayuda de parámetros, descripciones al dejar el puntero sobre un nombre y subrayado de errores y advertencias.",
         "bullets": [
-          "C, C++, Objective-C y Swift funcionan de inmediato, con los servidores de lenguaje que trae Xcode",
+          "C, C++ y Objective-C funcionan de inmediato, con los servidores de lenguaje que trae Xcode; en la versión del Mac App Store, Swift se completa con palabras clave y palabras del archivo",
           "Python funciona sin ningún servidor: jplus2 lee tu archivo y tus módulos instalados",
-          "Go, Rust, TypeScript, Java, Ruby, Lua y más se usan cuando sus servidores están en tu Mac"
+          "La versión del Mac App Store no usa servidores de lenguaje instalados con Homebrew"
         ],
         "image": "intellisense-complete",
         "alt": "Una lista de autocompletado con los miembros de un objeto de Python.",
@@ -604,7 +604,8 @@
         "Abre archivos CSV, Excel y SQLite como tablas y consúltalos con SQL",
         "Versión 1.0.4: explorador de esquema, autocompletado SQL, edición de filas, diagrama ER, y ClickHouse, Databricks y Snowflake de solo lectura",
         "Agente de IA que propone cambios que tú apruebas, con tu propia clave o el modelo del propio dispositivo de Apple",
-        "La carpeta jplus2 en iCloud Drive y Handoff, y una pregunta antes de guardar sobre un cambio de otra app o equipo"
+        "La carpeta jplus2 en iCloud Drive y Handoff, y una pregunta antes de guardar sobre un cambio de otra app o equipo",
+        "Vista previa de Markdown, HTML, JSON y YAML; exportar tablas y consultas a CSV, Excel o JSON; resolver conflictos de merge y snippets; temas de editor y ancho de tabulación; y Ollama en tu red local"
       ],
       "button_soon": "App Store · próximamente"
     },
@@ -617,7 +618,8 @@
         "Explorador, Ir a cualquier cosa y paleta de comandos",
         "Pull requests de GitHub, SQL sobre tablas con explorador de esquema y diagrama ER, y el agente de IA con aprobación",
         "Historial de versiones y borrados recuperables, para poder deshacer un error",
-        "La carpeta jplus2 en iCloud Drive y Handoff"
+        "La carpeta jplus2 en iCloud Drive y Handoff",
+        "Vista previa de Markdown, HTML, JSON y YAML; exportar tablas y consultas a CSV, Excel o JSON; resolver conflictos de merge y snippets; temas de editor y ancho de tabulación; y Ollama en tu red local"
       ],
       "tag_live": "Disponible ahora · App Store",
       "button": "Consíguelo en el App Store · {ipad_price}",
@@ -675,7 +677,7 @@
       },
       {
         "title": "Hecho para el tacto",
-        "text": "En el iPhone, una fila de teclas de código y una barra espaciadora que mueve el cursor. En ambos: la app Archivos, 16 codificaciones, apariencia clara y oscura, Siri y Atajos, y widgets."
+        "text": "En iPhone y iPad, una fila de teclas de código, una barra espaciadora que mueve el cursor, la app Archivos, 16 codificaciones, apariencia clara y oscura, Siri y Atajos, y widgets."
       }
     ],
     "note": "Sin compiladores ni clientes de bases de datos de línea de comandos: ejecutar código, la terminal, el depurador y los demás motores de bases de datos se quedan en el jplus2 completo para Mac. La versión 1.0.4 añade conexiones de solo lectura a ClickHouse, Databricks y Snowflake.",

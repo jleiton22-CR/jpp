@@ -142,8 +142,8 @@
           "16 text encodings, with Reopen with Encoding, and Compare Two Files as a diff",
           "Session restore that keeps even your unsaved text",
           "Tabs that mark unsaved changes and can be dragged to reorder. Match macOS, Light or Dark appearance",
-          "Four extra editor themes, Dusk, Meadow, Ember and Contrast (high legibility), each in light and dark",
-          "A + button on the tab bar in both tab styles, and Shortcuts actions: Open My Last File and New Document (macOS 14 or later)"
+          "Four extra editor themes, Dusk, Meadow, Ember and Contrast (high legibility), each in light and dark (full version)",
+          "A + button on the tab bar in both tab styles, and Shortcuts actions: Open My Last File and New Document (macOS 14 or later) (full version)"
         ],
         "image": "overview",
         "alt": "The jplus2 editor with the explorer sidebar and a Python file.",
@@ -170,9 +170,9 @@
         "title": "It knows your code.",
         "text": "Completion as you type, parameter hints, descriptions when the pointer rests on a name, and marks under errors and warnings.",
         "bullets": [
-          "C, C++, Objective-C and Swift work at once, with the language servers that come with Xcode",
+          "C, C++ and Objective-C work at once, with the language servers that come with Xcode; in the Mac App Store version, Swift completion offers keywords and words from the file",
           "Python works with no server at all: jplus2 reads your file and your installed modules",
-          "Go, Rust, TypeScript, Java, Ruby, Lua and more are used when their servers are on your Mac"
+          "The Mac App Store version does not use language servers installed with Homebrew"
         ],
         "image": "intellisense-complete",
         "alt": "A completion list showing the members of a Python object.",
@@ -604,7 +604,8 @@
         "Open CSV, Excel and SQLite files as tables and query them with SQL",
         "Version 1.0.4: schema browser, SQL autocomplete, row editing, ER diagram, and read-only ClickHouse, Databricks and Snowflake",
         "AI agent that proposes changes you approve, with your own key or Apple's on-device model",
-        "The jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device"
+        "The jplus2 folder in iCloud Drive and Handoff, and a question before saving over a change from another app or device",
+        "Preview for Markdown, HTML, JSON and YAML; export tables and queries to CSV, Excel or JSON; merge-conflict resolution and snippets; editor themes and tab width; and Ollama on your local network"
       ],
       "button_soon": "App Store · coming soon"
     },
@@ -617,7 +618,8 @@
         "Explorer, Go to Anything and a command palette",
         "GitHub pull requests, SQL on tables with a schema browser and ER diagram, and the approval-based AI agent",
         "Version history and recoverable deletes, so a mistake can be undone",
-        "The jplus2 folder in iCloud Drive and Handoff"
+        "The jplus2 folder in iCloud Drive and Handoff",
+        "Preview for Markdown, HTML, JSON and YAML; export tables and queries to CSV, Excel or JSON; merge-conflict resolution and snippets; editor themes and tab width; and Ollama on your local network"
       ],
       "tag_live": "Available now · App Store",
       "button": "Get it on the App Store · {ipad_price}",
@@ -675,7 +677,7 @@
       },
       {
         "title": "Made for touch",
-        "text": "On the iPhone, a row of code keys and a space bar that moves the cursor. On both: the Files app, 16 encodings, light and dark appearance, Siri and Shortcuts, and widgets."
+        "text": "On iPhone and iPad, a row of code keys, a space bar that moves the cursor, the Files app, 16 encodings, light and dark appearance, Siri and Shortcuts, and widgets."
       }
     ],
     "note": "No compilers and no command-line database clients: running code, the terminal, the debugger and the other database engines stay in the full jplus2 for the Mac. Version 1.0.4 adds read-only connections to ClickHouse, Databricks and Snowflake.",
