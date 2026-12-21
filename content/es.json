@@ -23,7 +23,7 @@
     "guides": "Guías"
   },
   "hero": {
-    "eyebrow": "Versión {version} para macOS",
+    "eyebrow": "jplus2 1.0.4 para Mac · Lite {version}",
     "title": "Un editor de código nativo con IA para Mac. <span class=\"grad\">Rápido, completo y privado.</span>",
     "text": "Un editor Cocoa nativo para macOS. Lite, gratis, cubre la edición diaria en 95 lenguajes; la versión completa añade SQL con explorador de esquema y diagrama ER para Databricks, Snowflake, SQLite, Excel y más, GitHub y un agente de IA que propone cambios y solo actúa con tu aprobación, con el modelo local o en la nube que elijas.",
     "primary": "jplus2 Lite: gratis, {size}",
@@ -206,14 +206,10 @@
           "Databricks en Azure, AWS y GCP",
           "Snowflake",
           "ClickHouse, mediante su interfaz HTTP",
-          "Azure SQL, SQL Server y Synapse",
-          "PostgreSQL (incluido Azure Database for PostgreSQL), CockroachDB y Amazon Redshift",
-          "MySQL y MariaDB (incluido Azure Database for MySQL)",
-          "Archivos SQLite y DuckDB",
+          "Archivos SQLite",
           "Libros de Excel y archivos CSV: cada hoja se convierte en una tabla",
           "Grafica cualquier columna de números como barras o línea, y copia la imagen",
-          "Export guarda los resultados como CSV, libro de Excel o JSON, en Descargas y con un nombre con fecha",
-          "Versión del Mac App Store: no ofrece las conexiones a Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB ni DuckDB (necesitan herramientas de línea de comandos). Databricks, Snowflake, ClickHouse, SQLite, Excel y CSV funcionan"
+          "Export guarda los resultados como CSV, libro de Excel o JSON, en Descargas y con un nombre con fecha"
         ],
         "image": "excel",
         "alt": "Una consulta SQL sobre un libro de Excel, con los resultados en una tabla bajo el código.",
@@ -225,7 +221,7 @@
         "title": "Mira cómo encaja tu base de datos.",
         "text": "jplus2 dibuja el diagrama entidad-relación de una base de datos: cada tabla como una caja con sus columnas y tipos, las claves primarias marcadas PK, las foráneas marcadas FK y una línea desde cada clave foránea hasta la clave a la que apunta. Arrastra una tabla para moverla, copia la imagen o guárdala como PNG. El explorador de esquema lista las mismas tablas, vistas y columnas en una ventana, y la caja SQL autocompleta tus nombres de tablas y columnas a partir de él.",
         "bullets": [
-          "Las relaciones se leen en SQLite, PostgreSQL, CockroachDB, Redshift, MySQL y SQL Server; en otras fuentes solo se dibujan las tablas",
+          "Las relaciones se leen en SQLite; en otras fuentes solo se dibujan las tablas",
           "Explorador de esquema (⇧⌘B) con tablas, vistas, columnas, tipos y claves, y un filtro",
           "Autocompletado SQL que conoce tus tablas y las columnas de una tabla o alias",
           "También en iPhone y iPad, para archivos SQLite, Excel y CSV y para las copias de solo lectura de ClickHouse, Databricks y Snowflake",
@@ -243,7 +239,7 @@
         "bullets": [
           "Las filas cambiadas, nuevas y borradas se marcan con color antes de aplicar",
           "Se aplican como UPDATE, INSERT y DELETE normales, localizados por la clave primaria, en una sola transacción: todos o ninguno",
-          "En el Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite y DuckDB (las primeras 1.000 filas). Las vistas, Excel, CSV, ClickHouse, Snowflake, Databricks y Redshift son de solo lectura",
+          "En el Mac: tablas SQLite (las primeras 1.000 filas). Las vistas, Excel, CSV, ClickHouse, Snowflake, Databricks son de solo lectura",
           "En iPhone y iPad: tablas SQLite con clave primaria. ClickHouse, Databricks y Snowflake se abren como copias de solo lectura (hasta 20.000 filas por tabla); no se cambia nada en el servidor",
           "Novedad de la versión 1.0.4 de las apps de la App Store"
         ],
@@ -391,7 +387,7 @@
       },
       {
         "title": "Ejecutar SQL",
-        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. La versión 1.0.4 añade <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), autocompletado SQL con tus tablas, <strong>Edit Data…</strong>, un diagrama ER y ClickHouse; la versión de la App Store tampoco ofrece CockroachDB, Redshift ni DuckDB.</p>"
+        "body": "<p>Abre <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), añade una conexión y pulsa <code>⌘↩</code> en una pestaña SQL. Los resultados aparecen debajo de tu código. La versión del Mac App Store se conecta a Databricks, Snowflake, ClickHouse y SQLite, y consulta archivos de Excel y CSV; no ofrece conexiones a PostgreSQL, MySQL ni SQL Server. La versión 1.0.4 añade <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), autocompletado SQL con tus tablas, <strong>Edit Data…</strong> y un diagrama ER; la versión de la App Store tampoco ofrece CockroachDB, Redshift ni DuckDB.</p>"
       },
       {
         "title": "Depurar Python",
@@ -852,7 +848,7 @@
       },
       {
         "label": "Larga (unas 110 palabras)",
-        "text": "jplus2 es un editor de código nativo para macOS, escrito en Cocoa sobre el componente de edición Scintilla 5 y hecho por un solo desarrollador, Jason Leiton. La versión Lite, gratis y de unos {size}, ofrece resaltado de sintaxis y plegado para 95 lenguajes, pestañas con restauración de la sesión, buscar y reemplazar con expresiones regulares, macros, marcadores, un explorador de archivos, Ir a cualquier cosa, una paleta de comandos y un minimapa, sin cuenta y sin telemetría. La versión completa, en el Mac App Store, añade IntelliSense, compilar y ejecutar, un depurador de Python, SQL sobre bases de datos y sobre archivos de Excel o CSV, integración con GitHub y un asistente de IA que funciona con tu propia clave de Claude, un servicio compatible con OpenAI o un modelo local. También existe jplus2 para iPhone, que se vende por separado."
+        "text": "jplus2 es un editor de código nativo para macOS, escrito en Cocoa sobre el componente de edición Scintilla 5 y hecho por un solo desarrollador, Jason Leiton. La versión Lite, gratis y de unos {size}, ofrece resaltado de sintaxis y plegado para 95 lenguajes, pestañas con restauración de la sesión, buscar y reemplazar con expresiones regulares, macros, marcadores, un explorador de archivos, Ir a cualquier cosa, una paleta de comandos y un minimapa, sin cuenta y sin telemetría. La versión completa, en el Mac App Store, añade IntelliSense, compilar y ejecutar, un depurador de Python, SQL sobre bases de datos y sobre archivos de Excel o CSV, integración con GitHub y un asistente de IA que funciona con tu propia clave de Claude, un servicio compatible con OpenAI o un modelo local. También existe jplus2 para iPhone, que se vende por separado. También hay jplus2 para iPhone y iPad, por separado."
       }
     ],
     "assets_title": "Descarga los materiales",

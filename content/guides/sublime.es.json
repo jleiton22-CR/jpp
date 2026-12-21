@@ -18,7 +18,7 @@
     },
     {
       "h2": "Lado a lado",
-      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Sublime Text</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Plataformas</th><td>Windows, Mac y Linux</td><td>macOS y iPhone, con una versión para iPad en camino</td></tr><tr><th scope=\"row\">Coste</th><td>Licencia de pago (compra única, 3 años de actualizaciones), evaluación gratis</td><td>La Lite es gratis; la versión completa está en el Mac App Store</td></tr><tr><th scope=\"row\">Ampliarlo</th><td>API de Python y paquetes</td><td>Sin sistema de complementos: las funciones vienen integradas</td></tr><tr><th scope=\"row\">Integrado</th><td>Funciones de editor; se amplía con paquetes</td><td>Versión completa: ejecutar, depurar, SQL, GitHub y un asistente de IA</td></tr><tr><th scope=\"row\">Madurez</th><td>Veterano</td><td>Versión 1.0, un solo autor</td></tr><tr><th scope=\"row\">Velocidad</th><td>Renderizado con GPU, según el fabricante</td><td>Sin medir: no publicamos cifras de velocidad</td></tr></tbody></table></div>"
+      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Sublime Text</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Plataformas</th><td>Windows, Mac y Linux</td><td>Mac, iPhone y iPad</td></tr><tr><th scope=\"row\">Coste</th><td>Licencia de pago (compra única, 3 años de actualizaciones), evaluación gratis</td><td>La Lite es gratis; la versión completa está en el Mac App Store</td></tr><tr><th scope=\"row\">Ampliarlo</th><td>API de Python y paquetes</td><td>Sin sistema de complementos: las funciones vienen integradas</td></tr><tr><th scope=\"row\">Integrado</th><td>Funciones de editor; se amplía con paquetes</td><td>Versión completa: ejecutar, depurar, SQL, GitHub y un asistente de IA</td></tr><tr><th scope=\"row\">Madurez</th><td>Veterano</td><td>Versión 1.0, un solo autor</td></tr><tr><th scope=\"row\">Velocidad</th><td>Renderizado con GPU, según el fabricante</td><td>Sin medir: no publicamos cifras de velocidad</td></tr></tbody></table></div>"
     },
     {
       "h2": "Elige Sublime Text si",
@@ -30,7 +30,7 @@
     },
     {
       "h2": "Donde jplus2 es más débil",
-      "html": "<ul><li>El IntelliSense integrado cubre C, C++, Objective-C, Swift y Python; en otros lenguajes usa un servidor de lenguaje solo si hay uno instalado en tu Mac y, si no, palabras clave y palabras del archivo.</li><li>No hay un ecosistema de complementos.</li><li>Es la versión 1.0, así que está menos probado con archivos enormes y flujos de trabajo poco comunes.</li></ul>"
+      "html": "<ul><li>El IntelliSense cubre C, C++, Objective-C y Python; en Swift ofrece palabras clave y palabras del archivo. La versión de la App Store no usa servidores de Homebrew.</li><li>No hay un ecosistema de complementos.</li><li>Es de un solo autor, así que está menos probado con archivos enormes y flujos de trabajo poco comunes.</li></ul>"
     }
   ],
   "faq": [

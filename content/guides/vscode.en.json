@@ -22,19 +22,19 @@
     },
     {
       "h2": "Side by side",
-      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">VS Code</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Built with</th><td>Electron</td><td>Native Cocoa (Objective-C++) and Scintilla 5</td></tr><tr><th scope=\"row\">Platforms</th><td>Windows, macOS and Linux</td><td>macOS and iPhone, with an iPad version coming</td></tr><tr><th scope=\"row\">Extensions</th><td>Extension marketplace</td><td>None: features are built in</td></tr><tr><th scope=\"row\">Telemetry</th><td>On by default, can be turned off</td><td>None, and no account</td></tr><tr><th scope=\"row\">Cost</th><td>Not covered here</td><td>Lite is free; the full version is on the Mac App Store</td></tr></tbody></table></div><p class=\"fine\">VS Code details come from its FAQ, checked in November 2026 and again on 6 December 2026.</p>"
+      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">VS Code</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Built with</th><td>Electron</td><td>Native Cocoa (Objective-C++) and Scintilla 5</td></tr><tr><th scope=\"row\">Platforms</th><td>Windows, macOS and Linux</td><td>Mac, iPhone and iPad</td></tr><tr><th scope=\"row\">Extensions</th><td>Extension marketplace</td><td>None: features are built in</td></tr><tr><th scope=\"row\">Telemetry</th><td>On by default, can be turned off</td><td>None, and no account</td></tr><tr><th scope=\"row\">Cost</th><td>Not covered here</td><td>Lite is free; the full version is on the Mac App Store</td></tr></tbody></table></div><p class=\"fine\">VS Code details come from its FAQ, checked in November 2026 and again on 6 December 2026.</p>"
     },
     {
       "h2": "When VS Code is the better choice",
-      "html": "<ul><li>You rely on specific extensions or on workflows built around them.</li><li>You need language support beyond what jplus2 offers: jplus2 gives IntelliSense for C, C++, Objective-C, Swift and Python out of the box, and uses a language server for other languages only if one is installed on your Mac.</li><li>You also work on Windows or Linux and want the same editor everywhere.</li></ul>"
+      "html": "<ul><li>You rely on specific extensions or on workflows built around them.</li><li>You need language support beyond what jplus2 offers: jplus2 gives IntelliSense for C, C++, Objective-C and Python; Swift offers keywords and words from the file, and the App Store version does not use Homebrew servers.</li><li>You also work on Windows or Linux and want the same editor everywhere.</li></ul>"
     },
     {
       "h2": "When jplus2 fits",
-      "html": "<ul><li>Quick edits, scripts and small projects where you want an editor that works at first launch.</li><li>Data work: SQL on CSV and Excel files, Databricks, Snowflake and ClickHouse, with a schema browser, an ER diagram and row editing (full version; some of these arrive with version 1.0.4).</li><li>Privacy-minded work: no account, no analytics, and an AI assistant that can use a local model.</li><li>A Mac you would rather keep free of a heavy toolchain.</li></ul>"
+      "html": "<ul><li>Quick edits, scripts and small projects where you want an editor that works at first launch.</li><li>Data work: SQL on CSV and Excel files, Databricks, Snowflake and ClickHouse, with a schema browser, an ER diagram and row editing (full version).</li><li>Privacy-minded work: no account, no analytics, and an AI assistant that can use a local model.</li><li>A Mac you would rather keep free of a heavy toolchain.</li></ul>"
     },
     {
       "h2": "Limits to know",
-      "html": "<ul><li>jplus2 is version 1.0 from a single author, with less mileage than long-established editors.</li><li>There is no plugin system.</li><li>The Mac App Store version runs in Apple's sandbox, so Compile and Run use the tools that come with macOS and Xcode.</li></ul>"
+      "html": "<ul><li>jplus2 is made by a single author, with less mileage than long-established editors.</li><li>There is no plugin system.</li><li>The Mac App Store version runs in Apple's sandbox, so Compile and Run use the tools that come with macOS and Xcode.</li></ul>"
     }
   ],
   "faq": [

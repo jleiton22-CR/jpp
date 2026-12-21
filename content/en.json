@@ -23,7 +23,7 @@
     "guides": "Guides"
   },
   "hero": {
-    "eyebrow": "Version {version} for macOS",
+    "eyebrow": "jplus2 1.0.4 for Mac · Lite {version}",
     "title": "A native AI code editor for Mac. <span class=\"grad\">Fast, complete, private.</span>",
     "text": "A native Cocoa editor built for macOS. Free Lite covers everyday editing in 95 languages; the full version adds SQL with a schema browser and ER diagram for Databricks, Snowflake, SQLite, Excel and more, GitHub and an AI agent that proposes changes and acts only on your approval, with the local or cloud model you choose.",
     "primary": "jplus2 Lite: free, {size}",
@@ -206,14 +206,10 @@
           "Databricks on Azure, AWS and GCP",
           "Snowflake",
           "ClickHouse, over its HTTP interface",
-          "Azure SQL, SQL Server and Synapse",
-          "PostgreSQL (including Azure Database for PostgreSQL), CockroachDB and Amazon Redshift",
-          "MySQL and MariaDB (including Azure Database for MySQL)",
-          "SQLite and DuckDB files",
+          "SQLite files",
           "Excel workbooks and CSV files: every sheet becomes a table",
           "Chart any column of numbers as bars or a line, and copy the picture",
-          "Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name",
-          "Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB and DuckDB connections are not offered there (they need command-line tools). Databricks, Snowflake, ClickHouse, SQLite, Excel and CSV work"
+          "Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name"
         ],
         "image": "excel",
         "alt": "A SQL query over an Excel workbook, with the results in a grid under the code.",
@@ -225,7 +221,7 @@
         "title": "See how your database fits together.",
         "text": "jplus2 draws the entity-relationship diagram of a database: every table as a box with its columns and types, primary keys marked PK, foreign keys marked FK, and a line from each foreign key to the key it points to. Drag a table to move it, copy the picture or save it as a PNG. The schema browser lists the same tables, views and columns in a window, and the SQL box autocompletes your table and column names from it.",
         "bullets": [
-          "Relationships are read from SQLite, PostgreSQL, CockroachDB, Redshift, MySQL and SQL Server; for other sources only the tables are drawn",
+          "Relationships are read from SQLite; for other sources only the tables are drawn",
           "Schema browser (⇧⌘B) with tables, views, columns, types and keys, and a filter",
           "SQL autocomplete that knows your tables, and the columns of a table or alias",
           "Also on iPhone and iPad, for SQLite, Excel and CSV files and for the read-only copies of ClickHouse, Databricks and Snowflake",
@@ -243,7 +239,7 @@
         "bullets": [
           "Changed, new and deleted rows are colour-marked before you apply",
           "Applied as plain UPDATE, INSERT and DELETE, found by primary key, in one transaction: all of them or none",
-          "On the Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite and DuckDB (the first 1,000 rows). Views, Excel, CSV, ClickHouse, Snowflake, Databricks and Redshift are read only",
+          "On the Mac: SQLite tables (the first 1,000 rows). Views, Excel, CSV, ClickHouse, Snowflake, Databricks are read only",
           "On iPhone and iPad: SQLite tables with a primary key. ClickHouse, Databricks and Snowflake open as read-only copies (up to 20,000 rows per table); nothing on the server is changed",
           "New in version 1.0.4 of the App Store apps"
         ],
@@ -391,7 +387,7 @@
       },
       {
         "title": "Running SQL",
-        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong>, an ER diagram and ClickHouse; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>"
+        "body": "<p>Open <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>), add a connection, then press <code>⌘↩</code> in a SQL tab. Results appear under your code. The Mac App Store version connects to Databricks, Snowflake, ClickHouse and SQLite, and queries Excel and CSV files; it does not offer PostgreSQL, MySQL or SQL Server connections. Version 1.0.4 adds <strong>Database ▸ Browse Schema…</strong> (<code>⇧⌘B</code>), SQL autocomplete from your tables, <strong>Edit Data…</strong> and an ER diagram; the App Store version also leaves out CockroachDB, Redshift and DuckDB.</p>"
       },
       {
         "title": "Debugging Python",
@@ -852,7 +848,7 @@
       },
       {
         "label": "Long (about 110 words)",
-        "text": "jplus2 is a native code editor for macOS, written in Cocoa on top of the Scintilla 5 editing component and made by one developer, Jason Leiton. The free Lite version, a download of about {size}, gives syntax colouring and folding for 95 languages, tabs with session restore, find and replace with regular expressions, macros, bookmarks, a file explorer, Go to Anything, a command palette and a minimap, with no account and no telemetry. The full version, on the Mac App Store, adds IntelliSense, compile and run, a Python debugger, SQL on databases and on Excel or CSV files, GitHub integration and an AI assistant that works with your own Claude API key, an OpenAI-compatible service or a local model. There is also jplus2 for iPhone, sold separately."
+        "text": "jplus2 is a native code editor for macOS, written in Cocoa on top of the Scintilla 5 editing component and made by one developer, Jason Leiton. The free Lite version, a download of about {size}, gives syntax colouring and folding for 95 languages, tabs with session restore, find and replace with regular expressions, macros, bookmarks, a file explorer, Go to Anything, a command palette and a minimap, with no account and no telemetry. The full version, on the Mac App Store, adds IntelliSense, compile and run, a Python debugger, SQL on databases and on Excel or CSV files, GitHub integration and an AI assistant that works with your own Claude API key, an OpenAI-compatible service or a local model. There is also jplus2 for iPhone, sold separately. jplus2 for iPhone and iPad are sold separately."
       }
     ],
     "assets_title": "Download the assets",
