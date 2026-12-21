@@ -58,7 +58,7 @@
 <section class="hero">
   <div class="wrap">
     <picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img class="hero-icon reveal" src="img/icon-light.png" alt="jplus2" width="128" height="128"></picture>
-    <p class="eyebrow reveal">Version 1.0.2 for macOS</p>
+    <p class="eyebrow reveal">jplus2 1.0.4 for Mac · Lite 1.0.2</p>
     <h1 class="reveal">A native AI code editor for Mac. <span class="grad">Fast, complete, private.</span></h1>
     <p class="tagline reveal">Everything around your code. Nothing in the way.</p>
     <p class="note reveal"><a href="#editions">Coming soon to Windows.</a></p>
@@ -160,7 +160,7 @@
       <p class="eyebrow">Databases <span class="chip chip-full">Full version only</span></p>
       <h3>SQL next to your code: Databricks, Snowflake, ClickHouse and your files.</h3>
       <p>Save a connection once, then press ⌘↩ in a SQL tab. The results arrive in a grid you can copy, chart or export as CSV, an Excel workbook (.xlsx) or JSON. Databricks, Snowflake and ClickHouse connect through their own APIs, so there is no client tool to install.</p>
-      <ul><li>Databricks on Azure, AWS and GCP</li><li>Snowflake</li><li>ClickHouse, over its HTTP interface</li><li>Azure SQL, SQL Server and Synapse</li><li>PostgreSQL (including Azure Database for PostgreSQL), CockroachDB and Amazon Redshift</li><li>MySQL and MariaDB (including Azure Database for MySQL)</li><li>SQLite and DuckDB files</li><li>Excel workbooks and CSV files: every sheet becomes a table</li><li>Chart any column of numbers as bars or a line, and copy the picture</li><li>Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name</li><li>Mac App Store version: the Azure SQL, SQL Server, Synapse, PostgreSQL, CockroachDB, Redshift, MySQL, MariaDB and DuckDB connections are not offered there (they need command-line tools). Databricks, Snowflake, ClickHouse, SQLite, Excel and CSV work</li></ul>
+      <ul><li>Databricks on Azure, AWS and GCP</li><li>Snowflake</li><li>ClickHouse, over its HTTP interface</li><li>SQLite files</li><li>Excel workbooks and CSV files: every sheet becomes a table</li><li>Chart any column of numbers as bars or a line, and copy the picture</li><li>Export saves the results as CSV, an Excel workbook or JSON, starting in Downloads with a dated name</li></ul>
     </div>
     <div class="feature-shot"><picture><source srcset="img/excel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/excel-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/excel-light.webp" type="image/webp"><img class="shot " src="img/excel-light.jpg" alt="A SQL query over an Excel workbook, with the results in a grid under the code." width="1500" height="1001" loading="lazy" decoding="async"></picture></div>
   </article>
@@ -169,7 +169,7 @@
       <p class="eyebrow">Schema and ER diagram <span class="chip chip-full">Full version only</span></p>
       <h3>See how your database fits together.</h3>
       <p>jplus2 draws the entity-relationship diagram of a database: every table as a box with its columns and types, primary keys marked PK, foreign keys marked FK, and a line from each foreign key to the key it points to. Drag a table to move it, copy the picture or save it as a PNG. The schema browser lists the same tables, views and columns in a window, and the SQL box autocompletes your table and column names from it.</p>
-      <ul><li>Relationships are read from SQLite, PostgreSQL, CockroachDB, Redshift, MySQL and SQL Server; for other sources only the tables are drawn</li><li>Schema browser (⇧⌘B) with tables, views, columns, types and keys, and a filter</li><li>SQL autocomplete that knows your tables, and the columns of a table or alias</li><li>Also on iPhone and iPad, for SQLite, Excel and CSV files and for the read-only copies of ClickHouse, Databricks and Snowflake</li><li>New in version 1.0.4 of the App Store apps</li></ul>
+      <ul><li>Relationships are read from SQLite; for other sources only the tables are drawn</li><li>Schema browser (⇧⌘B) with tables, views, columns, types and keys, and a filter</li><li>SQL autocomplete that knows your tables, and the columns of a table or alias</li><li>Also on iPhone and iPad, for SQLite, Excel and CSV files and for the read-only copies of ClickHouse, Databricks and Snowflake</li><li>New in version 1.0.4 of the App Store apps</li></ul>
     </div>
     <div class="feature-shot"><picture><source srcset="img/er-diagram-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/er-diagram-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/er-diagram-light.webp" type="image/webp"><img class="shot " src="img/er-diagram-light.jpg" alt="The ER diagram of a database: tables with PK and FK columns joined by relationship lines." width="1500" height="413" loading="lazy" decoding="async"></picture></div>
   </article>
@@ -178,7 +178,7 @@
       <p class="eyebrow">Edit data <span class="chip chip-full">Full version only</span></p>
       <h3>Edit rows in the grid, review, then apply.</h3>
       <p>In a table with a primary key you can change a cell, add a row or delete one right in the grid. Changes are highlighted (yellow edited, green new, red deleted) and nothing is written until you press Apply, which shows the exact SQL first.</p>
-      <ul><li>Changed, new and deleted rows are colour-marked before you apply</li><li>Applied as plain UPDATE, INSERT and DELETE, found by primary key, in one transaction: all of them or none</li><li>On the Mac: PostgreSQL, CockroachDB, MySQL, SQL Server, SQLite and DuckDB (the first 1,000 rows). Views, Excel, CSV, ClickHouse, Snowflake, Databricks and Redshift are read only</li><li>On iPhone and iPad: SQLite tables with a primary key. ClickHouse, Databricks and Snowflake open as read-only copies (up to 20,000 rows per table); nothing on the server is changed</li><li>New in version 1.0.4 of the App Store apps</li></ul>
+      <ul><li>Changed, new and deleted rows are colour-marked before you apply</li><li>Applied as plain UPDATE, INSERT and DELETE, found by primary key, in one transaction: all of them or none</li><li>On the Mac: SQLite tables (the first 1,000 rows). Views, Excel, CSV, ClickHouse, Snowflake, Databricks are read only</li><li>On iPhone and iPad: SQLite tables with a primary key. ClickHouse, Databricks and Snowflake open as read-only copies (up to 20,000 rows per table); nothing on the server is changed</li><li>New in version 1.0.4 of the App Store apps</li></ul>
     </div>
     <div class="feature-shot"><picture><source srcset="img/edit-rows-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)"><source srcset="img/edit-rows-dark.jpg" media="(prefers-color-scheme: dark)"><source srcset="img/edit-rows-light.webp" type="image/webp"><img class="shot " src="img/edit-rows-light.jpg" alt="A data grid with an edited cell in yellow, a new row in green, a deleted row in red and an Apply 4 Changes button." width="1500" height="384" loading="lazy" decoding="async"></picture></div>
   </article>
