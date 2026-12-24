@@ -19,11 +19,11 @@
     "notepad"
   ],
   "published": "2026-11-16",
-  "updated": "2026-12-06",
+  "updated": "2026-12-24",
   "sections": [
     {
       "h2": "Qué se añadió",
-      "html": "<ul><li><strong>Modo Agente.</strong> El asistente puede listar y leer archivos de la carpeta que abriste, proponer cambios en archivos y proponer comandos de terminal, paso a paso. Tú apruebas cada uno.</li><li><strong>Cambios como diff.</strong> Cada cambio se abre con Apply y Cancel antes de escribir nada.</li><li><strong>Comandos en el panel Terminal.</strong> Cada comando espera Run o Reject, y su salida y su código de salida vuelven al asistente.</li><li><strong>Instrucciones del proyecto.</strong> Lee <code>AGENTS.md</code>, <code>CLAUDE.md</code> o <code>.cursorrules</code> de tu carpeta.</li><li><strong>Memorias y @archivos.</strong> Memorias de una línea por proyecto y archivos adjuntos escribiendo <code>@nombre</code> (hasta 8 archivos de texto).</li><li><strong>Tus prompts y revisiones.</strong> Comandos propios desde <code>ai-commands.json</code> y revisión de cambios sin confirmar o de pull requests.</li><li><strong>Gateways.</strong> Un gateway de empresa con clave renovable y una importación desde el <code>settings.json</code> de Claude Code.</li></ul><p><strong>Solo en la versión completa.</strong> Nada de esto está en jplus2 Lite, la descarga gratuita.</p>"
+      "html": "<ul><li><strong>Modo Agente.</strong> El asistente puede listar y leer archivos de la carpeta que abriste, proponer cambios en archivos y proponer comandos de terminal, paso a paso. Tú apruebas cada uno.</li><li><strong>Cambios como diff.</strong> Cada cambio se abre con Apply y Cancel antes de escribir nada.</li><li><strong>Comandos en el panel Terminal.</strong> Cada comando espera Run o Reject, y su salida y su código de salida vuelven al asistente.</li><li><strong>Instrucciones del proyecto.</strong> Lee <code>AGENTS.md</code>, <code>CLAUDE.md</code> o <code>.cursorrules</code> de tu carpeta.</li><li><strong>Memorias y @archivos.</strong> Memorias de una línea por proyecto y archivos adjuntos escribiendo <code>@nombre</code> (hasta 8 archivos de texto).</li><li><strong>Tus prompts y revisiones.</strong> Comandos propios desde <code>ai-commands.json</code> y revisión de cambios sin confirmar o de pull requests.</li><li><strong>Gateways.</strong> Un gateway de empresa con tu dirección, clave y cabeceras, y una importación desde el <code>settings.json</code> de Claude Code.</li></ul><p><strong>Solo en la versión completa.</strong> Nada de esto está en jplus2 Lite, la descarga gratuita.</p>"
     },
     {
       "h2": "jplus2 y Cursor",

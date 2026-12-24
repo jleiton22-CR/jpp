@@ -19,11 +19,11 @@
     "notepad"
   ],
   "published": "2026-11-16",
-  "updated": "2026-12-06",
+  "updated": "2026-12-24",
   "sections": [
     {
       "h2": "What was added",
-      "html": "<ul><li><strong>Agent mode.</strong> The assistant can list and read files in the folder you opened, propose file changes and propose terminal commands, step by step. You approve every one.</li><li><strong>Changes as a diff.</strong> Each change opens with Apply and Cancel before anything is written.</li><li><strong>Commands in the Terminal panel.</strong> Each command waits for Run or Reject, and its output and exit status go back to the assistant.</li><li><strong>Project instructions.</strong> It reads <code>AGENTS.md</code>, <code>CLAUDE.md</code> or <code>.cursorrules</code> from your folder.</li><li><strong>Memories and @files.</strong> One-line memories per project, and files attached by writing <code>@name</code> (up to 8 text files).</li><li><strong>Your own prompts and reviews.</strong> Custom commands from <code>ai-commands.json</code>, and reviews of uncommitted changes or pull requests.</li><li><strong>Gateways.</strong> A company gateway with a renewable key, and an import from Claude Code's <code>settings.json</code>.</li></ul><p><strong>Full version only.</strong> None of this is in jplus2 Lite, the free download.</p>"
+      "html": "<ul><li><strong>Agent mode.</strong> The assistant can list and read files in the folder you opened, propose file changes and propose terminal commands, step by step. You approve every one.</li><li><strong>Changes as a diff.</strong> Each change opens with Apply and Cancel before anything is written.</li><li><strong>Commands in the Terminal panel.</strong> Each command waits for Run or Reject, and its output and exit status go back to the assistant.</li><li><strong>Project instructions.</strong> It reads <code>AGENTS.md</code>, <code>CLAUDE.md</code> or <code>.cursorrules</code> from your folder.</li><li><strong>Memories and @files.</strong> One-line memories per project, and files attached by writing <code>@name</code> (up to 8 text files).</li><li><strong>Your own prompts and reviews.</strong> Custom commands from <code>ai-commands.json</code>, and reviews of uncommitted changes or pull requests.</li><li><strong>Gateways.</strong> A company gateway with your own address, key and headers, and an import from Claude Code's <code>settings.json</code>.</li></ul><p><strong>Full version only.</strong> None of this is in jplus2 Lite, the free download.</p>"
     },
     {
       "h2": "jplus2 and Cursor",

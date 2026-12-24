@@ -35,6 +35,17 @@
  },
  {
   "version": "1.0.4",
+  "date": "2026-12-11",
+  "platform": "iPad",
+  "en": [
+   "First release on the App Store, listed as “jplus2 Code Editor”."
+  ],
+  "es": [
+   "Primera versión en el App Store, donde aparece como «jplus2 Code Editor»."
+  ]
+ },
+ {
+  "version": "1.0.4",
   "date": "2026-12-09",
   "platform": "Mac",
   "en": [

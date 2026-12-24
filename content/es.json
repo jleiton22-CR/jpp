@@ -314,7 +314,7 @@
   "privacy_page": {
     "title": "Política de privacidad",
     "description": "jplus2 no recopila datos: sin cuentas, sin analíticas, sin rastreo. Qué hacen la app, este sitio web y la descarga Lite con tu información.",
-    "updated": "Última actualización: 6 de diciembre de 2026",
+    "updated": "Última actualización: 24 de diciembre de 2026",
     "intro": "jplus2 es un editor de código para Mac, iPhone y iPad creado por Jason Leiton. No recopila ningún dato sobre ti.",
     "sections": [
       {
@@ -352,7 +352,7 @@
     ],
     "site_plain": "Este sitio web no usa cookies, analíticas ni scripts de terceros.",
     "site_counted": "Este sitio web no usa cookies. Cuenta las visitas con GoatCounter, un servicio respetuoso con la privacidad que no usa cookies, no te sigue con identificadores únicos y guarda solo totales agregados, como qué páginas se visitan, qué sitio envió al visitante y el tipo de navegador o dispositivo, no tu dirección IP. No se ejecuta si tu navegador envía la señal No rastrear.",
-    "email_note": "Si escribes tu correo para descargar jplus2 Lite o para apuntarte a la lista de espera de la versión completa, se envía a Buttondown, el servicio que usamos para mandar las novedades de jplus2, y se guarda allí hasta que te des de baja o pidas borrarlo. Lo usamos solo para novedades de jplus2, como la salida de la versión completa, y cada mensaje trae un enlace para darte de baja. Para que borremos tu correo, escribe a <a href=\"mailto:{email}?subject=jplus2\">{email}</a>.",
+    "email_note": "Si escribes tu correo para descargar jplus2 Lite, se envía a Buttondown, el servicio que usamos para mandar las novedades de jplus2, y se guarda allí hasta que te des de baja o pidas borrarlo. Lo usamos solo para novedades de jplus2, como versiones nuevas, y cada mensaje trae un enlace para darte de baja. Para que borremos tu correo, escribe a <a href=\"mailto:{email}?subject=jplus2\">{email}</a>.",
     "meta_title": "Política de privacidad de jplus2 — Sin recopilar datos"
   },
   "support_page": {
@@ -426,7 +426,7 @@
   "editions": {
     "eyebrow": "Versiones",
     "title": "jplus2 en Mac, iPhone y iPad, y pronto en Windows",
-    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y la de iPhone en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
+    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y las de iPhone y iPad en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Gratis",
@@ -569,7 +569,7 @@
         "yes"
       ],
       [
-        "IA a través de un gateway de empresa, con clave renovable",
+        "IA a través de un gateway de empresa, con tu dirección, clave y cabeceras",
         "no",
         "yes"
       ],
@@ -740,12 +740,12 @@
     "meta_title": "Descargar jplus2 Lite",
     "meta_desc": "Escribe tu correo para descargar jplus2 Lite, gratis para macOS.",
     "title": "Descargar jplus2 Lite",
-    "lead": "Gratis para macOS 12 o posterior, {size}. Añade tu correo para enterarte cuando salga la versión completa, o descarga sin él.",
+    "lead": "Gratis para macOS 12 o posterior, {size}. Añade tu correo para recibir novedades ocasionales de jplus2, o descarga sin él.",
     "label": "Tu correo (opcional)",
     "placeholder": "tu@ejemplo.com",
     "button": "Descargar jplus2 Lite {version}",
     "after": "Tu descarga está empezando. Si se abrió una pestaña nueva pidiéndote confirmar tu correo, es normal: puedes cerrarla cuando quieras.",
-    "notice": "Usamos tu correo solo para enviarte novedades ocasionales de jplus2, como cuando salga la versión completa. Cada mensaje trae un enlace para darte de baja con un clic. Detalles en la <a href=\"privacy.html\">política de privacidad</a>.",
+    "notice": "Usamos tu correo solo para enviarte novedades ocasionales de jplus2, como versiones nuevas. Cada mensaje trae un enlace para darte de baja con un clic. Detalles en la <a href=\"privacy.html\">política de privacidad</a>.",
     "noscript": "Continuar a la descarga",
     "hint": "Escribe tu correo para activar este botón, o descarga sin él más abajo.",
     "invalid": "Ese correo no parece válido. Debe verse como nombre@ejemplo.com.",
@@ -781,7 +781,7 @@
     "meta_title": "Kit de prensa de jplus2: logo, capturas y datos",
     "meta_description": "Kit de prensa de jplus2, un editor de código nativo para Mac: descripción, datos verificados, descarga de icono y capturas, normas de marca y contacto.",
     "h1": "Kit de prensa de jplus2",
-    "updated": "2026-12-01",
+    "updated": "2026-12-24",
     "lead": "Todo lo que necesitas para escribir sobre jplus2, un editor de código nativo para Mac: datos verificados, descripciones que puedes copiar, el icono y las capturas en una descarga, y cómo contactar con el desarrollador.",
     "facts_title": "Datos rápidos",
     "facts": [
@@ -848,7 +848,7 @@
       },
       {
         "label": "Larga (unas 110 palabras)",
-        "text": "jplus2 es un editor de código nativo para macOS, escrito en Cocoa sobre el componente de edición Scintilla 5 y hecho por un solo desarrollador, Jason Leiton. La versión Lite, gratis y de unos {size}, ofrece resaltado de sintaxis y plegado para 95 lenguajes, pestañas con restauración de la sesión, buscar y reemplazar con expresiones regulares, macros, marcadores, un explorador de archivos, Ir a cualquier cosa, una paleta de comandos y un minimapa, sin cuenta y sin telemetría. La versión completa, en el Mac App Store, añade IntelliSense, compilar y ejecutar, un depurador de Python, SQL sobre bases de datos y sobre archivos de Excel o CSV, integración con GitHub y un asistente de IA que funciona con tu propia clave de Claude, un servicio compatible con OpenAI o un modelo local. También existe jplus2 para iPhone, que se vende por separado. También hay jplus2 para iPhone y iPad, por separado."
+        "text": "jplus2 es un editor de código nativo para macOS, escrito en Cocoa sobre el componente de edición Scintilla 5 y hecho por un solo desarrollador, Jason Leiton. La versión Lite, gratis y de unos {size}, ofrece resaltado de sintaxis y plegado para 95 lenguajes, pestañas con restauración de la sesión, buscar y reemplazar con expresiones regulares, macros, marcadores, un explorador de archivos, Ir a cualquier cosa, una paleta de comandos y un minimapa, sin cuenta y sin telemetría. La versión completa, en el Mac App Store, añade IntelliSense, compilar y ejecutar, un depurador de Python, SQL sobre bases de datos y sobre archivos de Excel o CSV, integración con GitHub y un asistente de IA que funciona con tu propia clave de Claude, un servicio compatible con OpenAI o un modelo local. jplus2 para iPhone y jplus2 para iPad se venden por separado."
       }
     ],
     "assets_title": "Descarga los materiales",
@@ -1088,18 +1088,6 @@
       ],
       [
         "Editar filas de una tabla en una cuadrícula, con el SQL a la vista",
-        [
-          "y",
-          "n",
-          "n",
-          "n",
-          "n",
-          "n",
-          "n"
-        ]
-      ],
-      [
-        "IA a través de un gateway de empresa con clave renovable",
         [
           "y",
           "n",
