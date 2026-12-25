@@ -63,7 +63,9 @@ def fill(text, site):
             .replace("{price}", "$" + site.get("full_price", ""))
             .replace("{app_store_url}", site.get("app_store_url", ""))
             .replace("{iphone_price}", "$" + site.get("iphone_price", ""))
-            .replace("{ipad_price}", "$" + site.get("ipad_price", "")))
+            .replace("{ipad_price}", "$" + site.get("ipad_price", ""))
+            .replace("{windows_store_url}", site.get("windows_store_url", ""))
+            .replace("{windows_price}", "$" + site.get("windows_price", "")))
 
 
 def file_url(site, root):
@@ -197,7 +199,7 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
                 {"@type": "SoftwareApplication", "@id": ids["app"], "name": site["app_name"],
                  "alternateName": site["app_name"] + " Lite", "url": url, "inLanguage": lang,
                  "description": description, "applicationCategory": "DeveloperApplication",
-                 "operatingSystem": "macOS 12.0 or later", "softwareVersion": site["version"],
+                 "operatingSystem": "macOS 12.0 or later, Windows 10 or later", "softwareVersion": site["version"],
                  "fileSize": site["download_size"], "image": f"{base}/img/og.png",
                  "screenshot": [f"{base}/img/{n}-light.jpg" for n in ("overview", "debug", "assistant", "excel")],
                  "author": {"@id": ids["person"]}, "publisher": {"@id": ids["person"]},
@@ -206,7 +208,9 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
                            + ([{"@type": "Offer", "name": site["app_name"] + (" (full version, Mac App Store)" if site.get("app_store_url") else " (full version, coming to the Mac App Store)"),
                                 "price": site["full_price"], "priceCurrency": "USD",
                                 "availability": "https://schema.org/InStock" if site.get("app_store_url") else "https://schema.org/PreOrder",
-                                "url": site.get("app_store_url") or f"{base}/{lang_dir(lang)}#editions"}] if site.get("full_price") else []),
+                                "url": site.get("app_store_url") or f"{base}/{lang_dir(lang)}#editions"}] if site.get("full_price") else [])
+                           + ([{"@type": "Offer", "name": site["app_name"] + " for Windows", "price": site["windows_price"], "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock", "url": site["windows_store_url"]}] if site.get("windows_store_url") else []),
                  "featureList": [re.sub("<[^>]+>", "", r[0]) for r in t["editions"]["rows"]]}]
             if t.get("home_faq"):
                 graph.append({"@type": "FAQPage", "mainEntity": [
@@ -740,9 +744,13 @@ def device_card(d, li, url="", price="", device="iphone"):
             f'<ul>{li(d["items"])}</ul><div class="actions">{btn}</div></article>')
 
 
-def windows_card(w):
+def windows_card(w, site):
+    url = site.get("windows_store_url", "")
+    btn = (f'<a class="btn btn-ghost" href="{escape(url)}" rel="noopener" data-goatcounter-click="msstore" '
+           f'data-goatcounter-title="Microsoft Store button">{fill(w["button"], site)}</a>'
+           if url else f'<span class="btn btn-soon">{w["soon"]}</span>')
     return (f'<article class="edition reveal"><p class="tag">{w["tag"]}</p><h3>{w["name"]}</h3><p>{w["text"]}</p>'
-            f'<div class="actions"><span class="btn btn-soon">{w["soon"]}</span></div></article>')
+            f'<div class="actions">{btn}</div></article>')
 
 
 def editions_html(site, t, root, lang):
@@ -781,7 +789,7 @@ def editions_html(site, t, root, lang):
       </article>
       {device_card(e["iphone"], li, site.get("iphone_store_url", ""), site.get("iphone_price", ""))}
       {device_card(e["ipad"], li, site.get("ipad_store_url", ""), site.get("ipad_price", ""), "ipad")}
-      {windows_card(e["windows"])}
+      {windows_card(e["windows"], site)}
     </div>
     {eu_note(site, t)}
     <p class="note reveal">{fill(e["price_note"], site)}</p>

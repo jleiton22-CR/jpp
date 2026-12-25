@@ -26,7 +26,7 @@
     },
     {
       "h2": "Where jplus2 is not a replacement",
-      "html": "<ul><li>If you depend on specific Notepad++ plugins, jplus2 has no plugin system and will not replace them.</li><li>Today jplus2 runs on Mac, iPhone and iPad; Windows is coming soon.</li><li>It is made by a single author, so it has less mileage on huge files and unusual workflows than long-established editors.</li></ul>"
+      "html": "<ul><li>If you depend on specific Notepad++ plugins, jplus2 has no plugin system and will not replace them.</li><li>jplus2 is also available for Windows on <a href=\"{windows_store_url}\" rel=\"noopener\">Microsoft Store</a> ({windows_price}). The free Lite version is for Mac only.</li><li>It is made by a single author, so it has less mileage on huge files and unusual workflows than long-established editors.</li></ul>"
     },
     {
       "h2": "Other native editors on Mac",
@@ -60,5 +60,5 @@
     "sublime"
   ],
   "published": "2026-11-15",
-  "updated": "2026-12-06"
+  "updated": "2026-12-25"
 }

@@ -8,9 +8,9 @@
   "meta_title": "Alternativa a Sublime Text para Mac: jplus2 comparado",
   "meta_description": "¿Buscas una alternativa a Sublime Text en Mac? Compara jplus2, un editor nativo con versión Lite gratis, con las fortalezas y límites de Sublime Text.",
   "h1": "Alternativa a Sublime Text para Mac: jplus2 comparado",
-  "lead": "Sublime Text es rápido, maduro y extensible, y funciona en Windows, Mac y Linux. jplus2 es solo para Mac y va por otro camino: un editor nativo con ejecutar, depurar, SQL, GitHub e IA integrados. Esta comparación usa las propias páginas de Sublime y dice en qué es más fuerte cada uno.",
+  "lead": "Sublime Text es rápido, maduro y extensible, y funciona en Windows, Mac y Linux. jplus2 nació en Mac (también está en iPhone, iPad y Windows) y va por otro camino: un editor nativo con ejecutar, depurar, SQL, GitHub e IA integrados. Esta comparación usa las propias páginas de Sublime y dice en qué es más fuerte cada uno.",
   "card_title": "Alternativa a Sublime Text para Mac",
-  "card_text": "Las fortalezas y límites de Sublime Text junto a jplus2, un editor solo para Mac con versión Lite gratis.",
+  "card_text": "Las fortalezas y límites de Sublime Text junto a jplus2, un editor nativo con versión Lite gratis.",
   "sections": [
     {
       "h2": "Lo que dice Sublime Text de sí mismo",
@@ -18,7 +18,7 @@
     },
     {
       "h2": "Lado a lado",
-      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Sublime Text</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Plataformas</th><td>Windows, Mac y Linux</td><td>Mac, iPhone y iPad</td></tr><tr><th scope=\"row\">Coste</th><td>Licencia de pago (compra única, 3 años de actualizaciones), evaluación gratis</td><td>La Lite es gratis; la versión completa está en el Mac App Store</td></tr><tr><th scope=\"row\">Ampliarlo</th><td>API de Python y paquetes</td><td>Sin sistema de complementos: las funciones vienen integradas</td></tr><tr><th scope=\"row\">Integrado</th><td>Funciones de editor; se amplía con paquetes</td><td>Versión completa: ejecutar, depurar, SQL, GitHub y un asistente de IA</td></tr><tr><th scope=\"row\">Madurez</th><td>Veterano</td><td>Reciente (salió en 2026), un solo autor</td></tr><tr><th scope=\"row\">Velocidad</th><td>Renderizado con GPU, según el fabricante</td><td>Sin medir: no publicamos cifras de velocidad</td></tr></tbody></table></div>"
+      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Sublime Text</th><th scope=\"col\">jplus2</th></tr></thead><tbody><tr><th scope=\"row\">Plataformas</th><td>Windows, Mac y Linux</td><td>Mac, iPhone, iPad y Windows</td></tr><tr><th scope=\"row\">Coste</th><td>Licencia de pago (compra única, 3 años de actualizaciones), evaluación gratis</td><td>La Lite es gratis; la versión completa está en el Mac App Store</td></tr><tr><th scope=\"row\">Ampliarlo</th><td>API de Python y paquetes</td><td>Sin sistema de complementos: las funciones vienen integradas</td></tr><tr><th scope=\"row\">Integrado</th><td>Funciones de editor; se amplía con paquetes</td><td>Versión completa: ejecutar, depurar, SQL, GitHub y un asistente de IA</td></tr><tr><th scope=\"row\">Madurez</th><td>Veterano</td><td>Reciente (salió en 2026), un solo autor</td></tr><tr><th scope=\"row\">Velocidad</th><td>Renderizado con GPU, según el fabricante</td><td>Sin medir: no publicamos cifras de velocidad</td></tr></tbody></table></div>"
     },
     {
       "h2": "Elige Sublime Text si",
@@ -52,5 +52,5 @@
     "notepad"
   ],
   "published": "2026-11-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

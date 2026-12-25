@@ -48,7 +48,7 @@
       ]
     ],
     "pill_note": "El asistente de IA es parte de la versión completa. jplus2 Lite no lo incluye.",
-    "windows": "Pronto también en Windows."
+    "windows": "Ya disponible también para Windows."
   },
   "stats": [
     {
@@ -96,7 +96,7 @@
       {
         "icon": "lock",
         "title": "Privado por diseño",
-        "text": "Sin cuenta, sin analíticas, sin publicidad, sin rastreo. Las contraseñas, los tokens y las claves se guardan en el Llavero de macOS."
+        "text": "Sin cuenta, sin analíticas, sin publicidad, sin rastreo. Las contraseñas, los tokens y las claves se guardan en el Llavero de macOS (en Windows, en el Administrador de credenciales)."
       },
       {
         "icon": "mac",
@@ -314,8 +314,8 @@
   "privacy_page": {
     "title": "Política de privacidad",
     "description": "jplus2 no recopila datos: sin cuentas, sin analíticas, sin rastreo. Qué hacen la app, este sitio web y la descarga Lite con tu información.",
-    "updated": "Última actualización: 24 de diciembre de 2026",
-    "intro": "jplus2 es un editor de código para Mac, iPhone y iPad creado por Jason Leiton. No recopila ningún dato sobre ti.",
+    "updated": "Última actualización: 25 de diciembre de 2026",
+    "intro": "jplus2 es un editor de código para Mac, iPhone, iPad y Windows creado por Jason Leiton. No recopila ningún dato sobre ti.",
     "sections": [
       {
         "title": "Lo que jplus2 no hace",
@@ -328,6 +328,10 @@
       {
         "title": "iCloud Drive y Handoff",
         "body": "<p>Desde la versión 1.0.2 (no en jplus2 Lite), puedes guardar archivos en la carpeta jplus2 de iCloud Drive. Apple los almacena y sincroniza con tu propia cuenta de Apple, según los términos y la política de privacidad de Apple. Handoff pasa entre tus propios equipos una referencia al archivo (su nombre y ubicación en esa carpeta, tamaño y suma de verificación), tu posición en él y si tiene cambios sin guardar, nunca su texto. El desarrollador de jplus2 no recibe tus archivos ni esta información.</p>"
+      },
+      {
+        "title": "jplus2 para Windows",
+        "body": "<p>jplus2 para Windows tampoco recopila datos. Las contraseñas y los tokens se guardan en el Administrador de credenciales de Windows. Las bases de datos, GitHub y los modelos de IA se usan solo cuando tú los configuras y pides algo. La compra la gestiona Microsoft Store, según los términos y la política de privacidad de Microsoft.</p>"
       },
       {
         "title": "jplus2 Lite",
@@ -364,6 +368,10 @@
       {
         "title": "Instalar jplus2",
         "body": "<p>Abre la imagen de disco descargada y arrastra <strong>jplus2 Lite</strong> a tu carpeta Aplicaciones. jplus2 necesita macOS 12 o posterior y funciona en Mac con Apple Silicon e Intel.</p><p>jplus2 Lite está firmada con un Developer ID y notarizada por Apple (desde la versión 1.0.2). La primera vez, macOS puede pedirte que confirmes que quieres abrir una app descargada de internet: elige <strong>Abrir</strong>.</p>"
+      },
+      {
+        "title": "jplus2 para Windows",
+        "body": "<p>jplus2 para Windows se compra e instala desde <a href=\"{windows_store_url}\" rel=\"noopener\">Microsoft Store</a> y necesita Windows 10 (versión 1809) o posterior. La interfaz está en inglés. Python, Git, los compiladores y los programas cliente de bases de datos no vienen incluidos: instálalos aparte para usar esas funciones. Algunas respuestas de esta página hablan solo de Mac, iPhone y iPad.</p>"
       },
       {
         "title": "¿jplus2 Lite o la versión completa?",
@@ -425,8 +433,8 @@
   },
   "editions": {
     "eyebrow": "Versiones",
-    "title": "jplus2 en Mac, iPhone y iPad, y pronto en Windows",
-    "text": "Cuatro versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y las de iPhone y iPad en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor».",
+    "title": "jplus2 en Mac, iPhone, iPad y Windows",
+    "text": "Cinco versiones del mismo editor. jplus2 Lite para Mac es gratis y se descarga desde esta página. El jplus2 completo para Mac está en el Mac App Store y jplus2 para iPhone está en la App Store, la de Mac en la versión 1.0.4 y las de iPhone y iPad en la 1.0.5, con iCloud Drive y Handoff, explorador de esquema, diagrama ER, edición de filas y más motores de bases de datos. jplus2 para iPad también está en el App Store, donde aparece como «jplus2 Code Editor». jplus2 para Windows está en Microsoft Store.",
     "lite": {
       "name": "jplus2 Lite",
       "tag": "Gratis",
@@ -622,11 +630,12 @@
       "button": "Consíguelo en el App Store · {ipad_price}",
       "button_soon": "App Store · próximamente"
     },
-    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. jplus2 para iPad cuesta {ipad_price}; en el App Store aparece como «jplus2 Code Editor».",
+    "price_note": "jplus2 para iPhone cuesta {iphone_price} en el App Store. jplus2 para iPad cuesta {ipad_price}; en el App Store aparece como «jplus2 Code Editor». jplus2 para Windows cuesta {windows_price} en Microsoft Store.",
     "windows": {
-      "tag": "Próximamente · Microsoft Store",
+      "tag": "Disponible ahora · Microsoft Store",
       "name": "jplus2 para Windows",
-      "text": "Viene una versión de jplus2 para Windows. Todavía no tiene fecha ni precio publicados.",
+      "text": "Un editor nativo para Windows 10 o posterior, con SQL sobre CSV, Excel y bases de datos, Git y GitHub, terminal, depurador de Python y un asistente de IA que actúa con tu aprobación. Una sola compra, sin suscripción. La interfaz está en inglés.",
+      "button": "Consíguelo en Microsoft Store · {windows_price}",
       "soon": "Próximamente"
     }
   },
@@ -781,7 +790,7 @@
     "meta_title": "Kit de prensa de jplus2: logo, capturas y datos",
     "meta_description": "Kit de prensa de jplus2, un editor de código nativo para Mac: descripción, datos verificados, descarga de icono y capturas, normas de marca y contacto.",
     "h1": "Kit de prensa de jplus2",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "lead": "Todo lo que necesitas para escribir sobre jplus2, un editor de código nativo para Mac: datos verificados, descripciones que puedes copiar, el icono y las capturas en una descarga, y cómo contactar con el desarrollador.",
     "facts_title": "Datos rápidos",
     "facts": [
@@ -799,11 +808,11 @@
       ],
       [
         "Plataformas",
-        "macOS 12 o posterior, Apple Silicon e Intel. jplus2 para iPhone se vende por separado en el App Store ({iphone_price}). jplus2 para iPad también se vende por separado ({ipad_price})."
+        "macOS 12 o posterior, Apple Silicon e Intel. jplus2 para iPhone se vende por separado en el App Store ({iphone_price}). jplus2 para iPad también se vende por separado ({ipad_price}). jplus2 para Windows (Windows 10 o posterior) se vende en Microsoft Store ({windows_price})."
       ],
       [
         "Ediciones",
-        "<strong>jplus2 Lite:</strong> descarga gratis, unos {size}, versión {version}.<br><strong>jplus2 (completa):</strong> disponible en el Mac App Store, {price}."
+        "<strong>jplus2 Lite:</strong> descarga gratis, unos {size}, versión {version}.<br><strong>jplus2 (completa):</strong> disponible en el Mac App Store, {price}.<br><strong>jplus2 para Windows:</strong> disponible en Microsoft Store, {windows_price}."
       ],
       [
         "Lenguajes",
@@ -1194,11 +1203,11 @@
     "items": [
       {
         "q": "¿Qué diferencia hay entre Lite y la versión completa?",
-        "a": "Lite es un editor gratuito de 5,6 MB para texto y código cotidianos en 95 lenguajes. La versión completa, una compra única de {price} en la Mac App Store, añade el terminal integrado, IntelliSense, compilar y ejecutar, el depurador de Python, SQL sobre CSV, Excel y bases de datos, GitHub y el agente de IA. No hay suscripción."
+        "a": "Lite es un editor gratuito de 5,6 MB para texto y código cotidianos en 95 lenguajes. La versión completa, una compra única de {price} en la Mac App Store, añade el terminal integrado, IntelliSense, compilar y ejecutar, el depurador de Python, SQL sobre CSV, Excel y bases de datos, GitHub y el agente de IA. No hay suscripción. También hay una versión para Windows en Microsoft Store, por {windows_price}."
       },
       {
         "q": "¿jplus2 envía mi código a algún sitio?",
-        "a": "No. jplus2 no recopila datos y no tiene cuentas ni anuncios. Tu código va a GitHub, a una base de datos o a un modelo de IA solo cuando tú lo pides (o, en el caso del modelo, mientras tengas activadas las sugerencias en línea), directamente desde tu Mac y con la cuenta que conectaste."
+        "a": "No. jplus2 no recopila datos y no tiene cuentas ni anuncios. Tu código va a GitHub, a una base de datos o a un modelo de IA solo cuando tú lo pides (o, en el caso del modelo, mientras tengas activadas las sugerencias en línea), directamente desde tu equipo y con la cuenta que conectaste."
       },
       {
         "q": "¿Qué modelos de IA puedo usar?",
