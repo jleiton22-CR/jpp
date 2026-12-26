@@ -291,6 +291,8 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
       <a class="brand" href="{home or '#top'}">{icon_img(root, 28, "brand-icon")}<span>{site["app_name"]}</span></a>
       <nav class="footer-links" aria-label="{escape(f["nav_label"])}">
         <a href="privacy.html">{f["privacy"]}</a>
+        <a href="https://jglapps.com/{"es/" if lang == "es" else ""}terms/">{"Términos" if lang == "es" else "Terms"}</a>
+        <a href="https://jglapps.com/{"es/" if lang == "es" else ""}refunds/">{"Reembolsos" if lang == "es" else "Refunds"}</a>
         <a href="support.html">{f["support"]}</a>
         <a href="{PRESS[lang]}.html">{f["press"]}</a>
         <a href="mailto:{site["contact_email"]}?subject=jplus2">{f["contact"]}</a>
