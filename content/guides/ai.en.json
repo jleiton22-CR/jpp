@@ -23,7 +23,7 @@
     },
     {
       "h2": "Choose your model",
-      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">What you need</th></tr></thead><tbody><tr><th scope=\"row\">Claude (Anthropic)</th><td>An API key from console.anthropic.com. Usage is billed to your account. Answers appear as they are written.</td></tr><tr><th scope=\"row\">Any OpenAI-compatible service</th><td>The service's address and key.</td></tr><tr><th scope=\"row\">A model on your Mac</th><td>A local server that speaks the OpenAI chat API, for example Ollama at <code>http://localhost:11434/v1</code>.</td></tr></tbody></table></div>"
+      "html": "<div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">What you need</th></tr></thead><tbody><tr><th scope=\"row\">Claude (Anthropic)</th><td>An API key from console.anthropic.com. Usage is billed to your account. Answers appear as they are written.</td></tr><tr><th scope=\"row\">Any OpenAI-compatible service</th><td>The service's address and key.</td></tr><tr><th scope=\"row\">A model on your Mac</th><td>A local server that speaks the OpenAI chat API, for example Ollama at <code>http://localhost:11434/v1</code>.</td></tr></tbody></table></div><p>With a local model, <a href=\"ollama-code-editor-mac.html\">see the Ollama guide</a>: Detect Ollama lists your installed models.</p>"
     },
     {
       "h2": "What happens to your code",
@@ -57,5 +57,5 @@
     "vscode"
   ],
   "published": "2026-11-15",
-  "updated": "2026-11-16"
+  "updated": "2026-12-28"
 }

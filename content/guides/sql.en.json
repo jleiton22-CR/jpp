@@ -19,15 +19,15 @@
     },
     {
       "h2": "Method 2: jplus2, in a code editor",
-      "html": "<p>In the full version of jplus2, an Excel workbook or a CSV file is a database connection. Every sheet becomes a table in an in-memory SQLite database, and you query it from a SQL tab.</p><ol><li>Choose <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) and add a connection of type Excel workbook or CSV file.</li><li>Open a SQL tab and write your query.</li><li>Press <code>⌘↩</code> to run the selection, or the statement at the caret.</li><li>The results appear in a grid. Copy them, or export them as CSV. <strong>Export…</strong> also saves an Excel workbook (.xlsx) or JSON.</li></ol><p>The same SQL tab also works with SQLite files, Databricks, Snowflake and ClickHouse. <strong>Database ▸ Browse Schema…</strong> lists the tables and columns, completion knows their names, and the ER diagram draws how the tables relate (version 1.0.4).</p>"
+      "html": "<p>In the full version of jplus2, an Excel workbook or a CSV file is a database connection. Every sheet becomes a table in an in-memory SQLite database, and you query it from a SQL tab.</p><ol><li>Choose <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) and add a connection of type Excel workbook or CSV file.</li><li>Open a SQL tab and write your query.</li><li>Press <code>⌘↩</code> to run the selection, or the statement at the caret.</li><li>The results appear in a grid. Copy them, chart them as bars or a line (version 1.0.4), or export them as CSV. <strong>Export…</strong> also saves an Excel workbook (.xlsx) or JSON.</li></ol><p>The same SQL tab also works with SQLite files, Databricks, Snowflake and ClickHouse. <strong>Database ▸ Browse Schema…</strong> lists the tables and columns, completion knows their names, and the ER diagram draws how the tables relate (version 1.0.4).</p>"
     },
     {
       "h2": "Other apps",
-      "html": "<p>Dedicated apps, some on the Mac App Store, and open source tools such as DuckDB also query files with SQL. Pick the one that fits how often you do this.</p>"
+      "html": "<p>Dedicated apps, some on the Mac App Store, and open source tools such as DuckDB also query files with SQL. Pick the one that fits how often you do this.</p><ul><li><strong>DuckDB</strong>: its documentation shows <code>SELECT * FROM 'flights.csv';</code> and says it detects the settings automatically (<a href=\"https://duckdb.org/docs/current/data/csv/overview.html\" rel=\"noopener\">duckdb.org</a>).</li><li><strong>DBeaver</strong>: its documentation says the Community edition has a basic CSV driver and describes a CSV Pro driver for SQL over CSV files (<a href=\"https://dbeaver.com/docs/dbeaver/Database-driver-CSV/\" rel=\"noopener\">dbeaver.com</a>). Check which edition includes what before relying on it.</li></ul><p class=\"fine\">Checked on 28 December 2026 on each project's website.</p>"
     },
     {
       "h2": "Is it available now?",
-      "html": "<p>The SQL features are part of the full version of jplus2, which is <a href=\"{app_store_url}\">on the Mac App Store</a>. jplus2 Lite, the free download, is an editor without SQL.</p>"
+      "html": "<p>The SQL features are part of the full version of jplus2, which is <a href=\"{app_store_url}\">on the Mac App Store</a>. jplus2 Lite, the free download, is an editor without SQL. The Mac App Store version runs in Apple's sandbox, so it does not offer connections to Azure SQL, PostgreSQL or MySQL; CSV and Excel files are read-only.</p>"
     }
   ],
   "faq": [
@@ -50,6 +50,6 @@
     "vscode"
   ],
   "published": "2026-11-15",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "playground": true
 }

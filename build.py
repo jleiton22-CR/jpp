@@ -132,6 +132,9 @@ def image_size(name):
 
 
 def layout(site, t, lang, page, title, description, body, crumb=None, guide=None, article=None):
+    # "Rate on the App Store": only where readers can come from the store, never on the Lite download pages
+    rate = (f'<a href="{escape(site["rate_url"])}" rel="noopener" data-goatcounter-click="rate-mac" data-goatcounter-title="Rate on the App Store">'
+            + ("Valorar en la App Store" if lang == "es" else "Rate on the App Store") + '</a>') if site.get("rate_url") and page not in ("thanks", "get") else ""
     root = "" if lang == LANGS[0] else "../"
     here = guide["file"] if guide else PAGES[page]
     home = "index.html" if page != "home" else ""
@@ -293,6 +296,7 @@ def layout(site, t, lang, page, title, description, body, crumb=None, guide=None
         <a href="privacy.html">{f["privacy"]}</a>
         <a href="https://jglapps.com/{"es/" if lang == "es" else ""}terms/">{"Términos" if lang == "es" else "Terms"}</a>
         <a href="https://jglapps.com/{"es/" if lang == "es" else ""}refunds/">{"Reembolsos" if lang == "es" else "Refunds"}</a>
+        {rate}
         <a href="support.html">{f["support"]}</a>
         <a href="{PRESS[lang]}.html">{f["press"]}</a>
         <a href="mailto:{site["contact_email"]}?subject=jplus2">{f["contact"]}</a>

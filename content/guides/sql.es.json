@@ -19,15 +19,15 @@
     },
     {
       "h2": "Método 2: jplus2, en un editor de código",
-      "html": "<p>En la versión completa de jplus2, un libro de Excel o un archivo CSV es una conexión de base de datos. Cada hoja se convierte en una tabla de una base de datos SQLite en memoria, y la consultas desde una pestaña SQL.</p><ol><li>Elige <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) y añade una conexión de tipo libro de Excel o archivo CSV.</li><li>Abre una pestaña SQL y escribe tu consulta.</li><li>Pulsa <code>⌘↩</code> para ejecutar la selección o la instrucción donde está el cursor.</li><li>Los resultados aparecen en una cuadrícula. Cópialos o expórtalos como CSV. <strong>Export…</strong> también guarda un libro de Excel (.xlsx) o JSON.</li></ol><p>La misma pestaña SQL también funciona con archivos SQLite, Databricks, Snowflake y ClickHouse. <strong>Database ▸ Browse Schema…</strong> lista las tablas y columnas, el autocompletado conoce sus nombres y el diagrama ER dibuja cómo se relacionan las tablas (versión 1.0.4).</p>"
+      "html": "<p>En la versión completa de jplus2, un libro de Excel o un archivo CSV es una conexión de base de datos. Cada hoja se convierte en una tabla de una base de datos SQLite en memoria, y la consultas desde una pestaña SQL.</p><ol><li>Elige <strong>Database ▸ Manage Connections…</strong> (<code>⇧⌘D</code>) y añade una conexión de tipo libro de Excel o archivo CSV.</li><li>Abre una pestaña SQL y escribe tu consulta.</li><li>Pulsa <code>⌘↩</code> para ejecutar la selección o la instrucción donde está el cursor.</li><li>Los resultados aparecen en una cuadrícula. Cópialos, represéntalos en barras o en una línea (versión 1.0.4) o expórtalos como CSV. <strong>Export…</strong> también guarda un libro de Excel (.xlsx) o JSON.</li></ol><p>La misma pestaña SQL también funciona con archivos SQLite, Databricks, Snowflake y ClickHouse. <strong>Database ▸ Browse Schema…</strong> lista las tablas y columnas, el autocompletado conoce sus nombres y el diagrama ER dibuja cómo se relacionan las tablas (versión 1.0.4).</p>"
     },
     {
       "h2": "Otras apps",
-      "html": "<p>Hay aplicaciones dedicadas, algunas en el Mac App Store, y herramientas de código abierto como DuckDB que también consultan archivos con SQL. Elige la que encaje con la frecuencia con la que lo haces.</p>"
+      "html": "<p>Hay aplicaciones dedicadas, algunas en el Mac App Store, y herramientas de código abierto como DuckDB que también consultan archivos con SQL. Elige la que encaje con la frecuencia con la que lo haces.</p><ul><li><strong>DuckDB</strong>: su documentación muestra <code>SELECT * FROM 'flights.csv';</code> y dice que detecta los ajustes automáticamente (<a href=\"https://duckdb.org/docs/current/data/csv/overview.html\" rel=\"noopener\">duckdb.org</a>).</li><li><strong>DBeaver</strong>: su documentación dice que la edición Community trae un controlador CSV básico y describe un controlador CSV Pro para SQL sobre archivos CSV (<a href=\"https://dbeaver.com/docs/dbeaver/Database-driver-CSV/\" rel=\"noopener\">dbeaver.com</a>). Comprueba qué edición incluye qué antes de apoyarte en ello.</li></ul><p class=\"fine\">Consultado el 28 de diciembre de 2026 en el sitio de cada proyecto.</p>"
     },
     {
       "h2": "¿Está disponible ya?",
-      "html": "<p>Las funciones de SQL forman parte de la versión completa de jplus2, que está <a href=\"{app_store_url}\">en el Mac App Store</a>. jplus2 Lite, la descarga gratis, es un editor sin SQL.</p>"
+      "html": "<p>Las funciones de SQL forman parte de la versión completa de jplus2, que está <a href=\"{app_store_url}\">en el Mac App Store</a>. jplus2 Lite, la descarga gratis, es un editor sin SQL. La versión del Mac App Store funciona en el entorno aislado de Apple, así que no ofrece conexiones a Azure SQL, PostgreSQL ni MySQL; los archivos CSV y Excel son de solo lectura.</p>"
     }
   ],
   "faq": [
@@ -50,6 +50,6 @@
     "vscode"
   ],
   "published": "2026-11-15",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "playground": true
 }

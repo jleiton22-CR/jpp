@@ -1,0 +1,58 @@
+{
+  "lang": "en",
+  "group": "ollama",
+  "order": 8,
+  "slug": "ollama-code-editor-mac",
+  "short": "Ollama code editor",
+  "cta": "waitlist",
+  "tag": "waitlist-ollama",
+  "meta_title": "Ollama Code Editor for Mac: Local AI, No Subscription | jplus2",
+  "meta_description": "Use a local Ollama model in a native Mac code editor. Detect installed models in one click and choose how much text the model reads. Compared with Zed, VS Code and Xcode.",
+  "h1": "An Ollama code editor for Mac, with the model on your own machine",
+  "lead": "Ollama runs language models on your Mac. To use one for coding you need an editor that talks to it. This page shows how the full version of jplus2 connects to Ollama, and how that compares with Zed, VS Code and Xcode, using each project's own documentation.",
+  "card_title": "An Ollama code editor for Mac",
+  "card_text": "Detect your installed Ollama models, choose the context size, and keep your code on the Mac. Compared with Zed, VS Code and Xcode.",
+  "sections": [
+    {
+      "h2": "Connect jplus2 to Ollama",
+      "html": "<ol><li>Install Ollama and download a model with it.</li><li>In jplus2, choose <strong>AI ▸ Model Connections…</strong> and pick the OpenAI-compatible option with the address <code>http://localhost:11434/v1</code>.</li><li>Press <strong>Detect Ollama</strong>: jplus2 lists the models you have installed, so you pick one instead of typing its name.</li><li>Open <strong>AI ▸ Assistant</strong> (<code>⌃⌘A</code>) and ask about the file in front of you.</li></ol><p>With Ollama, jplus2 can use Ollama's own API. The OpenAI-style address cannot set the context size, so Ollama then reads 4,096 tokens; Ollama's own API lets you choose how much text the model reads. This arrived in jplus2 1.0.4.</p>"
+    },
+    {
+      "h2": "What stays on your Mac",
+      "html": "<p>With a local model, the code you send to the assistant goes to Ollama on your Mac and not to the internet. API keys for other services are kept in the macOS Keychain. jplus2 itself has no account and no analytics.</p>"
+    },
+    {
+      "h2": "How other editors work with Ollama",
+      "html": "<p>Checked on 28 December 2026 in each project's own documentation.</p><div class=\"guide-table-wrap\"><table class=\"guide-table\"><thead><tr><th scope=\"col\">Editor</th><th scope=\"col\">Ollama, according to its website</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><th scope=\"row\">Zed</th><td>Lists Ollama for its AI features and discovers the models you have pulled. Its default context length for Ollama is 4,096 tokens, and you can change it in settings.</td><td><a href=\"https://zed.dev/docs/ai/use-a-local-model\">zed.dev/docs</a></td></tr><tr><th scope=\"row\">VS Code</th><td>Lists local models such as Ollama through a provider extension. Its page says the built-in Ollama provider is deprecated, and that a local model cannot be used for inline suggestions.</td><td><a href=\"https://code.visualstudio.com/docs/agent-customization/model-providers\">code.visualstudio.com/docs</a></td></tr><tr><th scope=\"row\">Xcode</th><td>Ollama's documentation lists Xcode, and asks for Apple Intelligence to be set up and Xcode 26.0.</td><td><a href=\"https://docs.ollama.com/integrations/xcode\">docs.ollama.com</a></td></tr></tbody></table></div><p>All three work with Ollama. The difference is the editor around it: Zed and VS Code are cross-platform editors, and Xcode is Apple's tool for building Apple apps. jplus2 is a native Mac editor with SQL on CSV and Excel files, GitHub and a Python debugger built in.</p>"
+    },
+    {
+      "h2": "Honest limits",
+      "html": "<ul><li>The assistant is part of the full version of jplus2 on the Mac App Store. jplus2 Lite, the free download, does not include it.</li><li>A small local model is not as capable as a large hosted one. If you need the strongest answers, connect Claude with your own API key instead; you can keep both and switch from Model Connections.</li><li>The Mac App Store version runs in Apple's sandbox, so it starts only the tools that come with macOS and Xcode.</li></ul>"
+    },
+    {
+      "h2": "Is it available now?",
+      "html": "<p>Yes. jplus2 is <a href=\"{app_store_url}\">on the Mac App Store</a> for {price}, with no subscription.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the assistant work without an internet connection?",
+      "a": "With a model running through Ollama on your Mac, yes. The model and Ollama must be installed first."
+    },
+    {
+      "q": "Which models can I use?",
+      "a": "Any model Ollama can run. Detect Ollama lists the ones you have installed."
+    },
+    {
+      "q": "Do I pay for the AI?",
+      "a": "There is no subscription to jplus2. A local model costs nothing to run beyond your Mac's resources."
+    }
+  ],
+  "related": [
+    "ai",
+    "sql",
+    "vscode"
+  ],
+  "published": "2026-12-28",
+  "updated": "2026-12-28"
+}
