@@ -1087,6 +1087,100 @@ def minify_js(js):
     return "\n".join(l.strip() for l in js.split("\n") if l.strip() and not l.strip().startswith("//"))
 
 
+LITE_SUPPORT = {
+    "en": {
+        "dir": "", "other": "es/lite-support/", "name": "Support", "lang_name": "Español", "privacy": "Privacy Policy", "contact": "Contact",
+        "title": "jplus2 Lite Support", "desc": "Help for jplus2 Lite, the free code editor for Mac: how to get in touch, opening and saving files, restoring your session and keyboard shortcuts.",
+        "intro": "jplus2 Lite is a free, native code editor for Mac. It has no accounts and collects no data: it does not send your files, your code or how you use the app to anyone.",
+        "contact_h": "Contact", "contact_p": 'Write to <a href="mailto:{email}?subject=jplus2%20Lite">{email}</a>. Please say your macOS version and the version of jplus2 Lite (jplus2 ▸ About jplus2).',
+        "faq_h": "Quick answers",
+        "faq": [
+            ("How do I open and save files?", "Use File ▸ Open (⌘O) to open a file or a folder, and File ▸ Save (⌘S) to save. You can also drag a file onto the window or the Dock icon. Files stay where you keep them: jplus2 does not upload them."),
+            ("How do I get my tabs back after quitting?", "jplus2 reopens your previous session when it starts, including text you had not saved. The list of files and the unsaved text are kept in the app's own private folder on your Mac, and are never sent anywhere."),
+            ("Which keyboard shortcuts are worth knowing?", "⌘P (Go to Anything) finds a file from a few of its letters. ⇧⌘P opens the Command Palette, which runs any menu command by name and shows its shortcut."),
+        ],
+        "full_h": "Looking for more?", "full_p": 'The full version adds running and debugging code, SQL, GitHub and the AI assistant. <a href="https://apps.apple.com/app/id6834867299" rel="noopener">jplus2 on the Mac App Store</a>.',
+        "fine": "Mac and macOS are trademarks of Apple Inc.",
+    },
+    "es": {
+        "dir": "es/", "other": "lite-support/", "name": "Soporte", "lang_name": "English", "privacy": "Política de privacidad", "contact": "Contacto",
+        "title": "Soporte de jplus2 Lite", "desc": "Ayuda para jplus2 Lite, el editor de código gratuito para Mac: cómo contactar, abrir y guardar archivos, restaurar la sesión y atajos de teclado.",
+        "intro": "jplus2 Lite es un editor de código nativo para Mac, gratuito. No tiene cuentas ni recopila datos: no envía a nadie tus archivos, tu código ni cómo usas la app.",
+        "contact_h": "Contacto", "contact_p": 'Escribe a <a href="mailto:{email}?subject=jplus2%20Lite">{email}</a>. Indica tu versión de macOS y la de jplus2 Lite (jplus2 ▸ Acerca de jplus2).',
+        "faq_h": "Respuestas rápidas",
+        "faq": [
+            ("¿Cómo abro y guardo archivos?", "Usa Archivo ▸ Abrir (⌘O) para abrir un archivo o una carpeta y Archivo ▸ Guardar (⌘S) para guardar. También puedes arrastrar un archivo a la ventana o al icono del Dock. Los archivos se quedan donde los guardas: jplus2 no los sube."),
+            ("¿Cómo recupero mis pestañas al volver a abrir la app?", "jplus2 reabre tu sesión anterior al iniciarse, incluido el texto que no habías guardado. La lista de archivos y el texto sin guardar se conservan en la carpeta privada de la app en tu Mac y no se envían a ningún sitio."),
+            ("¿Qué atajos de teclado conviene conocer?", "⌘P (Ir a cualquier cosa) encuentra un archivo con unas pocas de sus letras. ⇧⌘P abre la Paleta de comandos, que ejecuta cualquier comando de menú por su nombre y muestra su atajo."),
+        ],
+        "full_h": "¿Buscas más?", "full_p": 'La versión completa añade ejecutar y depurar código, SQL, GitHub y el asistente de IA. <a href="https://apps.apple.com/app/id6834867299" rel="noopener">jplus2 en la Mac App Store</a>.',
+        "fine": "Mac y macOS son marcas de Apple Inc.",
+    },
+}
+
+
+def lite_support_page(site, lang):
+    """A clean support page for the Lite store listing: its own minimal header and footer, with no donation,
+    Microsoft Store or download links. Served at /lite-support/ and /es/lite-support/."""
+    k = LITE_SUPPORT[lang]
+    root = "../" if lang == "en" else "../../"
+    base = site.get("base_url", "").rstrip("/")
+    other = [l for l in LITE_SUPPORT if l != lang][0]
+    email = escape(site["contact_email"])
+    faq = "".join(f"<dt>{escape(q)}</dt><dd>{a}</dd>" for q, a in k["faq"])
+    canon = f'{base}/{k["dir"]}lite-support/' if base else ""
+    alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{base}/{LITE_SUPPORT[l]["dir"]}lite-support/">' for l in LITE_SUPPORT) if base else ""
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(k["title"])} | {escape(site["app_name"])}</title>
+<meta name="description" content="{escape(k["desc"])}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+{f'<link rel="canonical" href="{canon}">' if canon else ""}{alt}
+<link rel="icon" type="image/png" href="{root}img/favicon.png">
+<link rel="apple-touch-icon" href="{root}img/apple-touch-icon.png">
+<link rel="stylesheet" href="{root}css/styles.css">
+</head>
+<body class="page-support">
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <span class="brand">{icon_img(root, 28, "brand-icon")}<span>{site["app_name"]} Lite</span></span>
+    <div class="nav-end"><div class="lang-toggle" role="group"><span class="on" aria-current="true">{lang.upper()}</span><a href="{root}{LITE_SUPPORT[other]["dir"]}lite-support/" lang="{other}" hreflang="{other}" title="{LITE_SUPPORT[other]["lang_name"]}">{other.upper()}</a></div></div>
+  </div>
+</header>
+<main id="top">
+<article class="doc wrap">
+<h1>{escape(k["title"])}</h1>
+<p class="lead">{k["intro"]}</p>
+<h2>{k["contact_h"]}</h2>
+<p>{k["contact_p"].format(email=email)}</p>
+<h2>{k["faq_h"]}</h2>
+<dl class="faq">{faq}</dl>
+<h2>{k["full_h"]}</h2>
+<p>{k["full_p"]}</p>
+</article>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <span class="brand">{icon_img(root, 28, "brand-icon")}<span>{site["app_name"]} Lite</span></span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="{root}{'es/' if lang == 'es' else ''}privacy.html">{k["privacy"]}</a>
+        <a href="mailto:{email}?subject=jplus2%20Lite">{k["contact"]}</a>
+      </nav>
+    </div>
+    <p class="fine">© {site["year"]} {escape(site["author"])}. {k["fine"]}</p>
+  </div>
+</footer>
+{visit_counter(site)}</body>
+</html>
+"""
+
+
 def build():
     site = load("site.json")
     # public/ is updated in place (only what changed is written), which is kinder to iCloud and to Git
@@ -1131,6 +1225,9 @@ def build():
         for g in GUIDES.get(lang, []):
             put(d / f'{g["slug"]}.html', guide_page(site, t, lang, g).encode("utf-8"))
             urls.append((f'{lang_dir(lang)}{g["slug"]}.html', g["updated"]))
+    for lang in LITE_SUPPORT:
+        put(OUT / LITE_SUPPORT[lang]["dir"] / "lite-support" / "index.html", lite_support_page(site, lang).encode("utf-8"))
+        urls.append(f'{LITE_SUPPORT[lang]["dir"]}lite-support/')
     put(OUT / "404.html", not_found(site).encode("utf-8"))
     base = site.get("base_url", "").rstrip("/")
     if base:
