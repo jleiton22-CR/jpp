@@ -1,5 +1,31 @@
 [
  {
+  "version": "1.0.6",
+  "date": "2026-12-29",
+  "platform": "iPhone",
+  "en": [
+   "A welcome screen on first launch, with a sample CSV and a ready-made SQL query to try right away.",
+   "Rate jplus2 from the menu whenever you like. The rating request only appears after you have used the app."
+  ],
+  "es": [
+   "Pantalla de bienvenida al abrir por primera vez, con un CSV de ejemplo y una consulta SQL lista para probar.",
+   "Puedes valorar jplus2 desde el menú cuando quieras. La petición de valoración solo aparece cuando ya usaste la app."
+  ]
+ },
+ {
+  "version": "1.0.6",
+  "date": "2026-12-29",
+  "platform": "iPad",
+  "en": [
+   "A welcome screen on first launch, with a sample CSV and a ready-made SQL query to try right away.",
+   "Rate jplus2 from the menu whenever you like. The rating request only appears after you have used the app."
+  ],
+  "es": [
+   "Pantalla de bienvenida al abrir por primera vez, con un CSV de ejemplo y una consulta SQL lista para probar.",
+   "Puedes valorar jplus2 desde el menú cuando quieras. La petición de valoración solo aparece cuando ya usaste la app."
+  ]
+ },
+ {
   "version": "1.0.5",
   "date": "2026-12-20",
   "platform": "iPhone",
